@@ -13,7 +13,7 @@
 7	https://curl.se/docs/alt-svc.html
 7	https://curl.se/docs/http-cookies.html
 7	https://xmrig.com/wizard
-6	http://upx.sf.net
+7	http://upx.sf.net
 4	http://45.9.2.239:24381/bins/adb/akuma.arc
 4	http://45.9.2.239:24381/bins/adb/akuma.arm
 4	http://45.9.2.239:24381/bins/adb/akuma.arm5

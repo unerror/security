@@ -15,7 +15,7 @@
 7	pool-phx.supportxmr.com
 7	pool-sg.supportxmr.com
 7	xmrig.com
-6	upx.sf.net
+7	upx.sf.net
 5	mc.heyiwei.net
 4	libssh.org
 4	openssh.com
@@ -58,3 +58,4 @@
 1	www.facebook.com
 1	e.ml
 1	s.cn
+1	c.org
