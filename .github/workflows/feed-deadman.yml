@@ -1,0 +1,81 @@
+name: honeypot feed dead-man
+
+# The sensor box alerts on itself, so a dead box is silent. This check lives
+# outside it: if feeds/honeypot/index.json stops advancing for 6 h, open one
+# issue and ping the same channel the box uses. When the feed returns, close it.
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      simulate_stale:
+        description: Treat the feed as stale (exercises the alert path)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: feed-deadman
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ALERT_WEBHOOK: ${{ secrets.HONEYPOT_ALERT_WEBHOOK }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check feed age
+        env:
+          SIMULATE_STALE: ${{ inputs.simulate_stale }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          title='[honeypot] feed stale'
+          gen=$(jq -r '.generated // empty' feeds/honeypot/index.json)
+          age=999999999
+          if [ -n "$gen" ]; then
+            epoch=$(date -u -d "$gen" +%s 2>/dev/null || echo 0)
+            age=$(( $(date -u +%s) - epoch ))
+          fi
+          if [ "$SIMULATE_STALE" = "true" ]; then age=25200; fi
+          echo "generated=${gen:-unreadable} age=$((age / 3600))h"
+
+          open=$(gh api "repos/$REPO/issues?state=open&per_page=100" \
+            --jq ".[] | select(.title == \"$title\") | .number" | head -1)
+
+          if [ "$age" -le 21600 ]; then
+            [ -z "$open" ] || gh issue close "$open" --comment "Feed fresh again: $gen"
+            exit 0
+          fi
+
+          hours=$((age / 3600))
+          msg="honeypot feed stale: last generation ${gen:-unreadable} (${hours}h ago). Recovery: Stop then Start the VPS in the Servarica panel, never Reboot."
+          [ -z "$ALERT_WEBHOOK" ] || curl -fsS -m 10 -d "$msg" "$ALERT_WEBHOOK" || true
+          if [ -n "$open" ]; then exit 0; fi
+
+          gh issue create --title "$title" --body "$(cat <<EOF
+          The public honeypot feed has not advanced for ${hours} h.
+
+          Last generation: \`${gen:-unreadable}\`
+          Feed: https://github.com/$REPO/tree/main/feeds/honeypot
+
+          This issue is opened by a scheduled check that runs outside the sensor box,
+          because the box's own watchdog cannot report its own death.
+
+          If the box is unreachable:
+          1. **Stop, then Start** the VPS in the Servarica panel. Guest reboots have
+             wedged it three times (2026-11-14, 2026-11-29, 2026-12-10); only Stop/Start recovers it.
+          2. Confirm 42 containers running and the real Elasticsearch green.
+          3. The first \`ioc-export\` after boot can fail until Elasticsearch is up; the next
+             three-hourly run catches up. The feed advancing is the proof.
+
+          Incident history: 2026-11-14 (5 days dark) and 2026-11-29 (11 days dark), both
+          after the 03:23 UTC daily reboot, which has since been removed.
+          EOF
+          )"
