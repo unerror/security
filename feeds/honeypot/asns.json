@@ -5,27 +5,27 @@
   },
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 78286
+    "events": 74561
   },
   {
     "asn_org": "Clouvider Limited",
-    "events": 54021
+    "events": 54036
   },
   {
     "asn_org": "Google LLC",
-    "events": 45379
-  },
-  {
-    "asn_org": "Banatsync Srl",
-    "events": 41399
+    "events": 45127
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 34860
+    "events": 35673
   },
   {
     "asn_org": "Hangzhou Alibaba Advertising Co.,Ltd.",
-    "events": 30558
+    "events": 30910
+  },
+  {
+    "asn_org": "Banatsync Srl",
+    "events": 26948
   },
   {
     "asn_org": "IENTC S DE RL DE CV",
@@ -33,50 +33,50 @@
   },
   {
     "asn_org": "HostPapa",
-    "events": 17990
-  },
-  {
-    "asn_org": "Akamai Connected Cloud",
-    "events": 17227
+    "events": 18061
   },
   {
     "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 16080
+    "events": 16517
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 16008
+    "events": 16156
   },
   {
-    "asn_org": "Cogent Communications, LLC",
-    "events": 14773
+    "asn_org": "Akamai Connected Cloud",
+    "events": 15929
   },
   {
     "asn_org": "WorldStream B.V.",
-    "events": 12831
+    "events": 12829
+  },
+  {
+    "asn_org": "Cogent Communications, LLC",
+    "events": 12606
   },
   {
     "asn_org": "Alibaba (US) Technology Co., Ltd.",
-    "events": 11897
+    "events": 12160
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 11776
-  },
-  {
-    "asn_org": "Amazon.com, Inc.",
-    "events": 11461
-  },
-  {
-    "asn_org": "Microsoft Corporation",
-    "events": 11386
+    "events": 11924
   },
   {
     "asn_org": "Censys, Inc.",
-    "events": 10139
+    "events": 11278
+  },
+  {
+    "asn_org": "Microsoft Corporation",
+    "events": 11261
+  },
+  {
+    "asn_org": "Amazon.com, Inc.",
+    "events": 11168
   },
   {
     "asn_org": "Host Europe GmbH",
-    "events": 9497
+    "events": 8961
   }
 ]
