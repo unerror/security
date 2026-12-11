@@ -1,7 +1,7 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 50286
+    "events": 55714
   },
   {
     "asn_org": "Flyservers S.A.",
@@ -9,19 +9,19 @@
   },
   {
     "asn_org": "Banatsync Srl",
-    "events": 27795
+    "events": 31254
   },
   {
     "asn_org": "IENTC S DE RL DE CV",
     "events": 25487
   },
   {
-    "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 13791
+    "asn_org": "Google LLC",
+    "events": 21777
   },
   {
-    "asn_org": "Google LLC",
-    "events": 13236
+    "asn_org": "MEVSPACE sp. z o.o.",
+    "events": 17939
   },
   {
     "asn_org": "WorldStream B.V.",
@@ -29,54 +29,54 @@
   },
   {
     "asn_org": "Akamai Connected Cloud",
-    "events": 9067
+    "events": 12732
   },
   {
     "asn_org": "Cogent Communications, LLC",
-    "events": 8596
+    "events": 10490
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 7248
+    "events": 9214
   },
   {
     "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 7199
+    "events": 9081
   },
   {
     "asn_org": "Microsoft Corporation",
-    "events": 6732
+    "events": 7578
   },
   {
     "asn_org": "Host Europe GmbH",
-    "events": 5194
+    "events": 6566
   },
   {
     "asn_org": "Hangzhou Alibaba Advertising Co.,Ltd.",
-    "events": 4863
+    "events": 6365
   },
   {
     "asn_org": "Alibaba (US) Technology Co., Ltd.",
-    "events": 4764
-  },
-  {
-    "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "events": 4335
-  },
-  {
-    "asn_org": "Amazon.com, Inc.",
-    "events": 3735
+    "events": 6151
   },
   {
     "asn_org": "Censys, Inc.",
-    "events": 3554
+    "events": 5779
+  },
+  {
+    "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+    "events": 5611
+  },
+  {
+    "asn_org": "Amazon.com, Inc.",
+    "events": 5311
   },
   {
     "asn_org": "Tencent Building, Kejizhongyi Avenue",
-    "events": 3546
+    "events": 4551
   },
   {
     "asn_org": "Serverhosh Internet Service",
-    "events": 3360
+    "events": 4249
   }
 ]
