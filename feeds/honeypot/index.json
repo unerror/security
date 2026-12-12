@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T21:10:23+00:00",
+  "generated": "2026-12-12T00:10:18+00:00",
   "window_hours": 24,
   "schema": 1,
   "counts": {
-    "hashes": 24,
+    "hashes": 22,
     "wallets": 0,
-    "hassh": 29,
+    "hassh": 30,
     "ssh_public_keys": 2,
     "cves": 1,
     "asns": 20,
@@ -14,7 +14,7 @@
     "ja4": 100,
     "usernames": 100,
     "wallet_sweeps": 0,
-    "novel_hashes": 17,
+    "novel_hashes": 14,
     "ai_crawlers": 8,
     "useragents": 200
   },
