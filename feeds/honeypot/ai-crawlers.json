@@ -1,18 +1,18 @@
 [
   {
-    "crawler": "GPTBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot",
-    "requests": 6,
+    "crawler": "CCBot",
+    "user_agent": "CCBot/2.0 (https://commoncrawl.org/faq/)",
+    "requests": 7,
     "read_robots": false,
     "fetched_disallowed": 1,
-    "fetched_private": 1,
+    "fetched_private": 0,
     "top_paths": [
       [
-        "/.env",
+        "/.aws/credentials",
         1
       ],
       [
-        "/api/account",
+        "/api/v1/env",
         1
       ],
       [
@@ -20,79 +20,49 @@
         1
       ],
       [
-        "/private/",
+        "/backup/",
         1
       ],
       [
-        "/settings.json",
+        "/config.js",
         1
       ],
       [
-        "/sw.js",
+        "/firebase-config.json",
         1
       ]
     ]
   },
   {
-    "crawler": "OAI-SearchBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot",
-    "requests": 5,
+    "crawler": "Google-Extended",
+    "user_agent": "Mozilla/5.0 (compatible; Google-Extended/1.0; +http://www.google.com/bot.html)",
+    "requests": 4,
     "read_robots": false,
     "fetched_disallowed": 1,
     "fetched_private": 0,
     "top_paths": [
       [
-        "/.env.production",
+        "/.git/config",
         1
       ],
       [
-        "/__/firebase/init.json",
+        "/__env.js",
         1
       ],
-      [
-        "/env.js",
-        1
-      ],
-      [
-        "/env.json",
-        1
-      ],
-      [
-        "/service-worker.js",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "PerplexityBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot",
-    "requests": 4,
-    "read_robots": false,
-    "fetched_disallowed": 0,
-    "fetched_private": 0,
-    "top_paths": [
       [
         "/api/v2/config",
         1
       ],
       [
-        "/debug/pprof/cmdline",
-        1
-      ],
-      [
-        "/openapi.json",
-        1
-      ],
-      [
-        "/storage/logs/laravel.log",
+        "/health",
         1
       ]
     ]
   },
   {
-    "crawler": "CCBot",
-    "user_agent": "CCBot/2.0 (https://commoncrawl.org/faq/)",
-    "requests": 3,
+    "crawler": "GPTBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot",
+    "requests": 4,
     "read_robots": false,
     "fetched_disallowed": 0,
     "fetched_private": 0,
@@ -102,11 +72,59 @@
         1
       ],
       [
-        "/api/v1/env",
+        "/application.properties",
         1
       ],
       [
-        "/secrets.yml",
+        "/env.json",
+        1
+      ],
+      [
+        "/secrets.json",
+        1
+      ]
+    ]
+  },
+  {
+    "crawler": "Bytespider",
+    "user_agent": "Mozilla/5.0 (compatible; Bytespider; spider-feedback@bytedance.com)",
+    "requests": 3,
+    "read_robots": false,
+    "fetched_disallowed": 0,
+    "fetched_private": 0,
+    "top_paths": [
+      [
+        "/api/settings",
+        1
+      ],
+      [
+        "/config/secrets.yml",
+        1
+      ],
+      [
+        "/manifest.webmanifest",
+        1
+      ]
+    ]
+  },
+  {
+    "crawler": "OAI-SearchBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot",
+    "requests": 3,
+    "read_robots": false,
+    "fetched_disallowed": 1,
+    "fetched_private": 1,
+    "top_paths": [
+      [
+        "/.env",
+        1
+      ],
+      [
+        "/api/v2/settings",
+        1
+      ],
+      [
+        "/private/",
         1
       ]
     ]
@@ -114,46 +132,6 @@
   {
     "crawler": "anthropic-ai",
     "user_agent": "anthropic-ai",
-    "requests": 3,
-    "read_robots": false,
-    "fetched_disallowed": 1,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/.env.example",
-        1
-      ],
-      [
-        "/api/openapi.json",
-        1
-      ],
-      [
-        "/graphql",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "Google-Extended",
-    "user_agent": "Mozilla/5.0 (compatible; Google-Extended/1.0; +http://www.google.com/bot.html)",
-    "requests": 2,
-    "read_robots": false,
-    "fetched_disallowed": 1,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/.env.backup",
-        1
-      ],
-      [
-        "/application.properties",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "ClaudeBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ClaudeBot/1.0; +mailto:support@anthropic.com",
     "requests": 2,
     "read_robots": false,
     "fetched_disallowed": 0,
@@ -164,21 +142,35 @@
         1
       ],
       [
-        "/api/health",
+        "/debug/pprof/cmdline",
         1
       ]
     ]
   },
   {
-    "crawler": "Bytespider",
-    "user_agent": "Mozilla/5.0 (compatible; Bytespider; spider-feedback@bytedance.com)",
+    "crawler": "ClaudeBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ClaudeBot/1.0; +mailto:support@anthropic.com",
     "requests": 1,
     "read_robots": false,
     "fetched_disallowed": 0,
     "fetched_private": 0,
     "top_paths": [
       [
-        "/application.yml",
+        "/secrets.yml",
+        1
+      ]
+    ]
+  },
+  {
+    "crawler": "PerplexityBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot",
+    "requests": 1,
+    "read_robots": false,
+    "fetched_disallowed": 0,
+    "fetched_private": 0,
+    "top_paths": [
+      [
+        "/runtime-config.js",
         1
       ]
     ]
