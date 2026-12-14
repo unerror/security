@@ -1,15 +1,15 @@
 [
   {
     "asn_org": "AO ALMAZ",
-    "events": 108968
+    "events": 166442
   },
   {
     "asn_org": "Microsoft Corporation",
-    "events": 77751
+    "events": 77451
   },
   {
     "asn_org": "Pishgam Rayan Dadeh Pajooh PJSC",
-    "events": 51369
+    "events": 56884
   },
   {
     "asn_org": "IENTC S DE RL DE CV",
@@ -21,62 +21,62 @@
   },
   {
     "asn_org": "Alibaba (US) Technology Co., Ltd.",
-    "events": 45273
-  },
-  {
-    "asn_org": "Google LLC",
-    "events": 42619
+    "events": 45797
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 40361
+    "events": 45518
+  },
+  {
+    "asn_org": "Google LLC",
+    "events": 41903
   },
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 39463
+    "events": 39269
   },
   {
     "asn_org": "Flyservers S.A.",
-    "events": 31910
+    "events": 31956
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 29660
-  },
-  {
-    "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 12838
-  },
-  {
-    "asn_org": "IP Volume inc",
-    "events": 12677
+    "events": 29426
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 12484
+    "events": 13151
+  },
+  {
+    "asn_org": "IP Volume inc",
+    "events": 12820
+  },
+  {
+    "asn_org": "Alferov Aleksey Aleksandrovich",
+    "events": 12703
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 12068
+    "events": 12592
   },
   {
     "asn_org": "Censys, Inc.",
-    "events": 11080
-  },
-  {
-    "asn_org": "Banatsync Srl",
-    "events": 10452
+    "events": 11046
   },
   {
     "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "events": 9328
+    "events": 10585
+  },
+  {
+    "asn_org": "Banatsync Srl",
+    "events": 10386
+  },
+  {
+    "asn_org": "IONOS SE",
+    "events": 8957
   },
   {
     "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 8546
-  },
-  {
-    "asn_org": "Host Europe GmbH",
-    "events": 7514
+    "events": 8891
   }
 ]
