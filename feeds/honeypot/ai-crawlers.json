@@ -1,8 +1,72 @@
 [
   {
+    "crawler": "ClaudeBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ClaudeBot/1.0; +mailto:support@anthropic.com",
+    "requests": 10,
+    "read_robots": false,
+    "fetched_disallowed": 0,
+    "fetched_private": 0,
+    "top_paths": [
+      [
+        "/.well-known/jwks.json",
+        1
+      ],
+      [
+        "/api/v2/config",
+        1
+      ],
+      [
+        "/application.properties",
+        1
+      ],
+      [
+        "/env.js",
+        1
+      ],
+      [
+        "/env.json",
+        1
+      ],
+      [
+        "/health",
+        1
+      ]
+    ]
+  },
+  {
     "crawler": "CCBot",
     "user_agent": "CCBot/2.0 (https://commoncrawl.org/faq/)",
-    "requests": 7,
+    "requests": 5,
+    "read_robots": false,
+    "fetched_disallowed": 1,
+    "fetched_private": 0,
+    "top_paths": [
+      [
+        "/.env.test",
+        1
+      ],
+      [
+        "/api/.env",
+        1
+      ],
+      [
+        "/backend/.env",
+        1
+      ],
+      [
+        "/firebase-config.json",
+        1
+      ],
+      [
+        "/manifest.webmanifest",
+        1
+      ]
+    ]
+  },
+  {
+    "crawler": "PerplexityBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot",
+    "requests": 4,
     "read_robots": false,
     "fetched_disallowed": 2,
     "fetched_private": 0,
@@ -12,113 +76,11 @@
         1
       ],
       [
-        "/.env.staging",
-        1
-      ],
-      [
-        "/.well-known/jwks.json",
-        1
-      ],
-      [
-        "/__env.js",
-        1
-      ],
-      [
-        "/api/account",
-        1
-      ],
-      [
-        "/app-config.json",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "PerplexityBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot",
-    "requests": 7,
-    "read_robots": false,
-    "fetched_disallowed": 0,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/__/firebase/init.json",
-        1
-      ],
-      [
-        "/api/config",
-        1
-      ],
-      [
-        "/api/v1/settings",
-        1
-      ],
-      [
-        "/application.properties",
-        1
-      ],
-      [
-        "/env.json",
-        1
-      ],
-      [
-        "/runtime-config.js",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "Bytespider",
-    "user_agent": "Mozilla/5.0 (compatible; Bytespider; spider-feedback@bytedance.com)",
-    "requests": 5,
-    "read_robots": false,
-    "fetched_disallowed": 2,
-    "fetched_private": 0,
-    "top_paths": [
-      [
         "/.env.bak",
         1
       ],
       [
-        "/.env.development",
-        1
-      ],
-      [
-        "/api/.env",
-        1
-      ],
-      [
-        "/api/v2/settings",
-        1
-      ],
-      [
-        "/settings.json",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "GPTBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot",
-    "requests": 5,
-    "read_robots": false,
-    "fetched_disallowed": 3,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/.env.local",
-        1
-      ],
-      [
-        "/.env.production",
-        1
-      ],
-      [
-        "/.env.test",
-        1
-      ],
-      [
-        "/firebase-config.json",
+        "/config/application.properties",
         1
       ],
       [
@@ -128,23 +90,23 @@
     ]
   },
   {
-    "crawler": "ClaudeBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ClaudeBot/1.0; +mailto:support@anthropic.com",
+    "crawler": "GPTBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot",
     "requests": 3,
     "read_robots": false,
-    "fetched_disallowed": 1,
+    "fetched_disallowed": 2,
     "fetched_private": 0,
     "top_paths": [
-      [
-        "/.aws/credentials",
-        1
-      ],
       [
         "/.env",
         1
       ],
       [
-        "/storage/logs/laravel.log",
+        "/.env.docker",
+        1
+      ],
+      [
+        "/__/firebase/init.json",
         1
       ]
     ]
@@ -152,31 +114,39 @@
   {
     "crawler": "anthropic-ai",
     "user_agent": "anthropic-ai",
-    "requests": 2,
-    "read_robots": false,
-    "fetched_disallowed": 0,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/application.yml",
-        1
-      ],
-      [
-        "/config.js",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "Google-Extended",
-    "user_agent": "Mozilla/5.0 (compatible; Google-Extended/1.0; +http://www.google.com/bot.html)",
-    "requests": 1,
+    "requests": 3,
     "read_robots": false,
     "fetched_disallowed": 1,
     "fetched_private": 0,
     "top_paths": [
       [
-        "/.env.example",
+        "/.env.local",
+        1
+      ],
+      [
+        "/api/settings",
+        1
+      ],
+      [
+        "/secrets.yml",
+        1
+      ]
+    ]
+  },
+  {
+    "crawler": "Bytespider",
+    "user_agent": "Mozilla/5.0 (compatible; Bytespider; spider-feedback@bytedance.com)",
+    "requests": 2,
+    "read_robots": false,
+    "fetched_disallowed": 1,
+    "fetched_private": 0,
+    "top_paths": [
+      [
+        "/.git/",
+        1
+      ],
+      [
+        "/api.env",
         1
       ]
     ]
@@ -190,7 +160,7 @@
     "fetched_private": 0,
     "top_paths": [
       [
-        "/api/v2/config",
+        "/debug/pprof/cmdline",
         1
       ]
     ]
