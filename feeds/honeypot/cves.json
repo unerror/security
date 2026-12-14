@@ -5,13 +5,8 @@
     "example": "/ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application"
   },
   {
-    "cve": "CVE-2023-34362",
-    "probes": 52,
-    "example": "/MOVEitEAS/"
-  },
-  {
     "cve": "CVE-2018-13379",
-    "probes": 27,
+    "probes": 37,
     "example": "/remote/login"
   }
 ]

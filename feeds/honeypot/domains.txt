@@ -1,5 +1,5 @@
-115	www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com
-112	www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwff.com
+116	www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com
+114	www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwff.com
 13	visionheight.com
 12	best-proxies.ru
 10	f.cc
@@ -20,13 +20,13 @@
 4	libssh.org
 4	openssh.com
 3	22fjhgosurijfaewrwergwea.com
+2	asp.net
 2	clientapi.ipip.net
 1	httpbin.org
 1	azenv.net
 1	apcosys.net
 1	3.ga
 1	360.cn
-1	asp.net
 1	baidu.com
 1	clearevo.com
 1	freehideip.com
@@ -59,3 +59,5 @@
 1	e.ml
 1	s.cn
 1	c.org
+1	acrobat.com
+1	vsystem.net
