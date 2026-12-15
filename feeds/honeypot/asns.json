@@ -1,15 +1,19 @@
 [
   {
     "asn_org": "AO ALMAZ",
-    "events": 166442
+    "events": 223111
   },
   {
     "asn_org": "Microsoft Corporation",
-    "events": 77451
+    "events": 79281
+  },
+  {
+    "asn_org": "Space Web LLC",
+    "events": 60182
   },
   {
     "asn_org": "Pishgam Rayan Dadeh Pajooh PJSC",
-    "events": 56884
+    "events": 59316
   },
   {
     "asn_org": "IENTC S DE RL DE CV",
@@ -17,66 +21,62 @@
   },
   {
     "asn_org": "Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM",
-    "events": 48831
+    "events": 48837
   },
   {
     "asn_org": "Alibaba (US) Technology Co., Ltd.",
-    "events": 45797
-  },
-  {
-    "asn_org": "Space Web LLC",
-    "events": 45518
-  },
-  {
-    "asn_org": "Google LLC",
-    "events": 41903
+    "events": 46277
   },
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 39269
+    "events": 44243
+  },
+  {
+    "asn_org": "Google LLC",
+    "events": 41672
   },
   {
     "asn_org": "Flyservers S.A.",
-    "events": 31956
+    "events": 31965
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 29426
-  },
-  {
-    "asn_org": "Amazon.com, Inc.",
-    "events": 13151
-  },
-  {
-    "asn_org": "IP Volume inc",
-    "events": 12820
-  },
-  {
-    "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 12703
+    "events": 28278
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 12592
+    "events": 13203
+  },
+  {
+    "asn_org": "Amazon.com, Inc.",
+    "events": 12954
+  },
+  {
+    "asn_org": "IP Volume inc",
+    "events": 12812
+  },
+  {
+    "asn_org": "Chinanet",
+    "events": 12778
+  },
+  {
+    "asn_org": "Alferov Aleksey Aleksandrovich",
+    "events": 12658
+  },
+  {
+    "asn_org": "VIETNAM POSTS AND TELECOMMUNICATIONS GROUP",
+    "events": 12649
   },
   {
     "asn_org": "Censys, Inc.",
-    "events": 11046
-  },
-  {
-    "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "events": 10585
-  },
-  {
-    "asn_org": "Banatsync Srl",
-    "events": 10386
+    "events": 10843
   },
   {
     "asn_org": "IONOS SE",
-    "events": 8957
+    "events": 10432
   },
   {
-    "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 8891
+    "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+    "events": 9954
   }
 ]
