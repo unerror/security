@@ -1,5 +1,10 @@
 [
   {
+    "cve": "CVE-2023-34362",
+    "probes": 72,
+    "example": "/MOVEitEAS/"
+  },
+  {
     "cve": "CVE-2021-26855",
     "probes": 66,
     "example": "/ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application"
