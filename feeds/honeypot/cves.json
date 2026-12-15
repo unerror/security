@@ -8,10 +8,5 @@
     "cve": "CVE-2021-26855",
     "probes": 66,
     "example": "/ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application"
-  },
-  {
-    "cve": "CVE-2018-13379",
-    "probes": 37,
-    "example": "/remote/login"
   }
 ]
