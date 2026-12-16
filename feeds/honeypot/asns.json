@@ -1,82 +1,82 @@
 [
   {
     "asn_org": "Alsycon B.V.",
-    "events": 267855
+    "events": 236453
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 136623
+    "events": 151222
   },
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 69733
+    "events": 73347
   },
   {
     "asn_org": "Google LLC",
-    "events": 38558
-  },
-  {
-    "asn_org": "Banatsync Srl",
-    "events": 33795
+    "events": 36823
   },
   {
     "asn_org": "VPS Dedicated LLC",
-    "events": 30108
+    "events": 30126
   },
   {
-    "asn_org": "AO ALMAZ",
-    "events": 29380
+    "asn_org": "Banatsync Srl",
+    "events": 28702
   },
   {
     "asn_org": "IENTC S DE RL DE CV",
     "events": 25906
   },
   {
-    "asn_org": "Unmanaged Ltd",
-    "events": 19106
+    "asn_org": "AO ALMAZ",
+    "events": 25127
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 16753
+    "events": 19552
+  },
+  {
+    "asn_org": "Unmanaged Ltd",
+    "events": 19169
+  },
+  {
+    "asn_org": "Space Web LLC",
+    "events": 16978
   },
   {
     "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "events": 16312
+    "events": 16725
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15394
+    "events": 15282
   },
   {
     "asn_org": "XYLENTIS COMPANY LIMITED",
     "events": 14218
   },
   {
-    "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 13100
+    "asn_org": "IP Volume inc",
+    "events": 12987
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 12659
+    "events": 12530
   },
   {
-    "asn_org": "IP Volume inc",
-    "events": 12515
-  },
-  {
-    "asn_org": "IONOS SE",
-    "events": 11641
+    "asn_org": "Alferov Aleksey Aleksandrovich",
+    "events": 12525
   },
   {
     "asn_org": "ICC Communication",
-    "events": 11208
-  },
-  {
-    "asn_org": "Alibaba (US) Technology Co., Ltd.",
-    "events": 10836
+    "events": 12323
   },
   {
     "asn_org": "CLOUDFLY CORPORATION",
-    "events": 8945
+    "events": 11611
+  },
+  {
+    "asn_org": "IONOS SE",
+    "events": 11220
   }
 ]

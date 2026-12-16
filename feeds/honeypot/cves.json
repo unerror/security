@@ -1,7 +1,7 @@
 [
   {
     "cve": "CVE-2021-41773",
-    "probes": 579,
+    "probes": 399,
     "example": "/cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.aws/config"
   },
   {
