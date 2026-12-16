@@ -1,27 +1,31 @@
 [
   {
     "asn_org": "Alsycon B.V.",
-    "events": 236453
+    "events": 199224
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 151222
+    "events": 152577
   },
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 73347
+    "events": 77897
   },
   {
     "asn_org": "Google LLC",
-    "events": 36823
+    "events": 35064
   },
   {
     "asn_org": "VPS Dedicated LLC",
-    "events": 30126
+    "events": 30311
   },
   {
     "asn_org": "Banatsync Srl",
-    "events": 28702
+    "events": 28681
+  },
+  {
+    "asn_org": "SolidCore Hosting LTD",
+    "events": 28419
   },
   {
     "asn_org": "IENTC S DE RL DE CV",
@@ -29,27 +33,23 @@
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 25127
-  },
-  {
-    "asn_org": "SolidCore Hosting LTD",
-    "events": 19552
+    "events": 24814
   },
   {
     "asn_org": "Unmanaged Ltd",
-    "events": 19169
+    "events": 19133
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 16978
+    "events": 17037
   },
   {
     "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "events": 16725
+    "events": 16084
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15282
+    "events": 15428
   },
   {
     "asn_org": "XYLENTIS COMPANY LIMITED",
@@ -57,26 +57,26 @@
   },
   {
     "asn_org": "IP Volume inc",
-    "events": 12987
+    "events": 13281
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 12530
-  },
-  {
-    "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 12525
-  },
-  {
-    "asn_org": "ICC Communication",
-    "events": 12323
+    "events": 12653
   },
   {
     "asn_org": "CLOUDFLY CORPORATION",
     "events": 11611
   },
   {
+    "asn_org": "ICC Communication",
+    "events": 11199
+  },
+  {
+    "asn_org": "Alferov Aleksey Aleksandrovich",
+    "events": 11177
+  },
+  {
     "asn_org": "IONOS SE",
-    "events": 11220
+    "events": 11143
   }
 ]
