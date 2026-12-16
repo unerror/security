@@ -1,55 +1,51 @@
 [
   {
     "asn_org": "Alsycon B.V.",
-    "events": 219908
+    "events": 257914
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 105969
+    "events": 121555
   },
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 60420
-  },
-  {
-    "asn_org": "Google LLC",
-    "events": 38767
+    "events": 65031
   },
   {
     "asn_org": "Banatsync Srl",
-    "events": 30524
+    "events": 47157
+  },
+  {
+    "asn_org": "Google LLC",
+    "events": 38702
   },
   {
     "asn_org": "VPS Dedicated LLC",
-    "events": 30117
+    "events": 30357
+  },
+  {
+    "asn_org": "AO ALMAZ",
+    "events": 26510
   },
   {
     "asn_org": "IENTC S DE RL DE CV",
     "events": 25906
   },
   {
-    "asn_org": "AO ALMAZ",
-    "events": 22973
-  },
-  {
     "asn_org": "Unmanaged Ltd",
-    "events": 18849
-  },
-  {
-    "asn_org": "Pishgam Rayan Dadeh Pajooh PJSC",
-    "events": 18811
+    "events": 18731
   },
   {
     "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "events": 16765
+    "events": 16408
   },
   {
-    "asn_org": "Space Web LLC",
-    "events": 16677
+    "asn_org": "SolidCore Hosting LTD",
+    "events": 15595
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15494
+    "events": 15585
   },
   {
     "asn_org": "XYLENTIS COMPANY LIMITED",
@@ -57,26 +53,30 @@
   },
   {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 13200
+    "events": 13143
   },
   {
     "asn_org": "IP Volume inc",
-    "events": 12637
-  },
-  {
-    "asn_org": "SolidCore Hosting LTD",
-    "events": 12187
-  },
-  {
-    "asn_org": "IONOS SE",
-    "events": 11909
+    "events": 12846
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 11284
+    "events": 12383
+  },
+  {
+    "asn_org": "IONOS SE",
+    "events": 11766
+  },
+  {
+    "asn_org": "Pishgam Rayan Dadeh Pajooh PJSC",
+    "events": 10880
   },
   {
     "asn_org": "Alibaba (US) Technology Co., Ltd.",
-    "events": 9907
+    "events": 10680
+  },
+  {
+    "asn_org": "ICC Communication",
+    "events": 9550
   }
 ]
