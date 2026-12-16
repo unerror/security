@@ -1,31 +1,27 @@
 [
   {
     "asn_org": "Alsycon B.V.",
-    "events": 199224
+    "events": 161704
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 152577
+    "events": 147390
   },
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 77897
+    "events": 84763
   },
   {
     "asn_org": "Google LLC",
-    "events": 35064
-  },
-  {
-    "asn_org": "VPS Dedicated LLC",
-    "events": 30311
-  },
-  {
-    "asn_org": "Banatsync Srl",
-    "events": 28681
+    "events": 32796
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 28419
+    "events": 32441
+  },
+  {
+    "asn_org": "VPS Dedicated LLC",
+    "events": 26412
   },
   {
     "asn_org": "IENTC S DE RL DE CV",
@@ -33,50 +29,54 @@
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 24814
+    "events": 25434
+  },
+  {
+    "asn_org": "Banatsync Srl",
+    "events": 25173
   },
   {
     "asn_org": "Unmanaged Ltd",
-    "events": 19133
+    "events": 19501
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 17037
+    "events": 17057
   },
   {
     "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "events": 16084
+    "events": 15975
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15428
-  },
-  {
-    "asn_org": "XYLENTIS COMPANY LIMITED",
-    "events": 14218
+    "events": 15662
   },
   {
     "asn_org": "IP Volume inc",
-    "events": 13281
+    "events": 13386
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 12653
+    "events": 12729
   },
   {
     "asn_org": "CLOUDFLY CORPORATION",
     "events": 11611
   },
   {
-    "asn_org": "ICC Communication",
-    "events": 11199
-  },
-  {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 11177
+    "events": 11372
   },
   {
     "asn_org": "IONOS SE",
-    "events": 11143
+    "events": 11308
+  },
+  {
+    "asn_org": "Pfcloud UG (haftungsbeschrankt)",
+    "events": 10939
+  },
+  {
+    "asn_org": "XYLENTIS COMPANY LIMITED",
+    "events": 10385
   }
 ]
