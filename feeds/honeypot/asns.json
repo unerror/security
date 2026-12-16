@@ -1,63 +1,59 @@
 [
   {
-    "asn_org": "Alsycon B.V.",
-    "events": 161704
+    "asn_org": "MEVSPACE sp. z o.o.",
+    "events": 142003
   },
   {
-    "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 147390
+    "asn_org": "Alsycon B.V.",
+    "events": 123756
   },
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 84763
-  },
-  {
-    "asn_org": "Google LLC",
-    "events": 32796
+    "events": 93760
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 32441
+    "events": 36883
   },
   {
-    "asn_org": "VPS Dedicated LLC",
-    "events": 26412
-  },
-  {
-    "asn_org": "IENTC S DE RL DE CV",
-    "events": 25906
-  },
-  {
-    "asn_org": "AO ALMAZ",
-    "events": 25434
+    "asn_org": "Google LLC",
+    "events": 32122
   },
   {
     "asn_org": "Banatsync Srl",
-    "events": 25173
+    "events": 28663
+  },
+  {
+    "asn_org": "AO ALMAZ",
+    "events": 25572
   },
   {
     "asn_org": "Unmanaged Ltd",
-    "events": 19501
+    "events": 19061
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 17057
+    "events": 17088
   },
   {
     "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "events": 15975
+    "events": 16440
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15662
+    "events": 15591
   },
   {
     "asn_org": "IP Volume inc",
-    "events": 13386
+    "events": 13399
+  },
+  {
+    "asn_org": "Pfcloud UG (haftungsbeschrankt)",
+    "events": 12916
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 12729
+    "events": 11985
   },
   {
     "asn_org": "CLOUDFLY CORPORATION",
@@ -65,18 +61,22 @@
   },
   {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 11372
+    "events": 11358
   },
   {
     "asn_org": "IONOS SE",
-    "events": 11308
+    "events": 11298
   },
   {
-    "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 10939
+    "asn_org": "Cgi Global Limited",
+    "events": 10912
   },
   {
-    "asn_org": "XYLENTIS COMPANY LIMITED",
-    "events": 10385
+    "asn_org": "Scaleway SAS",
+    "events": 10627
+  },
+  {
+    "asn_org": "Censys, Inc.",
+    "events": 9917
   }
 ]
