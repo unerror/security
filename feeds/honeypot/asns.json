@@ -1,82 +1,82 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 158040
+    "events": 166167
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 96807
+    "events": 79004
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 59194
+    "events": 65123
   },
   {
     "asn_org": "Scaleway SAS",
-    "events": 51314
+    "events": 60713
   },
   {
     "asn_org": "Banatsync Srl",
-    "events": 42551
+    "events": 42556
   },
   {
     "asn_org": "Google LLC",
-    "events": 34513
+    "events": 36660
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 27111
+    "events": 28162
   },
   {
     "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 18666
-  },
-  {
-    "asn_org": "Space Web LLC",
-    "events": 16828
-  },
-  {
-    "asn_org": "ONYPHE SAS",
-    "events": 15594
-  },
-  {
-    "asn_org": "IP Volume inc",
-    "events": 13693
+    "events": 18440
   },
   {
     "asn_org": "Akamai Connected Cloud",
-    "events": 12918
+    "events": 15599
   },
   {
-    "asn_org": "Cloudflare, Inc.",
-    "events": 12046
-  },
-  {
-    "asn_org": "Techoff Srv Limited",
-    "events": 11675
-  },
-  {
-    "asn_org": "IONOS SE",
-    "events": 11597
-  },
-  {
-    "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 11265
-  },
-  {
-    "asn_org": "Censys, Inc.",
-    "events": 11006
-  },
-  {
-    "asn_org": "Cgi Global Limited",
-    "events": 10912
-  },
-  {
-    "asn_org": "Amazon.com, Inc.",
-    "events": 10735
+    "asn_org": "ONYPHE SAS",
+    "events": 15532
   },
   {
     "asn_org": "Microsoft Corporation",
-    "events": 10266
+    "events": 14374
+  },
+  {
+    "asn_org": "IP Volume inc",
+    "events": 13386
+  },
+  {
+    "asn_org": "IONOS SE",
+    "events": 12221
+  },
+  {
+    "asn_org": "Alferov Aleksey Aleksandrovich",
+    "events": 11548
+  },
+  {
+    "asn_org": "Amazon.com, Inc.",
+    "events": 11288
+  },
+  {
+    "asn_org": "Censys, Inc.",
+    "events": 10909
+  },
+  {
+    "asn_org": "Cgi Global Limited",
+    "events": 10856
+  },
+  {
+    "asn_org": "Techoff Srv Limited",
+    "events": 10637
+  },
+  {
+    "asn_org": "Alibaba (US) Technology Co., Ltd.",
+    "events": 9942
+  },
+  {
+    "asn_org": "Cloudflare, Inc.",
+    "events": 9220
   }
 ]
