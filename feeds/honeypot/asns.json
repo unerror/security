@@ -1,82 +1,82 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 169425
+    "events": 171763
   },
   {
     "asn_org": "Scaleway SAS",
-    "events": 68938
+    "events": 77650
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 65718
+    "events": 72973
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 62270
+    "events": 49379
   },
   {
     "asn_org": "Banatsync Srl",
-    "events": 42498
+    "events": 44132
   },
   {
     "asn_org": "Google LLC",
-    "events": 39864
+    "events": 42933
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 28468
+    "events": 27962
   },
   {
     "asn_org": "Cgi Global Limited",
-    "events": 22000
+    "events": 22021
   },
   {
     "asn_org": "Akamai Connected Cloud",
-    "events": 17905
+    "events": 19509
+  },
+  {
+    "asn_org": "Microsoft Corporation",
+    "events": 17201
   },
   {
     "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 17814
+    "events": 16120
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15600
+    "events": 15560
   },
   {
     "asn_org": "Internet Solutions & Innovations LTD.",
     "events": 15156
   },
   {
-    "asn_org": "Microsoft Corporation",
-    "events": 13955
-  },
-  {
     "asn_org": "IP Volume inc",
-    "events": 13228
+    "events": 13254
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 11782
+    "events": 12147
   },
   {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 11602
+    "events": 11432
   },
   {
     "asn_org": "IONOS SE",
-    "events": 11485
+    "events": 9869
   },
   {
     "asn_org": "Censys, Inc.",
-    "events": 10493
-  },
-  {
-    "asn_org": "Alibaba (US) Technology Co., Ltd.",
-    "events": 9709
+    "events": 9751
   },
   {
     "asn_org": "Chinanet",
-    "events": 9144
+    "events": 9701
+  },
+  {
+    "asn_org": "Alibaba (US) Technology Co., Ltd.",
+    "events": 9674
   }
 ]
