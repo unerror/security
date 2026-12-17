@@ -1,59 +1,71 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 151433
+    "events": 158040
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 114853
+    "events": 96807
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 51750
+    "events": 59194
   },
   {
     "asn_org": "Scaleway SAS",
-    "events": 41761
+    "events": 51314
   },
   {
     "asn_org": "Banatsync Srl",
-    "events": 34611
+    "events": 42551
   },
   {
     "asn_org": "Google LLC",
-    "events": 33704
+    "events": 34513
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 26308
+    "events": 27111
   },
   {
     "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 17685
+    "events": 18666
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 16956
+    "events": 16828
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15638
+    "events": 15594
   },
   {
     "asn_org": "IP Volume inc",
-    "events": 13439
+    "events": 13693
   },
   {
     "asn_org": "Akamai Connected Cloud",
-    "events": 12544
+    "events": 12918
   },
   {
-    "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 11376
+    "asn_org": "Cloudflare, Inc.",
+    "events": 12046
+  },
+  {
+    "asn_org": "Techoff Srv Limited",
+    "events": 11675
   },
   {
     "asn_org": "IONOS SE",
-    "events": 11327
+    "events": 11597
+  },
+  {
+    "asn_org": "Alferov Aleksey Aleksandrovich",
+    "events": 11265
+  },
+  {
+    "asn_org": "Censys, Inc.",
+    "events": 11006
   },
   {
     "asn_org": "Cgi Global Limited",
@@ -61,22 +73,10 @@
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 10764
-  },
-  {
-    "asn_org": "Censys, Inc.",
-    "events": 10640
-  },
-  {
-    "asn_org": "Techoff Srv Limited",
-    "events": 10503
-  },
-  {
-    "asn_org": "Alsycon B.V.",
-    "events": 10453
+    "events": 10735
   },
   {
     "asn_org": "Microsoft Corporation",
-    "events": 9221
+    "events": 10266
   }
 ]
