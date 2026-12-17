@@ -1,59 +1,59 @@
 [
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 142003
-  },
-  {
-    "asn_org": "Alsycon B.V.",
-    "events": 123756
+    "events": 137203
   },
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 93760
+    "events": 103783
+  },
+  {
+    "asn_org": "Alsycon B.V.",
+    "events": 86280
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 36883
+    "events": 41858
   },
   {
     "asn_org": "Google LLC",
-    "events": 32122
-  },
-  {
-    "asn_org": "Banatsync Srl",
-    "events": 28663
+    "events": 32069
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 25572
+    "events": 26226
   },
   {
-    "asn_org": "Unmanaged Ltd",
-    "events": 19061
+    "asn_org": "Banatsync Srl",
+    "events": 25286
+  },
+  {
+    "asn_org": "Scaleway SAS",
+    "events": 20994
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 17088
-  },
-  {
-    "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "events": 16440
+    "events": 17103
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15591
+    "events": 15712
   },
   {
-    "asn_org": "IP Volume inc",
-    "events": 13399
+    "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+    "events": 15677
   },
   {
     "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 12916
+    "events": 14818
+  },
+  {
+    "asn_org": "IP Volume inc",
+    "events": 13391
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 11985
+    "events": 11723
   },
   {
     "asn_org": "CLOUDFLY CORPORATION",
@@ -61,22 +61,22 @@
   },
   {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 11358
+    "events": 11375
   },
   {
     "asn_org": "IONOS SE",
-    "events": 11298
+    "events": 11263
   },
   {
     "asn_org": "Cgi Global Limited",
     "events": 10912
   },
   {
-    "asn_org": "Scaleway SAS",
-    "events": 10627
+    "asn_org": "Censys, Inc.",
+    "events": 10329
   },
   {
-    "asn_org": "Censys, Inc.",
-    "events": 9917
+    "asn_org": "Techoff Srv Limited",
+    "events": 9390
   }
 ]
