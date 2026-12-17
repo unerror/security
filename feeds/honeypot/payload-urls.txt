@@ -137,6 +137,7 @@
 1	http://201.7.16.225/m4ng0d33w1771nnmnlove/MMaaRRiiOisecTanee.x86_64
 1	http://172.16.0.100/dthealth/web/csp/emr.record.library.csp
 1	http://172.16.0.100/dthealth/web/scripts/framework/dhcc.icare.lu.js
+1	http://130.12.183.210/bin+-O+/tmp/gaf;sh+/tmp/gaf`&ipv=0
 1	http://64.89.163.224/juan.apk||curl
 1	http://64.89.163.224/juan.apk
 1	http://64.89.163.224/armv7l||curl

@@ -80,3 +80,6 @@
 1	www.viscomsoft.com
 1	yahoo.com
 1	youku.com
+1	cdn.jsdelivr.net
+1	www.amazon.com
+1	www.wikipedia.org
