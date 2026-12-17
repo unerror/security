@@ -1,82 +1,82 @@
 [
   {
-    "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 132519
-  },
-  {
     "asn_org": "DigitalOcean, LLC",
-    "events": 117041
+    "events": 151433
   },
   {
-    "asn_org": "Alsycon B.V.",
-    "events": 48523
+    "asn_org": "MEVSPACE sp. z o.o.",
+    "events": 114853
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 45794
+    "events": 51750
   },
   {
     "asn_org": "Scaleway SAS",
-    "events": 32337
-  },
-  {
-    "asn_org": "Google LLC",
-    "events": 32139
+    "events": 41761
   },
   {
     "asn_org": "Banatsync Srl",
-    "events": 28591
+    "events": 34611
+  },
+  {
+    "asn_org": "Google LLC",
+    "events": 33704
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 26189
-  },
-  {
-    "asn_org": "Space Web LLC",
-    "events": 17080
+    "events": 26308
   },
   {
     "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 16580
+    "events": 17685
+  },
+  {
+    "asn_org": "Space Web LLC",
+    "events": 16956
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15730
+    "events": 15638
   },
   {
     "asn_org": "IP Volume inc",
-    "events": 13554
+    "events": 13439
   },
   {
-    "asn_org": "Amazon.com, Inc.",
-    "events": 11528
+    "asn_org": "Akamai Connected Cloud",
+    "events": 12544
   },
   {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 11495
-  },
-  {
-    "asn_org": "CLOUDFLY CORPORATION",
-    "events": 11353
+    "events": 11376
   },
   {
     "asn_org": "IONOS SE",
-    "events": 11256
+    "events": 11327
   },
   {
     "asn_org": "Cgi Global Limited",
     "events": 10912
   },
   {
+    "asn_org": "Amazon.com, Inc.",
+    "events": 10764
+  },
+  {
     "asn_org": "Censys, Inc.",
-    "events": 10713
+    "events": 10640
   },
   {
     "asn_org": "Techoff Srv Limited",
-    "events": 9663
+    "events": 10503
   },
   {
-    "asn_org": "Akamai Connected Cloud",
-    "events": 9648
+    "asn_org": "Alsycon B.V.",
+    "events": 10453
+  },
+  {
+    "asn_org": "Microsoft Corporation",
+    "events": 9221
   }
 ]
