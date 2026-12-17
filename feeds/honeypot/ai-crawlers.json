@@ -2,15 +2,11 @@
   {
     "crawler": "Bytespider",
     "user_agent": "Mozilla/5.0 (compatible; Bytespider; spider-feedback@bytedance.com)",
-    "requests": 11,
+    "requests": 9,
     "read_robots": false,
-    "fetched_disallowed": 1,
+    "fetched_disallowed": 0,
     "fetched_private": 0,
     "top_paths": [
-      [
-        "/.env.bak",
-        1
-      ],
       [
         "/__/firebase/init.json",
         1
@@ -24,79 +20,15 @@
         1
       ],
       [
-        "/app/.env",
-        1
-      ],
-      [
         "/credentials.json",
         1
-      ]
-    ]
-  },
-  {
-    "crawler": "GPTBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot",
-    "requests": 11,
-    "read_robots": false,
-    "fetched_disallowed": 5,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/env.js",
-        2
       ],
       [
-        "/.env.dev",
+        "/debug/pprof/cmdline",
         1
       ],
       [
-        "/.env.example",
-        1
-      ],
-      [
-        "/.env.production",
-        1
-      ],
-      [
-        "/.envrc",
-        1
-      ],
-      [
-        "/.ssh/id_rsa",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "anthropic-ai",
-    "user_agent": "anthropic-ai",
-    "requests": 10,
-    "read_robots": false,
-    "fetched_disallowed": 1,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/.env.local",
-        1
-      ],
-      [
-        "/__/firebase/init.json",
-        1
-      ],
-      [
-        "/api/config",
-        1
-      ],
-      [
-        "/api/v2/config",
-        1
-      ],
-      [
-        "/config.js",
-        1
-      ],
-      [
-        "/config.json",
+        "/keys/sa.json",
         1
       ]
     ]
@@ -104,9 +36,9 @@
   {
     "crawler": "OAI-SearchBot",
     "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot",
-    "requests": 9,
+    "requests": 7,
     "read_robots": false,
-    "fetched_disallowed": 2,
+    "fetched_disallowed": 0,
     "fetched_private": 0,
     "top_paths": [
       [
@@ -114,15 +46,7 @@
         2
       ],
       [
-        "/.env.backup",
-        1
-      ],
-      [
         "/.pypirc",
-        1
-      ],
-      [
-        "/backup/",
         1
       ],
       [
@@ -132,39 +56,13 @@
       [
         "/gcp-credentials.json",
         1
-      ]
-    ]
-  },
-  {
-    "crawler": "ClaudeBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ClaudeBot/1.0; +mailto:support@anthropic.com",
-    "requests": 7,
-    "read_robots": false,
-    "fetched_disallowed": 2,
-    "fetched_private": 0,
-    "top_paths": [
+      ],
       [
-        "/.env",
+        "/openapi.json",
         1
       ],
       [
-        "/.env.staging",
-        1
-      ],
-      [
-        "/.ssh/id_dsa",
-        1
-      ],
-      [
-        "/api/v1/settings",
-        1
-      ],
-      [
-        "/application.properties",
-        1
-      ],
-      [
-        "/config.js",
+        "/secrets/gcp.json",
         1
       ]
     ]
@@ -200,21 +98,99 @@
     ]
   },
   {
-    "crawler": "PerplexityBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot",
-    "requests": 5,
+    "crawler": "GPTBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot",
+    "requests": 6,
     "read_robots": false,
-    "fetched_disallowed": 2,
+    "fetched_disallowed": 3,
     "fetched_private": 0,
     "top_paths": [
       [
-        "/.env.development",
+        "/.env.dev",
         1
       ],
       [
-        "/.env.test",
+        "/.envrc",
         1
       ],
+      [
+        "/.ssh/id_rsa",
+        1
+      ],
+      [
+        "/backup/",
+        1
+      ],
+      [
+        "/env.js",
+        1
+      ],
+      [
+        "/sa.json",
+        1
+      ]
+    ]
+  },
+  {
+    "crawler": "ClaudeBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ClaudeBot/1.0; +mailto:support@anthropic.com",
+    "requests": 4,
+    "read_robots": false,
+    "fetched_disallowed": 0,
+    "fetched_private": 0,
+    "top_paths": [
+      [
+        "/.ssh/id_dsa",
+        1
+      ],
+      [
+        "/api/v1/settings",
+        1
+      ],
+      [
+        "/config.js",
+        1
+      ],
+      [
+        "/key.json",
+        1
+      ]
+    ]
+  },
+  {
+    "crawler": "anthropic-ai",
+    "user_agent": "anthropic-ai",
+    "requests": 4,
+    "read_robots": false,
+    "fetched_disallowed": 0,
+    "fetched_private": 0,
+    "top_paths": [
+      [
+        "/config.json",
+        1
+      ],
+      [
+        "/secrets/gcp.json",
+        1
+      ],
+      [
+        "/secrets/google.json",
+        1
+      ],
+      [
+        "/v1/graphql",
+        1
+      ]
+    ]
+  },
+  {
+    "crawler": "PerplexityBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot",
+    "requests": 3,
+    "read_robots": false,
+    "fetched_disallowed": 0,
+    "fetched_private": 0,
+    "top_paths": [
       [
         "/.pypirc",
         1
@@ -232,10 +208,10 @@
   {
     "crawler": "Google-Extended",
     "user_agent": "Mozilla/5.0 (compatible; Google-Extended/1.0; +http://www.google.com/bot.html)",
-    "requests": 3,
+    "requests": 2,
     "read_robots": false,
     "fetched_disallowed": 0,
-    "fetched_private": 1,
+    "fetched_private": 0,
     "top_paths": [
       [
         "/account.json",
@@ -243,10 +219,6 @@
       ],
       [
         "/debug/pprof/cmdline",
-        1
-      ],
-      [
-        "/private/",
         1
       ]
     ]
