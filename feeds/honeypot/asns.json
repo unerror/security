@@ -1,82 +1,82 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 160679
+    "events": 155822
   },
   {
     "asn_org": "Alsycon B.V.",
-    "events": 111612
-  },
-  {
-    "asn_org": "Feo Prest SRL",
-    "events": 65106
+    "events": 111725
   },
   {
     "asn_org": "Google LLC",
-    "events": 57429
-  },
-  {
-    "asn_org": "SolidCore Hosting LTD",
-    "events": 53518
-  },
-  {
-    "asn_org": "Scaleway SAS",
-    "events": 52921
+    "events": 57518
   },
   {
     "asn_org": "Microsoft Corporation",
-    "events": 51469
+    "events": 54918
   },
   {
     "asn_org": "Psychz Networks",
-    "events": 44826
+    "events": 44823
+  },
+  {
+    "asn_org": "Scaleway SAS",
+    "events": 44090
+  },
+  {
+    "asn_org": "SolidCore Hosting LTD",
+    "events": 41478
+  },
+  {
+    "asn_org": "PT. NAP Info Lintas Nusa",
+    "events": 35104
+  },
+  {
+    "asn_org": "Feo Prest SRL",
+    "events": 34204
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 28942
+    "events": 28956
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 26432
+    "events": 26096
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 24937
+    "events": 25044
   },
   {
     "asn_org": "Akamai Connected Cloud",
-    "events": 20137
-  },
-  {
-    "asn_org": "Space Web LLC",
-    "events": 16589
-  },
-  {
-    "asn_org": "OVH SAS",
-    "events": 16006
+    "events": 18289
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15972
+    "events": 16115
   },
   {
     "asn_org": "Internet Solutions & Innovations LTD.",
     "events": 14552
   },
   {
-    "asn_org": "IP Volume inc",
-    "events": 13447
+    "asn_org": "Cloudflare, Inc.",
+    "events": 14518
   },
   {
-    "asn_org": "Cloudflare, Inc.",
-    "events": 13028
+    "asn_org": "IP Volume inc",
+    "events": 13756
   },
   {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 12368
+    "events": 12741
   },
   {
-    "asn_org": "Censys, Inc.",
-    "events": 10449
+    "asn_org": "OVH SAS",
+    "events": 11566
+  },
+  {
+    "asn_org": "Cgi Global Limited",
+    "events": 11063
   }
 ]
