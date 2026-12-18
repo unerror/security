@@ -1,82 +1,82 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 163029
+    "events": 160679
   },
   {
     "asn_org": "Alsycon B.V.",
-    "events": 111511
-  },
-  {
-    "asn_org": "SolidCore Hosting LTD",
-    "events": 65438
-  },
-  {
-    "asn_org": "Scaleway SAS",
-    "events": 61607
-  },
-  {
-    "asn_org": "Google LLC",
-    "events": 54845
-  },
-  {
-    "asn_org": "Microsoft Corporation",
-    "events": 47748
-  },
-  {
-    "asn_org": "Psychz Networks",
-    "events": 42256
+    "events": 111612
   },
   {
     "asn_org": "Feo Prest SRL",
-    "events": 35421
+    "events": 65106
+  },
+  {
+    "asn_org": "Google LLC",
+    "events": 57429
+  },
+  {
+    "asn_org": "SolidCore Hosting LTD",
+    "events": 53518
+  },
+  {
+    "asn_org": "Scaleway SAS",
+    "events": 52921
+  },
+  {
+    "asn_org": "Microsoft Corporation",
+    "events": 51469
+  },
+  {
+    "asn_org": "Psychz Networks",
+    "events": 44826
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 26933
+    "events": 28942
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 26416
+    "events": 26432
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 24787
+    "events": 24937
   },
   {
     "asn_org": "Akamai Connected Cloud",
-    "events": 22217
-  },
-  {
-    "asn_org": "OVH SAS",
-    "events": 20436
+    "events": 20137
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 16867
+    "events": 16589
+  },
+  {
+    "asn_org": "OVH SAS",
+    "events": 16006
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15986
+    "events": 15972
+  },
+  {
+    "asn_org": "Internet Solutions & Innovations LTD.",
+    "events": 14552
   },
   {
     "asn_org": "IP Volume inc",
-    "events": 13297
+    "events": 13447
+  },
+  {
+    "asn_org": "Cloudflare, Inc.",
+    "events": 13028
   },
   {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 12131
-  },
-  {
-    "asn_org": "Banatsync Srl",
-    "events": 10479
-  },
-  {
-    "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "events": 10174
+    "events": 12368
   },
   {
     "asn_org": "Censys, Inc.",
-    "events": 9911
+    "events": 10449
   }
 ]
