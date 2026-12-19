@@ -16,3 +16,6 @@
 1	duckduckgo.com
 1	twitter.com
 1	www.facebook.com
+1	crl.geotrust.com
+1	failsafe.fp.yahoo.com
+1	nmap.org
