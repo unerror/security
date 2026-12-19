@@ -1,63 +1,63 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 163981
+    "events": 137018
   },
   {
     "asn_org": "Alsycon B.V.",
-    "events": 111658
+    "events": 111606
+  },
+  {
+    "asn_org": "Modat B.V.",
+    "events": 83632
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 60865
+    "events": 75559
   },
   {
     "asn_org": "Google LLC",
-    "events": 58130
-  },
-  {
-    "asn_org": "Microsoft Corporation",
-    "events": 54917
+    "events": 57719
   },
   {
     "asn_org": "Psychz Networks",
-    "events": 44503
+    "events": 45885
   },
   {
-    "asn_org": "PT. NAP Info Lintas Nusa",
-    "events": 35104
-  },
-  {
-    "asn_org": "Feo Prest SRL",
-    "events": 34164
-  },
-  {
-    "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 33693
+    "asn_org": "Microsoft Corporation",
+    "events": 42436
   },
   {
     "asn_org": "Hangzhou Alibaba Advertising Co.,Ltd.",
-    "events": 28591
+    "events": 38144
+  },
+  {
+    "asn_org": "PT. NAP Info Lintas Nusa",
+    "events": 37878
+  },
+  {
+    "asn_org": "MEVSPACE sp. z o.o.",
+    "events": 35087
+  },
+  {
+    "asn_org": "Feo Prest SRL",
+    "events": 34680
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 25765
+    "events": 25700
   },
   {
     "asn_org": "Cloudflare, Inc.",
-    "events": 22316
-  },
-  {
-    "asn_org": "Scaleway SAS",
-    "events": 21240
+    "events": 23415
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 20443
+    "events": 18857
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15976
+    "events": 15918
   },
   {
     "asn_org": "Internet Solutions & Innovations LTD.",
@@ -65,18 +65,18 @@
   },
   {
     "asn_org": "IP Volume inc",
-    "events": 13184
+    "events": 13112
+  },
+  {
+    "asn_org": "Tc Datacenter Limited",
+    "events": 12795
   },
   {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 12897
+    "events": 12726
   },
   {
     "asn_org": "Chinanet",
-    "events": 11896
-  },
-  {
-    "asn_org": "Space Web LLC",
-    "events": 11872
+    "events": 12105
   }
 ]

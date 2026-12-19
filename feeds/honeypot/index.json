@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-19T06:10:18+00:00",
+  "generated": "2026-12-19T09:10:18+00:00",
   "window_hours": 24,
   "schema": 1,
   "counts": {
-    "hashes": 16,
+    "hashes": 15,
     "wallets": 0,
     "hassh": 32,
     "ssh_public_keys": 1,
