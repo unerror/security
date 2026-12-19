@@ -1,15 +1,15 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 134424
+    "events": 132012
   },
   {
     "asn_org": "Modat B.V.",
-    "events": 116795
+    "events": 116826
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 94691
+    "events": 114330
   },
   {
     "asn_org": "Feo Prest SRL",
@@ -17,43 +17,47 @@
   },
   {
     "asn_org": "Google LLC",
-    "events": 58905
-  },
-  {
-    "asn_org": "Microsoft Corporation",
-    "events": 46966
-  },
-  {
-    "asn_org": "Psychz Networks",
-    "events": 42307
+    "events": 61334
   },
   {
     "asn_org": "Hangzhou Alibaba Advertising Co.,Ltd.",
-    "events": 40685
+    "events": 42656
+  },
+  {
+    "asn_org": "Microsoft Corporation",
+    "events": 40542
+  },
+  {
+    "asn_org": "MEVSPACE sp. z o.o.",
+    "events": 40381
   },
   {
     "asn_org": "PT. NAP Info Lintas Nusa",
     "events": 37878
   },
   {
-    "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 37106
+    "asn_org": "Psychz Networks",
+    "events": 36395
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 26210
+    "events": 25944
   },
   {
     "asn_org": "Cloudflare, Inc.",
-    "events": 23425
+    "events": 24073
+  },
+  {
+    "asn_org": "Space Web LLC",
+    "events": 20429
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 21606
+    "events": 19615
   },
   {
-    "asn_org": "Internet Solutions & Innovations LTD.",
-    "events": 18019
+    "asn_org": "Tc Datacenter Limited",
+    "events": 18747
   },
   {
     "asn_org": "Cgi Global Limited",
@@ -61,22 +65,18 @@
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15529
+    "events": 15115
+  },
+  {
+    "asn_org": "VPS Dedicated LLC",
+    "events": 14107
   },
   {
     "asn_org": "IP Volume inc",
-    "events": 13354
+    "events": 13375
   },
   {
-    "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 12586
-  },
-  {
-    "asn_org": "Chinanet",
-    "events": 12377
-  },
-  {
-    "asn_org": "Alibaba (US) Technology Co., Ltd.",
-    "events": 11974
+    "asn_org": "Internet Solutions & Innovations LTD.",
+    "events": 12672
   }
 ]
