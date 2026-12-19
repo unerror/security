@@ -1,31 +1,31 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 155822
+    "events": 147207
   },
   {
     "asn_org": "Alsycon B.V.",
-    "events": 111725
-  },
-  {
-    "asn_org": "Google LLC",
-    "events": 57518
+    "events": 111818
   },
   {
     "asn_org": "Microsoft Corporation",
-    "events": 54918
+    "events": 64182
   },
   {
-    "asn_org": "Psychz Networks",
-    "events": 44823
-  },
-  {
-    "asn_org": "Scaleway SAS",
-    "events": 44090
+    "asn_org": "Google LLC",
+    "events": 56412
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 41478
+    "events": 47777
+  },
+  {
+    "asn_org": "Psychz Networks",
+    "events": 44753
+  },
+  {
+    "asn_org": "Scaleway SAS",
+    "events": 35825
   },
   {
     "asn_org": "PT. NAP Info Lintas Nusa",
@@ -33,47 +33,47 @@
   },
   {
     "asn_org": "Feo Prest SRL",
-    "events": 34204
+    "events": 33143
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 28956
-  },
-  {
-    "asn_org": "AO ALMAZ",
-    "events": 26096
+    "events": 30576
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 25044
+    "events": 26336
+  },
+  {
+    "asn_org": "AO ALMAZ",
+    "events": 25565
+  },
+  {
+    "asn_org": "Cloudflare, Inc.",
+    "events": 20280
   },
   {
     "asn_org": "Akamai Connected Cloud",
-    "events": 18289
+    "events": 16325
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 16115
+    "events": 16128
   },
   {
     "asn_org": "Internet Solutions & Innovations LTD.",
     "events": 14552
   },
   {
-    "asn_org": "Cloudflare, Inc.",
-    "events": 14518
-  },
-  {
     "asn_org": "IP Volume inc",
-    "events": 13756
+    "events": 13557
   },
   {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 12741
+    "events": 12955
   },
   {
-    "asn_org": "OVH SAS",
-    "events": 11566
+    "asn_org": "Alibaba (US) Technology Co., Ltd.",
+    "events": 11590
   },
   {
     "asn_org": "Cgi Global Limited",
