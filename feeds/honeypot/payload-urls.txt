@@ -1,6 +1,6 @@
 103915	http://77.239.124.167/apk.sh
 25380	http://77.239.124.167/superior.apk
-132	http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com
+133	http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com
 121	http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwff.com
 16	http://45.9.2.239:24381/bins/payloads/w.sh
 16	http://45.9.2.239:24381/bins/payloads/c.sh
@@ -40,6 +40,9 @@
 2	http://45.9.2.239:24381/bins/adb/akuma.arm64
 2	https://infrawat.ch/
 2	http://130.12.183.210/bin+-O+/tmp/gaf;sh+/tmp/gaf`&ipv=0
+2	http://bit.ly/14GZzcT
+2	http://failsafe.fp.yahoo.com/404.html
+2	http://nmap.org/svn/docs/nmap.xsl
 1	http://httpbin.org/get
 1	http://azenv.net/
 1	https://apcosys.net
@@ -139,12 +142,9 @@
 1	http://201.7.16.225/m4ng0d33w1771nnmnlove/MMaaRRiiOisecTanee.x86_64
 1	http://172.16.0.100/dthealth/web/csp/emr.record.library.csp
 1	http://172.16.0.100/dthealth/web/scripts/framework/dhcc.icare.lu.js
-1	http://bit.ly/14GZzcT
 1	http://crl.geotrust.com/crls/gtglobal.crl0=
 1	http://crl.geotrust.com/crls/secureca.crl0N
-1	http://failsafe.fp.yahoo.com/404.html
 1	http://gtglobal-ocsp.geotrust.com0
-1	http://nmap.org/svn/docs/nmap.xsl
 1	https://www.geotrust.com/resources/repository0
 1	http://%s:%d/hits
 1	http://%s:%d/work/next?label=%s

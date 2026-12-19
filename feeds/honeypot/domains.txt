@@ -1,4 +1,4 @@
-132	www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com
+133	www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com
 121	www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwff.com
 13	visionheight.com
 12	f.cc
@@ -16,7 +16,7 @@
 7	pool-sg.supportxmr.com
 7	xmrig.com
 7	upx.sf.net
-5	openssh.com
+6	openssh.com
 5	mc.heyiwei.net
 4	libssh.org
 3	22fjhgosurijfaewrwergwea.com
@@ -28,6 +28,10 @@
 2	www.kmplayer.com
 2	www.myivo.com
 2	clientapi.ipip.net
+2	failsafe.fp.yahoo.com
+2	ir14.fp.bf1.yahoo.com
+2	iso.org
+2	nmap.org
 1	httpbin.org
 1	azenv.net
 1	apcosys.net
@@ -99,7 +103,6 @@
 1	en-maktoob.yahoo.com
 1	es.yahoo.com
 1	espanol.yahoo.com
-1	failsafe.fp.yahoo.com
 1	fr-be.yahoo.com
 1	fr.yahoo.com
 1	google-analytics.com
@@ -111,14 +114,13 @@
 1	id.yahoo.com
 1	ie.yahoo.com
 1	in.yahoo.com
-1	ir14.fp.bf1.yahoo.com
-1	iso.org
 1	it.yahoo.com
 1	maktoob.yahoo.com
 1	malaysia.yahoo.com
 1	mx.yahoo.com
 1	my.yahoo.com
-1	nmap.org
 1	nz.yahoo.com
 1	pe.yahoo.com
 1	ph.yahoo.com
+1	env.dev
+1	register.com

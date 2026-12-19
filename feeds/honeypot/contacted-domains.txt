@@ -1,4 +1,4 @@
-132	www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com
+133	www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com
 121	www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwff.com
 12	best-proxies.ru
 8	api.ipify.org
@@ -7,6 +7,8 @@
 7	xmrig.com
 7	upx.sf.net
 2	clientapi.ipip.net
+2	failsafe.fp.yahoo.com
+2	nmap.org
 1	httpbin.org
 1	azenv.net
 1	apcosys.net
@@ -17,5 +19,3 @@
 1	twitter.com
 1	www.facebook.com
 1	crl.geotrust.com
-1	failsafe.fp.yahoo.com
-1	nmap.org
