@@ -1,31 +1,27 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 147207
+    "events": 166792
   },
   {
     "asn_org": "Alsycon B.V.",
-    "events": 111818
-  },
-  {
-    "asn_org": "Microsoft Corporation",
-    "events": 64182
+    "events": 111710
   },
   {
     "asn_org": "Google LLC",
-    "events": 56412
+    "events": 58523
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 47777
+    "events": 54832
+  },
+  {
+    "asn_org": "Microsoft Corporation",
+    "events": 52514
   },
   {
     "asn_org": "Psychz Networks",
-    "events": 44753
-  },
-  {
-    "asn_org": "Scaleway SAS",
-    "events": 35825
+    "events": 44528
   },
   {
     "asn_org": "PT. NAP Info Lintas Nusa",
@@ -33,31 +29,31 @@
   },
   {
     "asn_org": "Feo Prest SRL",
-    "events": 33143
+    "events": 34154
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 30576
+    "events": 32273
   },
   {
-    "asn_org": "Amazon.com, Inc.",
-    "events": 26336
+    "asn_org": "Scaleway SAS",
+    "events": 28445
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 25565
+    "events": 25737
+  },
+  {
+    "asn_org": "Amazon.com, Inc.",
+    "events": 20966
   },
   {
     "asn_org": "Cloudflare, Inc.",
-    "events": 20280
-  },
-  {
-    "asn_org": "Akamai Connected Cloud",
-    "events": 16325
+    "events": 20950
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 16128
+    "events": 16046
   },
   {
     "asn_org": "Internet Solutions & Innovations LTD.",
@@ -65,18 +61,22 @@
   },
   {
     "asn_org": "IP Volume inc",
-    "events": 13557
+    "events": 13202
+  },
+  {
+    "asn_org": "Hangzhou Alibaba Advertising Co.,Ltd.",
+    "events": 13110
   },
   {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 12955
+    "events": 12848
   },
   {
-    "asn_org": "Alibaba (US) Technology Co., Ltd.",
-    "events": 11590
+    "asn_org": "Akamai Connected Cloud",
+    "events": 12704
   },
   {
-    "asn_org": "Cgi Global Limited",
-    "events": 11063
+    "asn_org": "Space Web LLC",
+    "events": 11876
   }
 ]
