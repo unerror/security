@@ -1,82 +1,82 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 147011
+    "events": 147197
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 144382
+    "events": 124958
   },
   {
     "asn_org": "Global Layer B.V.",
-    "events": 97216
+    "events": 116476
+  },
+  {
+    "asn_org": "Google LLC",
+    "events": 66652
   },
   {
     "asn_org": "Express Technologies Ltd",
     "events": 63180
   },
   {
-    "asn_org": "Google LLC",
-    "events": 62449
-  },
-  {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 53241
+    "events": 53933
   },
   {
     "asn_org": "Hangzhou Alibaba Advertising Co.,Ltd.",
-    "events": 44859
-  },
-  {
-    "asn_org": "Feo Prest SRL",
-    "events": 34010
-  },
-  {
-    "asn_org": "Modat B.V.",
-    "events": 33212
+    "events": 42490
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 30870
-  },
-  {
-    "asn_org": "Microsoft Corporation",
-    "events": 26685
+    "events": 39734
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 26115
+    "events": 25359
+  },
+  {
+    "asn_org": "Microsoft Corporation",
+    "events": 21878
   },
   {
     "asn_org": "Tc Datacenter Limited",
-    "events": 19947
+    "events": 17992
   },
   {
     "asn_org": "4 Vendeta Ltd",
-    "events": 16018
-  },
-  {
-    "asn_org": "Amazon.com, Inc.",
-    "events": 15492
-  },
-  {
-    "asn_org": "Akamai Connected Cloud",
-    "events": 15011
+    "events": 16076
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 13900
+    "events": 13878
   },
   {
     "asn_org": "IP Volume inc",
-    "events": 13848
+    "events": 13665
   },
   {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 13055
+    "events": 13018
+  },
+  {
+    "asn_org": "Akamai Connected Cloud",
+    "events": 12580
+  },
+  {
+    "asn_org": "Amazon.com, Inc.",
+    "events": 11844
   },
   {
     "asn_org": "IONOS SE",
-    "events": 11341
+    "events": 11811
+  },
+  {
+    "asn_org": "Zenlayer Inc",
+    "events": 10971
+  },
+  {
+    "asn_org": "Censys, Inc.",
+    "events": 10126
   }
 ]
