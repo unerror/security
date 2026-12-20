@@ -1,5 +1,6 @@
 133	www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com
 121	www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwff.com
+15	env.dev
 13	visionheight.com
 12	f.cc
 12	best-proxies.ru
@@ -16,7 +17,6 @@
 7	pool-sg.supportxmr.com
 7	xmrig.com
 7	upx.sf.net
-7	env.dev
 6	openssh.com
 5	mc.heyiwei.net
 4	libssh.org
