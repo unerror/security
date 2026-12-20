@@ -1,82 +1,82 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 167909
+    "events": 144787
   },
   {
     "asn_org": "Global Layer B.V.",
-    "events": 126015
-  },
-  {
-    "asn_org": "SolidCore Hosting LTD",
-    "events": 86670
+    "events": 116614
   },
   {
     "asn_org": "Google LLC",
-    "events": 65497
+    "events": 68463
   },
   {
-    "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 55594
-  },
-  {
-    "asn_org": "Express Technologies Ltd",
-    "events": 39263
+    "asn_org": "SolidCore Hosting LTD",
+    "events": 67904
   },
   {
     "asn_org": "Feo Prest SRL",
-    "events": 35709
+    "events": 67898
   },
   {
-    "asn_org": "Hangzhou Alibaba Advertising Co.,Ltd.",
-    "events": 28143
+    "asn_org": "MEVSPACE sp. z o.o.",
+    "events": 57011
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 25968
+    "events": 25485
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 22776
+    "events": 21087
+  },
+  {
+    "asn_org": "Banatsync Srl",
+    "events": 17391
   },
   {
     "asn_org": "4 Vendeta Ltd",
-    "events": 16187
+    "events": 16232
   },
   {
-    "asn_org": "ONYPHE SAS",
-    "events": 14077
-  },
-  {
-    "asn_org": "IP Volume inc",
-    "events": 13553
-  },
-  {
-    "asn_org": "IONOS SE",
-    "events": 13506
-  },
-  {
-    "asn_org": "Akamai Connected Cloud",
-    "events": 13111
-  },
-  {
-    "asn_org": "Microsoft Corporation",
-    "events": 13009
-  },
-  {
-    "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 12808
-  },
-  {
-    "asn_org": "Amazon.com, Inc.",
-    "events": 12039
-  },
-  {
-    "asn_org": "Censys, Inc.",
-    "events": 10985
+    "asn_org": "Hangzhou Alibaba Advertising Co.,Ltd.",
+    "events": 15622
   },
   {
     "asn_org": "Pishgam Rayan Dadeh Pajooh PJSC",
-    "events": 10638
+    "events": 14644
+  },
+  {
+    "asn_org": "ONYPHE SAS",
+    "events": 14111
+  },
+  {
+    "asn_org": "Akamai Connected Cloud",
+    "events": 13960
+  },
+  {
+    "asn_org": "IP Volume inc",
+    "events": 13958
+  },
+  {
+    "asn_org": "IONOS SE",
+    "events": 13855
+  },
+  {
+    "asn_org": "Microsoft Corporation",
+    "events": 13062
+  },
+  {
+    "asn_org": "Alferov Aleksey Aleksandrovich",
+    "events": 12213
+  },
+  {
+    "asn_org": "Amazon.com, Inc.",
+    "events": 12118
+  },
+  {
+    "asn_org": "Censys, Inc.",
+    "events": 11576
   }
 ]
