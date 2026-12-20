@@ -16,6 +16,7 @@
 7	pool-sg.supportxmr.com
 7	xmrig.com
 7	upx.sf.net
+7	env.dev
 6	openssh.com
 5	mc.heyiwei.net
 4	libssh.org
@@ -122,5 +123,4 @@
 1	nz.yahoo.com
 1	pe.yahoo.com
 1	ph.yahoo.com
-1	env.dev
 1	register.com
