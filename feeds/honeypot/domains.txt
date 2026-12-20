@@ -1,6 +1,6 @@
 135	www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com
 121	www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwff.com
-33	env.dev
+40	env.dev
 13	visionheight.com
 12	f.cc
 12	best-proxies.ru
@@ -124,3 +124,9 @@
 1	pe.yahoo.com
 1	ph.yahoo.com
 1	register.com
+1	eq.io
+1	eq.net
+1	godebugs.info
+1	golang.org
+1	hash.net
+1	idna.info

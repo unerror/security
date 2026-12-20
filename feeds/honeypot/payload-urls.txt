@@ -37,13 +37,13 @@
 4	http://%s/mipsel
 4	http://%s/telnet.sh
 4	http://181.15.244.186/css/fonts/i.sh
+4	http://176.97.212.100/condi.sh
 2	http://45.9.2.239:24381/bins/adb/akuma.arm64
 2	https://infrawat.ch/
 2	http://130.12.183.210/bin+-O+/tmp/gaf;sh+/tmp/gaf`&ipv=0
 2	http://bit.ly/14GZzcT
 2	http://failsafe.fp.yahoo.com/404.html
 2	http://nmap.org/svn/docs/nmap.xsl
-2	http://176.97.212.100/condi.sh
 1	http://httpbin.org/get
 1	http://azenv.net/
 1	https://apcosys.net
@@ -169,6 +169,9 @@
 1	http://176.97.212.100/bins/psh4;cat
 1	http://176.97.212.100/bins/px86
 1	http://176.97.212.100/bins/px86;cat
+1	http://%s:%d/unimplementedtlsmaxrsasizeaccess
+1	http://OPTIONSCreatedIM
+1	https://196.251.102.78:443/apiprotocol
 1	http://64.89.163.224/juan.apk||curl
 1	http://64.89.163.224/juan.apk
 1	http://64.89.163.224/armv7l||curl

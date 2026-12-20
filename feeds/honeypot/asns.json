@@ -1,19 +1,19 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 147197
-  },
-  {
-    "asn_org": "SolidCore Hosting LTD",
-    "events": 124958
+    "events": 167806
   },
   {
     "asn_org": "Global Layer B.V.",
-    "events": 116476
+    "events": 133047
+  },
+  {
+    "asn_org": "SolidCore Hosting LTD",
+    "events": 105038
   },
   {
     "asn_org": "Google LLC",
-    "events": 66652
+    "events": 66956
   },
   {
     "asn_org": "Express Technologies Ltd",
@@ -21,62 +21,62 @@
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 53933
+    "events": 54568
   },
   {
     "asn_org": "Hangzhou Alibaba Advertising Co.,Ltd.",
-    "events": 42490
+    "events": 40208
   },
   {
-    "asn_org": "Space Web LLC",
-    "events": 39734
+    "asn_org": "Feo Prest SRL",
+    "events": 34626
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 25359
+    "events": 25527
+  },
+  {
+    "asn_org": "Space Web LLC",
+    "events": 22770
   },
   {
     "asn_org": "Microsoft Corporation",
-    "events": 21878
-  },
-  {
-    "asn_org": "Tc Datacenter Limited",
-    "events": 17992
+    "events": 18936
   },
   {
     "asn_org": "4 Vendeta Ltd",
-    "events": 16076
+    "events": 16150
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 13878
+    "events": 13989
   },
   {
     "asn_org": "IP Volume inc",
-    "events": 13665
+    "events": 13594
   },
   {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 13018
+    "events": 13161
   },
   {
     "asn_org": "Akamai Connected Cloud",
-    "events": 12580
-  },
-  {
-    "asn_org": "Amazon.com, Inc.",
-    "events": 11844
+    "events": 13021
   },
   {
     "asn_org": "IONOS SE",
-    "events": 11811
+    "events": 12374
+  },
+  {
+    "asn_org": "Amazon.com, Inc.",
+    "events": 12253
   },
   {
     "asn_org": "Zenlayer Inc",
-    "events": 10971
+    "events": 11161
   },
   {
     "asn_org": "Censys, Inc.",
-    "events": 10126
+    "events": 10512
   }
 ]
