@@ -1,19 +1,19 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 158029
+    "events": 161322
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 150969
+    "events": 151601
   },
   {
     "asn_org": "Modat B.V.",
-    "events": 116841
+    "events": 116850
   },
   {
     "asn_org": "Hangzhou Alibaba Advertising Co.,Ltd.",
-    "events": 65319
+    "events": 73630
   },
   {
     "asn_org": "Express Technologies Ltd",
@@ -21,62 +21,62 @@
   },
   {
     "asn_org": "Google LLC",
-    "events": 58730
+    "events": 58069
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 46258
+    "events": 46867
   },
   {
     "asn_org": "Feo Prest SRL",
-    "events": 35597
-  },
-  {
-    "asn_org": "Microsoft Corporation",
-    "events": 34878
-  },
-  {
-    "asn_org": "Space Web LLC",
-    "events": 26584
-  },
-  {
-    "asn_org": "AO ALMAZ",
-    "events": 25940
-  },
-  {
-    "asn_org": "Tc Datacenter Limited",
-    "events": 25482
-  },
-  {
-    "asn_org": "Psychz Networks",
-    "events": 24579
-  },
-  {
-    "asn_org": "Amazon.com, Inc.",
-    "events": 19364
-  },
-  {
-    "asn_org": "Cloudflare, Inc.",
-    "events": 19232
+    "events": 35621
   },
   {
     "asn_org": "Global Layer B.V.",
-    "events": 17076
+    "events": 31590
+  },
+  {
+    "asn_org": "Space Web LLC",
+    "events": 29882
+  },
+  {
+    "asn_org": "AO ALMAZ",
+    "events": 25812
+  },
+  {
+    "asn_org": "Microsoft Corporation",
+    "events": 25085
+  },
+  {
+    "asn_org": "Tc Datacenter Limited",
+    "events": 24887
+  },
+  {
+    "asn_org": "Psychz Networks",
+    "events": 18617
+  },
+  {
+    "asn_org": "Amazon.com, Inc.",
+    "events": 16594
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 14404
-  },
-  {
-    "asn_org": "VPS Dedicated LLC",
-    "events": 13485
+    "events": 14056
   },
   {
     "asn_org": "IP Volume inc",
-    "events": 12799
+    "events": 13339
+  },
+  {
+    "asn_org": "Cloudflare, Inc.",
+    "events": 13249
   },
   {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 12362
+    "events": 12306
+  },
+  {
+    "asn_org": "Chinanet",
+    "events": 11864
   }
 ]
