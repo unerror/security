@@ -1,82 +1,82 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 144787
+    "events": 146773
   },
   {
     "asn_org": "Global Layer B.V.",
-    "events": 116614
-  },
-  {
-    "asn_org": "Google LLC",
-    "events": 68463
-  },
-  {
-    "asn_org": "SolidCore Hosting LTD",
-    "events": 67904
+    "events": 102059
   },
   {
     "asn_org": "Feo Prest SRL",
-    "events": 67898
+    "events": 67924
+  },
+  {
+    "asn_org": "Google LLC",
+    "events": 66992
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 57011
+    "events": 58379
+  },
+  {
+    "asn_org": "SolidCore Hosting LTD",
+    "events": 48910
+  },
+  {
+    "asn_org": "Cox Communications Inc.",
+    "events": 30274
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 25485
-  },
-  {
-    "asn_org": "Space Web LLC",
-    "events": 21087
+    "events": 25624
   },
   {
     "asn_org": "Banatsync Srl",
-    "events": 17391
-  },
-  {
-    "asn_org": "4 Vendeta Ltd",
-    "events": 16232
-  },
-  {
-    "asn_org": "Hangzhou Alibaba Advertising Co.,Ltd.",
-    "events": 15622
+    "events": 24218
   },
   {
     "asn_org": "Pishgam Rayan Dadeh Pajooh PJSC",
-    "events": 14644
+    "events": 18772
   },
   {
-    "asn_org": "ONYPHE SAS",
-    "events": 14111
+    "asn_org": "Space Web LLC",
+    "events": 17807
   },
   {
-    "asn_org": "Akamai Connected Cloud",
-    "events": 13960
+    "asn_org": "4 Vendeta Ltd",
+    "events": 16286
   },
   {
-    "asn_org": "IP Volume inc",
-    "events": 13958
+    "asn_org": "Cloudflare, Inc.",
+    "events": 16118
   },
   {
     "asn_org": "IONOS SE",
-    "events": 13855
+    "events": 14081
   },
   {
-    "asn_org": "Microsoft Corporation",
-    "events": 13062
+    "asn_org": "Akamai Connected Cloud",
+    "events": 14051
   },
   {
-    "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 12213
+    "asn_org": "ONYPHE SAS",
+    "events": 13703
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 12118
+    "events": 13399
+  },
+  {
+    "asn_org": "IP Volume inc",
+    "events": 13308
+  },
+  {
+    "asn_org": "Microsoft Corporation",
+    "events": 12808
   },
   {
     "asn_org": "Censys, Inc.",
-    "events": 11576
+    "events": 11651
   }
 ]
