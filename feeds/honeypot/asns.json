@@ -1,47 +1,47 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 140012
+    "events": 140449
   },
   {
-    "asn_org": "Feo Prest SRL",
-    "events": 66508
+    "asn_org": "Bunea TELECOM SRL",
+    "events": 65256
   },
   {
     "asn_org": "Express Technologies Ltd",
     "events": 61003
   },
   {
-    "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 52349
-  },
-  {
-    "asn_org": "Bunea TELECOM SRL",
-    "events": 49979
-  },
-  {
     "asn_org": "Alibaba (US) Technology Co., Ltd.",
-    "events": 47399
+    "events": 48316
+  },
+  {
+    "asn_org": "MEVSPACE sp. z o.o.",
+    "events": 47060
   },
   {
     "asn_org": "Google LLC",
-    "events": 42482
+    "events": 46748
+  },
+  {
+    "asn_org": "Feo Prest SRL",
+    "events": 35733
   },
   {
     "asn_org": "Cox Communications Inc.",
-    "events": 35459
+    "events": 35461
   },
   {
     "asn_org": "Pishgam Rayan Dadeh Pajooh PJSC",
-    "events": 32383
+    "events": 32598
   },
   {
     "asn_org": "VPS Dedicated LLC",
-    "events": 27651
+    "events": 29154
   },
   {
-    "asn_org": "Banatsync Srl",
-    "events": 27371
+    "asn_org": "Cloudflare, Inc.",
+    "events": 27343
   },
   {
     "asn_org": "Blizzard Entertainment, Inc",
@@ -49,34 +49,34 @@
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 26020
+    "events": 26184
   },
   {
-    "asn_org": "Cloudflare, Inc.",
-    "events": 25440
+    "asn_org": "SS-Net",
+    "events": 21635
   },
   {
     "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "events": 16186
+    "events": 15628
   },
   {
     "asn_org": "IONOS SE",
-    "events": 15098
+    "events": 15295
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 14355
+    "events": 13612
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 13372
-  },
-  {
-    "asn_org": "Internet Solutions & Innovations LTD.",
-    "events": 13346
+    "events": 13572
   },
   {
     "asn_org": "1337 Services GmbH",
-    "events": 13113
+    "events": 13094
+  },
+  {
+    "asn_org": "ONYPHE SAS",
+    "events": 12554
   }
 ]
