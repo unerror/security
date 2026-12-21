@@ -2,7 +2,7 @@
   {
     "crawler": "anthropic-ai",
     "user_agent": "anthropic-ai",
-    "requests": 14,
+    "requests": 18,
     "read_robots": false,
     "fetched_disallowed": 1,
     "fetched_private": 0,
@@ -34,35 +34,69 @@
     ]
   },
   {
-    "crawler": "Bytespider",
-    "user_agent": "Mozilla/5.0 (compatible; Bytespider; spider-feedback@bytedance.com)",
-    "requests": 10,
+    "crawler": "ClaudeBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ClaudeBot/1.0; +mailto:support@anthropic.com",
+    "requests": 13,
     "read_robots": false,
     "fetched_disallowed": 3,
     "fetched_private": 0,
     "top_paths": [
       [
-        "/api/v1/settings",
-        2
-      ],
-      [
-        "/backup/",
-        2
-      ],
-      [
-        "/.aws/credentials",
-        1
-      ],
-      [
         "/.env",
         1
       ],
       [
-        "/app/.env",
+        "/.env.backup",
         1
       ],
       [
-        "/firebase-config.json",
+        "/.git/",
+        1
+      ],
+      [
+        "/__/firebase/init.json",
+        1
+      ],
+      [
+        "/api/account",
+        1
+      ],
+      [
+        "/api/graphql",
+        1
+      ]
+    ]
+  },
+  {
+    "crawler": "GPTBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot",
+    "requests": 12,
+    "read_robots": false,
+    "fetched_disallowed": 0,
+    "fetched_private": 0,
+    "top_paths": [
+      [
+        "/api/settings",
+        2
+      ],
+      [
+        "/api/v2/settings",
+        2
+      ],
+      [
+        "/application.yml",
+        2
+      ],
+      [
+        "/admin/.env",
+        1
+      ],
+      [
+        "/api/config",
+        1
+      ],
+      [
+        "/api/v1/settings",
         1
       ]
     ]
@@ -70,17 +104,17 @@
   {
     "crawler": "OAI-SearchBot",
     "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot",
-    "requests": 10,
+    "requests": 12,
     "read_robots": false,
     "fetched_disallowed": 2,
     "fetched_private": 0,
     "top_paths": [
       [
-        "/.git/",
-        1
+        "/api/.env",
+        2
       ],
       [
-        "/api/.env",
+        "/.git/",
         1
       ],
       [
@@ -102,45 +136,11 @@
     ]
   },
   {
-    "crawler": "ClaudeBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ClaudeBot/1.0; +mailto:support@anthropic.com",
-    "requests": 9,
-    "read_robots": false,
-    "fetched_disallowed": 2,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/.env",
-        1
-      ],
-      [
-        "/.env.backup",
-        1
-      ],
-      [
-        "/__/firebase/init.json",
-        1
-      ],
-      [
-        "/api/account",
-        1
-      ],
-      [
-        "/api/graphql",
-        1
-      ],
-      [
-        "/api/v1/config",
-        1
-      ]
-    ]
-  },
-  {
     "crawler": "CCBot",
     "user_agent": "CCBot/2.0 (https://commoncrawl.org/faq/)",
-    "requests": 8,
+    "requests": 11,
     "read_robots": false,
-    "fetched_disallowed": 2,
+    "fetched_disallowed": 4,
     "fetched_private": 0,
     "top_paths": [
       [
@@ -152,19 +152,53 @@
         1
       ],
       [
+        "/.env.bak",
+        1
+      ],
+      [
         "/.env.example",
+        1
+      ],
+      [
+        "/api/env",
         1
       ],
       [
         "/api/health",
         1
+      ]
+    ]
+  },
+  {
+    "crawler": "Bytespider",
+    "user_agent": "Mozilla/5.0 (compatible; Bytespider; spider-feedback@bytedance.com)",
+    "requests": 11,
+    "read_robots": false,
+    "fetched_disallowed": 3,
+    "fetched_private": 0,
+    "top_paths": [
+      [
+        "/api/v1/settings",
+        2
       ],
       [
-        "/config.env",
+        "/backup/",
+        2
+      ],
+      [
+        "/.aws/credentials",
         1
       ],
       [
-        "/config/secrets.yml",
+        "/.env",
+        1
+      ],
+      [
+        "/api/v1/env",
+        1
+      ],
+      [
+        "/app/.env",
         1
       ]
     ]
@@ -172,13 +206,17 @@
   {
     "crawler": "Google-Extended",
     "user_agent": "Mozilla/5.0 (compatible; Google-Extended/1.0; +http://www.google.com/bot.html)",
-    "requests": 7,
+    "requests": 9,
     "read_robots": false,
-    "fetched_disallowed": 4,
+    "fetched_disallowed": 5,
     "fetched_private": 0,
     "top_paths": [
       [
         "/.env.example",
+        1
+      ],
+      [
+        "/.env.local",
         1
       ],
       [
@@ -194,45 +232,7 @@
         1
       ],
       [
-        "/application.yml",
-        1
-      ],
-      [
-        "/runtime-config.js",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "GPTBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot",
-    "requests": 7,
-    "read_robots": false,
-    "fetched_disallowed": 0,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/admin/.env",
-        1
-      ],
-      [
-        "/api/config",
-        1
-      ],
-      [
-        "/api/settings",
-        1
-      ],
-      [
-        "/api/v2/settings",
-        1
-      ],
-      [
-        "/application.yml",
-        1
-      ],
-      [
-        "/config.js",
+        "/api/v2/config",
         1
       ]
     ]
@@ -240,9 +240,9 @@
   {
     "crawler": "PerplexityBot",
     "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot",
-    "requests": 6,
+    "requests": 8,
     "read_robots": false,
-    "fetched_disallowed": 0,
+    "fetched_disallowed": 1,
     "fetched_private": 1,
     "top_paths": [
       [
@@ -250,7 +250,15 @@
         2
       ],
       [
+        "/.env.development",
+        1
+      ],
+      [
         "/api/env",
+        1
+      ],
+      [
+        "/api/openapi.json",
         1
       ],
       [
@@ -259,10 +267,6 @@
       ],
       [
         "/ngsw.json",
-        1
-      ],
-      [
-        "/private/",
         1
       ]
     ]
