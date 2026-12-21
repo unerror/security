@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-21T15:10:18+00:00",
+  "generated": "2026-12-21T18:10:18+00:00",
   "window_hours": 24,
   "schema": 1,
   "counts": {
-    "hashes": 15,
+    "hashes": 17,
     "wallets": 0,
-    "hassh": 36,
+    "hassh": 35,
     "ssh_public_keys": 2,
     "cves": 2,
     "asns": 20,

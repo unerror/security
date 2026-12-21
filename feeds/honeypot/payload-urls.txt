@@ -39,6 +39,7 @@
 4	http://181.15.244.186/css/fonts/i.sh
 4	http://176.97.212.100/condi.sh
 4	http://217.216.234.216:9999/a.sh
+3	http://176.97.212.100:24381/adb.sh
 2	http://45.9.2.239:24381/bins/adb/akuma.arm64
 2	https://infrawat.ch/
 2	http://130.12.183.210/bin+-O+/tmp/gaf;sh+/tmp/gaf`&ipv=0

@@ -1,11 +1,11 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 138751
+    "events": 140012
   },
   {
     "asn_org": "Feo Prest SRL",
-    "events": 67546
+    "events": 66508
   },
   {
     "asn_org": "Express Technologies Ltd",
@@ -13,59 +13,63 @@
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 57335
+    "events": 52349
+  },
+  {
+    "asn_org": "Bunea TELECOM SRL",
+    "events": 49979
   },
   {
     "asn_org": "Alibaba (US) Technology Co., Ltd.",
-    "events": 47461
+    "events": 47399
   },
   {
     "asn_org": "Google LLC",
-    "events": 43203
+    "events": 42482
   },
   {
     "asn_org": "Cox Communications Inc.",
-    "events": 35469
+    "events": 35459
   },
   {
     "asn_org": "Pishgam Rayan Dadeh Pajooh PJSC",
-    "events": 32329
+    "events": 32383
+  },
+  {
+    "asn_org": "VPS Dedicated LLC",
+    "events": 27651
   },
   {
     "asn_org": "Banatsync Srl",
-    "events": 27275
+    "events": 27371
   },
   {
     "asn_org": "Blizzard Entertainment, Inc",
     "events": 27118
   },
   {
-    "asn_org": "VPS Dedicated LLC",
-    "events": 26136
-  },
-  {
     "asn_org": "AO ALMAZ",
-    "events": 25942
+    "events": 26020
   },
   {
     "asn_org": "Cloudflare, Inc.",
-    "events": 24642
-  },
-  {
-    "asn_org": "IONOS SE",
-    "events": 15890
+    "events": 25440
   },
   {
     "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "events": 15582
+    "events": 16186
+  },
+  {
+    "asn_org": "IONOS SE",
+    "events": 15098
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 14926
+    "events": 14355
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 13355
+    "events": 13372
   },
   {
     "asn_org": "Internet Solutions & Innovations LTD.",
@@ -73,10 +77,6 @@
   },
   {
     "asn_org": "1337 Services GmbH",
-    "events": 12779
-  },
-  {
-    "asn_org": "ONYPHE SAS",
-    "events": 12013
+    "events": 13113
   }
 ]
