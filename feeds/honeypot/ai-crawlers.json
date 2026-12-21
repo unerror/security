@@ -2,15 +2,11 @@
   {
     "crawler": "anthropic-ai",
     "user_agent": "anthropic-ai",
-    "requests": 18,
+    "requests": 16,
     "read_robots": false,
     "fetched_disallowed": 1,
     "fetched_private": 0,
     "top_paths": [
-      [
-        "/settings.json",
-        2
-      ],
       [
         "/.env.local",
         1
@@ -24,11 +20,15 @@
         1
       ],
       [
-        "/api/settings",
+        "/api/v1/config",
         1
       ],
       [
-        "/api/v1/config",
+        "/api/v1/settings",
+        1
+      ],
+      [
+        "/api/v2/config",
         1
       ]
     ]
@@ -36,7 +36,7 @@
   {
     "crawler": "ClaudeBot",
     "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ClaudeBot/1.0; +mailto:support@anthropic.com",
-    "requests": 13,
+    "requests": 10,
     "read_robots": false,
     "fetched_disallowed": 3,
     "fetched_private": 0,
@@ -62,75 +62,7 @@
         1
       ],
       [
-        "/api/graphql",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "GPTBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot",
-    "requests": 12,
-    "read_robots": false,
-    "fetched_disallowed": 0,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/api/settings",
-        2
-      ],
-      [
-        "/api/v2/settings",
-        2
-      ],
-      [
-        "/application.yml",
-        2
-      ],
-      [
-        "/admin/.env",
-        1
-      ],
-      [
-        "/api/config",
-        1
-      ],
-      [
-        "/api/v1/settings",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "OAI-SearchBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot",
-    "requests": 12,
-    "read_robots": false,
-    "fetched_disallowed": 2,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/api/.env",
-        2
-      ],
-      [
-        "/.git/",
-        1
-      ],
-      [
-        "/api/config",
-        1
-      ],
-      [
-        "/api/v2/settings",
-        1
-      ],
-      [
-        "/application.properties",
-        1
-      ],
-      [
-        "/backup/",
+        "/app-config.json",
         1
       ]
     ]
@@ -138,15 +70,11 @@
   {
     "crawler": "CCBot",
     "user_agent": "CCBot/2.0 (https://commoncrawl.org/faq/)",
-    "requests": 11,
+    "requests": 9,
     "read_robots": false,
     "fetched_disallowed": 4,
     "fetched_private": 0,
     "top_paths": [
-      [
-        "/.aws/credentials",
-        1
-      ],
       [
         "/.env",
         1
@@ -166,39 +94,43 @@
       [
         "/api/health",
         1
+      ],
+      [
+        "/backup/",
+        1
       ]
     ]
   },
   {
-    "crawler": "Bytespider",
-    "user_agent": "Mozilla/5.0 (compatible; Bytespider; spider-feedback@bytedance.com)",
-    "requests": 11,
+    "crawler": "GPTBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot",
+    "requests": 9,
     "read_robots": false,
-    "fetched_disallowed": 3,
+    "fetched_disallowed": 0,
     "fetched_private": 0,
     "top_paths": [
       [
+        "/api/settings",
+        2
+      ],
+      [
+        "/api/v2/settings",
+        2
+      ],
+      [
+        "/admin/.env",
+        1
+      ],
+      [
         "/api/v1/settings",
-        2
-      ],
-      [
-        "/backup/",
-        2
-      ],
-      [
-        "/.aws/credentials",
         1
       ],
       [
-        "/.env",
+        "/application.yml",
         1
       ],
       [
-        "/api/v1/env",
-        1
-      ],
-      [
-        "/app/.env",
+        "/debug/pprof/cmdline",
         1
       ]
     ]
@@ -206,9 +138,9 @@
   {
     "crawler": "Google-Extended",
     "user_agent": "Mozilla/5.0 (compatible; Google-Extended/1.0; +http://www.google.com/bot.html)",
-    "requests": 9,
+    "requests": 8,
     "read_robots": false,
-    "fetched_disallowed": 5,
+    "fetched_disallowed": 4,
     "fetched_private": 0,
     "top_paths": [
       [
@@ -228,11 +160,79 @@
         1
       ],
       [
-        "/.git/config",
+        "/api/v2/config",
         1
       ],
       [
-        "/api/v2/config",
+        "/application.yml",
+        1
+      ]
+    ]
+  },
+  {
+    "crawler": "Bytespider",
+    "user_agent": "Mozilla/5.0 (compatible; Bytespider; spider-feedback@bytedance.com)",
+    "requests": 7,
+    "read_robots": false,
+    "fetched_disallowed": 1,
+    "fetched_private": 0,
+    "top_paths": [
+      [
+        "/.aws/credentials",
+        1
+      ],
+      [
+        "/api/v1/env",
+        1
+      ],
+      [
+        "/api/v1/settings",
+        1
+      ],
+      [
+        "/app/.env",
+        1
+      ],
+      [
+        "/backup/",
+        1
+      ],
+      [
+        "/firebase-config.json",
+        1
+      ]
+    ]
+  },
+  {
+    "crawler": "OAI-SearchBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot",
+    "requests": 7,
+    "read_robots": false,
+    "fetched_disallowed": 1,
+    "fetched_private": 0,
+    "top_paths": [
+      [
+        "/api/.env",
+        2
+      ],
+      [
+        "/api/config",
+        1
+      ],
+      [
+        "/api/v2/settings",
+        1
+      ],
+      [
+        "/backup/",
+        1
+      ],
+      [
+        "/config.js",
+        1
+      ],
+      [
+        "/env.json",
         1
       ]
     ]
@@ -240,21 +240,13 @@
   {
     "crawler": "PerplexityBot",
     "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot",
-    "requests": 8,
+    "requests": 5,
     "read_robots": false,
     "fetched_disallowed": 1,
-    "fetched_private": 1,
+    "fetched_private": 0,
     "top_paths": [
       [
-        "/runtime-config.js",
-        2
-      ],
-      [
         "/.env.development",
-        1
-      ],
-      [
-        "/api/env",
         1
       ],
       [
@@ -267,6 +259,10 @@
       ],
       [
         "/ngsw.json",
+        1
+      ],
+      [
+        "/runtime-config.js",
         1
       ]
     ]
