@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-22T15:10:23+00:00",
+  "generated": "2026-12-22T18:10:23+00:00",
   "window_hours": 24,
   "schema": 1,
   "counts": {
-    "hashes": 8,
+    "hashes": 18,
     "wallets": 0,
-    "hassh": 34,
+    "hassh": 35,
     "ssh_public_keys": 2,
     "cves": 1,
     "asns": 20,
@@ -14,9 +14,9 @@
     "ja4": 100,
     "usernames": 99,
     "wallet_sweeps": 0,
-    "novel_hashes": 1,
+    "novel_hashes": 12,
     "ai_crawlers": 8,
-    "useragents": 131
+    "useragents": 100
   },
   "files": [
     "iocs.csv",
