@@ -1,82 +1,82 @@
 [
   {
     "asn_org": "SS-Net",
-    "events": 108426
-  },
-  {
-    "asn_org": "DigitalOcean, LLC",
-    "events": 82809
-  },
-  {
-    "asn_org": "Feo Prest SRL",
-    "events": 71493
+    "events": 107997
   },
   {
     "asn_org": "Owl Limited",
-    "events": 69575
+    "events": 105065
+  },
+  {
+    "asn_org": "DigitalOcean, LLC",
+    "events": 81493
+  },
+  {
+    "asn_org": "Feo Prest SRL",
+    "events": 71211
   },
   {
     "asn_org": "Alibaba (US) Technology Co., Ltd.",
-    "events": 67494
-  },
-  {
-    "asn_org": "Bunea TELECOM SRL",
-    "events": 64627
-  },
-  {
-    "asn_org": "Google LLC",
-    "events": 59456
+    "events": 66681
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 50096
+    "events": 59390
+  },
+  {
+    "asn_org": "Bunea TELECOM SRL",
+    "events": 54086
+  },
+  {
+    "asn_org": "Google LLC",
+    "events": 52796
   },
   {
     "asn_org": "VPS Dedicated LLC",
-    "events": 28685
+    "events": 28062
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 26929
-  },
-  {
-    "asn_org": "Cloudflare, Inc.",
-    "events": 16793
-  },
-  {
-    "asn_org": "ONYPHE SAS",
-    "events": 16623
+    "events": 27248
   },
   {
     "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 15232
+    "events": 16635
+  },
+  {
+    "asn_org": "ONYPHE SAS",
+    "events": 16614
+  },
+  {
+    "asn_org": "Cloudflare, Inc.",
+    "events": 16097
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 14196
-  },
-  {
-    "asn_org": "IONOS SE",
-    "events": 11845
-  },
-  {
-    "asn_org": "Amazon.com, Inc.",
-    "events": 11305
+    "events": 13050
   },
   {
     "asn_org": "Microsoft Corporation",
-    "events": 11056
+    "events": 12780
+  },
+  {
+    "asn_org": "Amazon.com, Inc.",
+    "events": 12547
   },
   {
     "asn_org": "Censys, Inc.",
-    "events": 10999
+    "events": 11478
   },
   {
     "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "events": 10544
+    "events": 10481
   },
   {
-    "asn_org": "Chinanet",
-    "events": 8040
+    "asn_org": "IONOS SE",
+    "events": 10341
+  },
+  {
+    "asn_org": "Hetzner Online GmbH",
+    "events": 10063
   }
 ]
