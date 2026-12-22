@@ -19,3 +19,4 @@
 1	twitter.com
 1	www.facebook.com
 1	crl.geotrust.com
+1	android.googlesource.com

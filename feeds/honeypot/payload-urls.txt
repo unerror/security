@@ -175,6 +175,7 @@
 1	http://OPTIONSCreatedIM
 1	https://196.251.102.78:443/apiprotocol
 1	http://217.216.234.216:9999
+1	https://android.googlesource.com/toolchain/llvm-project
 1	http://64.89.163.224/juan.apk||curl
 1	http://64.89.163.224/juan.apk
 1	http://64.89.163.224/armv7l||curl
