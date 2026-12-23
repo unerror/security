@@ -1,12 +1,12 @@
 [
   {
     "cve": "CVE-2021-41773",
-    "probes": 184,
+    "probes": 172,
     "example": "/cgi-bin/.%2e/.%2e/.%2e/.env"
   },
   {
     "cve": "CVE-2017-9841",
-    "probes": 17,
+    "probes": 19,
     "example": "/vendor/phpunit/src/Util/PHP/eval-stdin.php"
   }
 ]

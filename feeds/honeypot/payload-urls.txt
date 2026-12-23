@@ -1,6 +1,6 @@
 103915	http://77.239.124.167/apk.sh
 25380	http://77.239.124.167/superior.apk
-142	http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com
+144	http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com
 128	http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwff.com
 19	http://79.124.40.86/w.sh
 17	http://176.97.212.100:24381/adb.sh
@@ -8,8 +8,9 @@
 16	http://45.9.2.239:24381/bins/payloads/c.sh
 12	https://best-proxies.ru/faq/#from
 10	http://45.43.154.6:8080/api/ping
+10	http://160.202.114.76/qkuys.sh
 8	https://www.nokia.com/genomecrawler
-8	http://160.202.114.76/qkuys.sh
+8	http://16.216.65.169/qkuys.sh
 7	http://api.ipify.org
 7	http://icanhazip.com
 7	http://ifconfig.me/ip
@@ -18,7 +19,6 @@
 7	https://curl.se/docs/http-cookies.html
 7	https://xmrig.com/wizard
 7	http://upx.sf.net
-5	http://16.216.65.169/qkuys.sh
 4	http://45.9.2.239:24381/bins/adb/akuma.arc
 4	http://45.9.2.239:24381/bins/adb/akuma.arm
 4	http://45.9.2.239:24381/bins/adb/akuma.arm5
