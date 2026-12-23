@@ -1,14 +1,15 @@
 103915	http://77.239.124.167/apk.sh
 25380	http://77.239.124.167/superior.apk
-141	http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com
-127	http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwff.com
+142	http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com
+128	http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwff.com
+19	http://79.124.40.86/w.sh
 17	http://176.97.212.100:24381/adb.sh
 16	http://45.9.2.239:24381/bins/payloads/w.sh
 16	http://45.9.2.239:24381/bins/payloads/c.sh
 12	https://best-proxies.ru/faq/#from
 10	http://45.43.154.6:8080/api/ping
-9	http://79.124.40.86/w.sh
 8	https://www.nokia.com/genomecrawler
+8	http://160.202.114.76/qkuys.sh
 7	http://api.ipify.org
 7	http://icanhazip.com
 7	http://ifconfig.me/ip
@@ -17,6 +18,7 @@
 7	https://curl.se/docs/http-cookies.html
 7	https://xmrig.com/wizard
 7	http://upx.sf.net
+5	http://16.216.65.169/qkuys.sh
 4	http://45.9.2.239:24381/bins/adb/akuma.arc
 4	http://45.9.2.239:24381/bins/adb/akuma.arm
 4	http://45.9.2.239:24381/bins/adb/akuma.arm5
@@ -41,6 +43,7 @@
 4	http://181.15.244.186/css/fonts/i.sh
 4	http://176.97.212.100/condi.sh
 4	http://217.216.234.216:9999/a.sh
+3	http://79.124.40.86/p.apk
 2	http://45.9.2.239:24381/bins/adb/akuma.arm64
 2	https://infrawat.ch/
 2	http://130.12.183.210/bin+-O+/tmp/gaf;sh+/tmp/gaf`&ipv=0
@@ -180,8 +183,9 @@
 1	http://217.216.234.216:9999
 1	https://android.googlesource.com/toolchain/llvm-project
 1	http://160.202.65.231
-1	http://79.124.40.86/p.apk
 1	https://bugs.launchpad.net/ubuntu/+source/glibc/+bugs
+1	http://79.124.40.86:8001/s?n=lan
+1	http://79.124.40.86:8001/u
 1	http://64.89.163.224/juan.apk||curl
 1	http://64.89.163.224/juan.apk
 1	http://64.89.163.224/armv7l||curl
