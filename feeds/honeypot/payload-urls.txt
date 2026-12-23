@@ -1,12 +1,13 @@
 103915	http://77.239.124.167/apk.sh
 25380	http://77.239.124.167/superior.apk
 140	http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com
-126	http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwff.com
+127	http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwff.com
 16	http://45.9.2.239:24381/bins/payloads/w.sh
 16	http://45.9.2.239:24381/bins/payloads/c.sh
-13	http://176.97.212.100:24381/adb.sh
+15	http://176.97.212.100:24381/adb.sh
 12	https://best-proxies.ru/faq/#from
 10	http://45.43.154.6:8080/api/ping
+9	http://79.124.40.86/w.sh
 8	https://www.nokia.com/genomecrawler
 7	http://api.ipify.org
 7	http://icanhazip.com
@@ -179,6 +180,7 @@
 1	http://217.216.234.216:9999
 1	https://android.googlesource.com/toolchain/llvm-project
 1	http://160.202.65.231
+1	http://79.124.40.86/p.apk
 1	http://64.89.163.224/juan.apk||curl
 1	http://64.89.163.224/juan.apk
 1	http://64.89.163.224/armv7l||curl

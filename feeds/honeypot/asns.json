@@ -1,82 +1,82 @@
 [
   {
     "asn_org": "Owl Limited",
-    "events": 140000
+    "events": 172551
   },
   {
     "asn_org": "SS-Net",
-    "events": 107013
+    "events": 103171
   },
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 88211
-  },
-  {
-    "asn_org": "Feo Prest SRL",
-    "events": 71222
+    "events": 92715
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 67231
-  },
-  {
-    "asn_org": "Alibaba (US) Technology Co., Ltd.",
-    "events": 67165
+    "events": 75678
   },
   {
     "asn_org": "Bunea TELECOM SRL",
-    "events": 61152
+    "events": 74932
+  },
+  {
+    "asn_org": "Alibaba (US) Technology Co., Ltd.",
+    "events": 67423
+  },
+  {
+    "asn_org": "Feo Prest SRL",
+    "events": 56880
   },
   {
     "asn_org": "Google LLC",
-    "events": 50177
+    "events": 48132
   },
   {
-    "asn_org": "VPS Dedicated LLC",
-    "events": 28054
+    "asn_org": "IONOS SE",
+    "events": 32243
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 27128
+    "events": 26480
+  },
+  {
+    "asn_org": "VPS Dedicated LLC",
+    "events": 25410
   },
   {
     "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 20059
-  },
-  {
-    "asn_org": "ONYPHE SAS",
-    "events": 16596
-  },
-  {
-    "asn_org": "Cloudflare, Inc.",
-    "events": 15298
-  },
-  {
-    "asn_org": "Space Web LLC",
-    "events": 13755
+    "events": 23214
   },
   {
     "asn_org": "Hetzner Online GmbH",
-    "events": 13581
-  },
-  {
-    "asn_org": "Microsoft Corporation",
-    "events": 13228
-  },
-  {
-    "asn_org": "Amazon.com, Inc.",
-    "events": 12571
+    "events": 16844
   },
   {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 11732
+    "events": 16563
   },
   {
-    "asn_org": "Censys, Inc.",
-    "events": 11578
+    "asn_org": "ONYPHE SAS",
+    "events": 16489
   },
   {
-    "asn_org": "CNSERVERS LLC",
-    "events": 10235
+    "asn_org": "Tc Datacenter Limited",
+    "events": 14623
+  },
+  {
+    "asn_org": "Cloudflare, Inc.",
+    "events": 14166
+  },
+  {
+    "asn_org": "Microsoft Corporation",
+    "events": 14112
+  },
+  {
+    "asn_org": "Space Web LLC",
+    "events": 12901
+  },
+  {
+    "asn_org": "Amazon.com, Inc.",
+    "events": 12880
   }
 ]
