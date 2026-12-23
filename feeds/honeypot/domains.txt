@@ -131,3 +131,4 @@
 1	hash.net
 1	idna.info
 1	android.googlesource.com
+1	bugs.launchpad.net

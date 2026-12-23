@@ -20,3 +20,4 @@
 1	www.facebook.com
 1	crl.geotrust.com
 1	android.googlesource.com
+1	bugs.launchpad.net
