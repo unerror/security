@@ -1,15 +1,11 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 133549
+    "events": 109945
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 93396
-  },
-  {
-    "asn_org": "Owl Limited",
-    "events": 69817
+    "events": 91074
   },
   {
     "asn_org": "Bunea TELECOM SRL",
@@ -17,7 +13,7 @@
   },
   {
     "asn_org": "OVH SAS",
-    "events": 53645
+    "events": 54834
   },
   {
     "asn_org": "VPS Dedicated LLC",
@@ -25,58 +21,62 @@
   },
   {
     "asn_org": "Google LLC",
-    "events": 39376
+    "events": 41316
+  },
+  {
+    "asn_org": "Owl Limited",
+    "events": 39225
   },
   {
     "asn_org": "Banatsync Srl",
-    "events": 35314
+    "events": 35338
   },
   {
     "asn_org": "DinaHosting S.L.",
     "events": 34773
   },
   {
-    "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 29397
+    "asn_org": "Hetzner Online GmbH",
+    "events": 30236
   },
   {
-    "asn_org": "Hetzner Online GmbH",
-    "events": 29209
+    "asn_org": "Pfcloud UG (haftungsbeschrankt)",
+    "events": 29117
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 24165
+    "events": 24133
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 16171
+    "events": 15869
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15292
+    "events": 15162
   },
   {
     "asn_org": "M247 Europe SRL",
-    "events": 15061
+    "events": 14923
   },
   {
     "asn_org": "CNSERVERS LLC",
-    "events": 14875
+    "events": 14263
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 14571
+    "events": 14250
   },
   {
     "asn_org": "Gigabit Hosting Sdn Bhd",
-    "events": 12159
+    "events": 12541
+  },
+  {
+    "asn_org": "Censys, Inc.",
+    "events": 10628
   },
   {
     "asn_org": "Cloudflare, Inc.",
-    "events": 11126
-  },
-  {
-    "asn_org": "PE Skurykhin Mukola Volodumurovuch",
-    "events": 10703
+    "events": 10435
   }
 ]
