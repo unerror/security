@@ -1,82 +1,82 @@
 [
   {
-    "asn_org": "IONOS SE",
-    "events": 230578
-  },
-  {
     "asn_org": "DigitalOcean, LLC",
-    "events": 134216
+    "events": 134030
   },
   {
     "asn_org": "Owl Limited",
-    "events": 130561
+    "events": 99729
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 101831
-  },
-  {
-    "asn_org": "OVH SAS",
-    "events": 52503
-  },
-  {
-    "asn_org": "Banatsync Srl",
-    "events": 51830
+    "events": 98019
   },
   {
     "asn_org": "Bunea TELECOM SRL",
-    "events": 49646
+    "events": 56723
+  },
+  {
+    "asn_org": "OVH SAS",
+    "events": 53093
+  },
+  {
+    "asn_org": "Banatsync Srl",
+    "events": 52541
   },
   {
     "asn_org": "VPS Dedicated LLC",
-    "events": 43862
+    "events": 43364
   },
   {
     "asn_org": "Google LLC",
-    "events": 39657
+    "events": 41580
   },
   {
     "asn_org": "DinaHosting S.L.",
-    "events": 34205
+    "events": 34773
   },
   {
     "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 30143
+    "events": 29743
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 24248
-  },
-  {
-    "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 18917
+    "events": 23868
   },
   {
     "asn_org": "Hetzner Online GmbH",
-    "events": 18254
+    "events": 23142
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 16421
-  },
-  {
-    "asn_org": "CNSERVERS LLC",
-    "events": 15914
+    "events": 16661
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15573
+    "events": 15507
+  },
+  {
+    "asn_org": "CNSERVERS LLC",
+    "events": 15466
   },
   {
     "asn_org": "M247 Europe SRL",
-    "events": 14854
-  },
-  {
-    "asn_org": "Cloudflare, Inc.",
-    "events": 14082
+    "events": 14977
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 13348
+    "events": 14069
+  },
+  {
+    "asn_org": "Cloudflare, Inc.",
+    "events": 13690
+  },
+  {
+    "asn_org": "Alferov Aleksey Aleksandrovich",
+    "events": 13318
+  },
+  {
+    "asn_org": "Gigabit Hosting Sdn Bhd",
+    "events": 11778
   }
 ]
