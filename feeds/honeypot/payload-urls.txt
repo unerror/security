@@ -9,8 +9,8 @@
 12	https://best-proxies.ru/faq/#from
 10	http://45.43.154.6:8080/api/ping
 10	http://160.202.114.76/qkuys.sh
+9	http://16.216.65.169/qkuys.sh
 8	https://www.nokia.com/genomecrawler
-8	http://16.216.65.169/qkuys.sh
 7	http://api.ipify.org
 7	http://icanhazip.com
 7	http://ifconfig.me/ip
