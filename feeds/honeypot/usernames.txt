@@ -1,15 +1,15 @@
-2508	root
-290	admin
-193	ubuntu
-179	contec
-73	user
+2451	root
+288	admin
+199	contec
+186	ubuntu
+70	user
 46	deploy
 43	test
 28	user1
 22	claude
-21	support
+20	support
 19	admin1
-19	guest
+18	guest
 18	postgres
 17	ftpuser
 16	debian
@@ -17,18 +17,18 @@
 16	minecraft
 15	developer
 14	administrator
+14	git
 14	oracle
 14	user2
 13	frappe
-13	git
 12	mysql
 12	openclaw
 12	pi
 12	server
-12	telecomadmin
 12	testuser
 12	trader
 12	username
+11	telecomadmin
 10	deployer
 10	operator
 10	steam
@@ -38,6 +38,7 @@
 9	zalee	
 8	appuser
 8	devops
+8	dolphinscheduler
 8	fastuser
 8	hadoop
 8	kingbase
@@ -67,13 +68,15 @@
 6	web
 6	webadmin
 6	www
+5	GET / HTTP/1.1
 5	amax
+5	analise
 5	auston
 5	camryn
 5	david
+5	gitlab
+5	influxdb
 5	kain
-5	kirstyn
-5	margo
 5	myia
 5	mykala
 5	presley
@@ -82,7 +85,8 @@
 5	stetson
 5	tayler
 5	tristin
-4	GET / HTTP/1.1
+5	yehuda
+4	Accept-Encoding: gzip
 4	User-Agent: nerva/1.0
 4	admin2
 4	agent
@@ -94,7 +98,3 @@
 4	bob
 4	chris
 4	codex
-4	crafty
-4	customer
-4	dolphinscheduler
-4	esuser
