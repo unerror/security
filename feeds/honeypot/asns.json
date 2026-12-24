@@ -1,82 +1,82 @@
 [
   {
     "asn_org": "IONOS SE",
-    "events": 255438
-  },
-  {
-    "asn_org": "Owl Limited",
-    "events": 162990
+    "events": 230578
   },
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 128597
+    "events": 134216
+  },
+  {
+    "asn_org": "Owl Limited",
+    "events": 130561
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 100466
-  },
-  {
-    "asn_org": "Bunea TELECOM SRL",
-    "events": 56432
+    "events": 101831
   },
   {
     "asn_org": "OVH SAS",
-    "events": 51891
-  },
-  {
-    "asn_org": "VPS Dedicated LLC",
-    "events": 45466
-  },
-  {
-    "asn_org": "Google LLC",
-    "events": 35385
+    "events": 52503
   },
   {
     "asn_org": "Banatsync Srl",
-    "events": 35205
+    "events": 51830
   },
   {
-    "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 30416
+    "asn_org": "Bunea TELECOM SRL",
+    "events": 49646
+  },
+  {
+    "asn_org": "VPS Dedicated LLC",
+    "events": 43862
+  },
+  {
+    "asn_org": "Google LLC",
+    "events": 39657
   },
   {
     "asn_org": "DinaHosting S.L.",
-    "events": 26130
+    "events": 34205
+  },
+  {
+    "asn_org": "Pfcloud UG (haftungsbeschrankt)",
+    "events": 30143
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 24238
+    "events": 24248
   },
   {
     "asn_org": "Alferov Aleksey Aleksandrovich",
-    "events": 22928
-  },
-  {
-    "asn_org": "SS-Net",
-    "events": 16962
+    "events": 18917
   },
   {
     "asn_org": "Hetzner Online GmbH",
-    "events": 16643
+    "events": 18254
   },
   {
     "asn_org": "Amazon.com, Inc.",
-    "events": 16404
+    "events": 16421
   },
   {
     "asn_org": "CNSERVERS LLC",
-    "events": 15937
+    "events": 15914
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15841
-  },
-  {
-    "asn_org": "Tc Datacenter Limited",
-    "events": 15341
+    "events": 15573
   },
   {
     "asn_org": "M247 Europe SRL",
-    "events": 14650
+    "events": 14854
+  },
+  {
+    "asn_org": "Cloudflare, Inc.",
+    "events": 14082
+  },
+  {
+    "asn_org": "Space Web LLC",
+    "events": 13348
   }
 ]
