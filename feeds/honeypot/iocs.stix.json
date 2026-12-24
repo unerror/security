@@ -1,15 +1,15 @@
 {
   "type": "bundle",
-  "id": "bundle--4618e820-21de-475e-b570-972b380fa410",
+  "id": "bundle--761e2fa5-255c-4ffa-8dc9-22a78bec9091",
   "spec_version": "2.1",
   "objects": [
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--be085829-a934-406f-808c-fda7cd4ce570",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--29fec0ae-c4fc-4e75-b655-0f3fe2f07c17",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload adbhoney",
       "pattern": "[file:hashes.'SHA-256' = '858cd908e1ef703f00faec7da9e644a699e88980069cbe7a4c03cd15254930cd']",
       "pattern_type": "stix",
@@ -20,10 +20,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c1fcdaed-e09f-41ad-ad2a-12d5704f8365",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--dfde561d-9a1e-4c31-a283-6920179b4167",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload cowrie",
       "pattern": "[file:hashes.'SHA-256' = '9d1c733aee16b33c0a0687e561b4dc9fdc9f365387a5e76ee1985d0d7096cc05']",
       "pattern_type": "stix",
@@ -34,10 +34,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--6a124cb4-2df0-4579-bdb4-0acf98222c48",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--033c9436-ee94-475e-83a4-711520577297",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload cowrie",
       "pattern": "[file:hashes.'SHA-256' = '1170ccead530311072b8e18bbd95c6eea4edfed1eb024f82cafdca0f5b253052']",
       "pattern_type": "stix",
@@ -48,110 +48,12 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a4716eb7-eaef-4867-86ba-dd27981cf3c2",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '4cd1dc3f09ad5aa27e8f62984b1a64a2ad942c19cb153376847e0659a124d91d']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--8c92d4df-5462-4221-bc2b-4348e03f7302",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = 'a9900cb1aad4f0426d1f85866e6ccf96fe912c5839e5df6be6a68353d45469c1']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--78ad7bff-c87c-44c8-b2d4-4431821f503e",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '84511c2cc46131599a8ff7b7318cb185d0c88fed3e39567a1a127ebdacd61637']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--b0ac1908-1547-48c5-8a54-ab5cb05a11ca",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = 'c8a52ff87f49218b7caa437bd8512e785d370dd5729cfc2dcad01b5966f96f22']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--cc0c9c66-ba77-487f-89c2-f8c71c3f9a77",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '12fe1ef388606e7987dc64e989e9636a5bc1f24361d2961676d888370e5db802']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--8d613772-9e08-4841-b831-7fd28a0c2029",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = 'fe8c043bd72d3650ba5368059785693b63071d2e159bbc720e5027ab5013bfc5']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--7a3b208f-4238-4d2f-b1c9-e97c902c9c5f",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '77b7d759bea2c6cc8efb1b576fda552a01226fbbe4933db27802209e65efcdb7']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--86e51599-13ec-4ad2-bd17-4bb48e067f32",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--8eeffd63-585e-4d73-91bd-2ef43a5b2263",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload dionaea",
-      "pattern": "[file:hashes.'SHA-256' = '8db4fa7b77977e3732efc54b2dfb605260f4ccd1c04c42089dd725f77023cb7a']",
+      "pattern": "[file:hashes.'SHA-256' = '86d5370453e4c7e7802ee05005e33e1718d1627e60f6fc8a8e5323c8c5fa10a5']",
       "pattern_type": "stix",
       "labels": [
         "malicious-activity"
@@ -160,54 +62,12 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--83299dee-73cd-4532-9412-a499631d9f05",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload dionaea",
-      "pattern": "[file:hashes.'SHA-256' = '4d2cdc075a56a463d657a7bfe0417a89e804c99f829438ecd8c8341a41a61c5f']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--d8a1f2ed-ac80-456b-b3bc-f690ce2eb03b",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload dionaea",
-      "pattern": "[file:hashes.'SHA-256' = 'e49616a226e96bfa2b59f0b5efa9e9cb50d14f5e8c2ea507aa748c559c69d12d']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--54edd0b7-a7cb-48a6-a49d-b1dc80b8f90e",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload dionaea",
-      "pattern": "[file:hashes.'SHA-256' = 'c477f092669682d02033c8410fee3739e67adc5045519081e53b71adfdb0c340']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--2ab1de1b-57b0-46bd-a7fa-923263cb5f5d",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--5b3bcd9d-4e6c-4dc2-95f8-b4e0cf1365e6",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '0dea286847f67e5f178f2c448b4fcfb128b2391ebb332f362b8ca60e5c5a6562']",
+      "pattern": "[file:hashes.'SHA-256' = 'd7f98e379c400c13340781ccb65017c000330824ea26680866b9d3e43d641721']",
       "pattern_type": "stix",
       "labels": [
         "malicious-activity"
@@ -216,332 +76,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c5b4afd2-5f63-4880-b514-426b2fd62615",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '5d91ab412fb2c2ad1eef00535a67df4474fb3806b5e91a69cc31d5aa24a4b3c0']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--bbf546d9-4ac2-4f14-8522-d57aedc0e0e9",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '918a4550b2dc8cfbdcc816cba4eead12a8cf05dd17aec821846f2b8a55874de2']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--3626adda-90ac-4c37-9059-055afe6191c0",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = 'baa130c434795a999ca4899157023d5e192eaa7583247e2400953d19f6d4423a']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--25d6ba46-c99e-49eb-b003-0c1865613958",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '5d2fa90f7aca8c4d2f0e9692ff1880fc96970f99ae9b6e4158cb8a65bb0b24fe']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--ddcaf061-aa0a-4b20-aeb7-e241b8b64a64",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '10909958ce75d569b1c3ac8dd6a25057f09844560c5b2529a754bf8e08db4047']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--8a1fa100-806a-44c6-a1e3-4748d6c59bcc",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = 'f8c6b3a664f4c0a129e9d96f310c00554c14714b116875e9f2511be1415b5f6b']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--e0248247-d3e5-452d-9842-e9a059c169b6",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '41848f98ce5399ffb2f8338bd8679f9d3f36de6714a187701cdab5797878c3c5']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--bb6d8dd9-3ac4-4d4d-a040-8d1a16e56e3d",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload dionaea",
-      "pattern": "[file:hashes.'SHA-256' = '107f913d15442a5d094f750a8a324d67eec79e89fbb884e701f56eb7d385da37']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--0ab3b889-4298-41ea-a186-f1d80b7e452d",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '9b59a5aa5385b1e0e93ba2b52d7b2cfbe0d224220ebb1fcb8dc01fcbe23c5bd7']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--2da5930c-dffd-4f28-bf3f-13f33b1b3397",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '8088fb1e30cd63bbb569b3084d6d6e88f68b8e6b0a49d7a412ff1f0b494ab0fb']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--3142817b-bb38-4882-9255-b192a7bb0009",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = 'dfb83cc16f34851e7a834a003319bc092b1dd63cfe4c48b56421fd6625b3f21e']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--f28f8c91-5a60-49c2-ace4-e20efa958500",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload WannaCry",
-      "pattern": "[file:hashes.'SHA-256' = '7f45d112de4bb9aec75ce9e2f22997d10d383fc82c357d1c1f97ea5a10132663']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--ebce5fcc-0767-474c-8e84-602edc30f13a",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = 'd5941bffdb03fac0b4624185c52abf81a35ee476a02be52109486816047e437f']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--e6002dd3-e851-4ab7-bfd6-564969e647db",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = 'd8c34b12bff8d154bd6ff45030a7ae6c10b3991aa24716cf231e7e431738cba6']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--45d11353-cd6e-4424-a39a-72d418558476",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '4ab4e6f7e450495b9ae040be20dfb0d04d42fe149ac3cf01e03486e8114dd731']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--3b2a0f9a-85fa-496e-a547-2a56e0214a58",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '9d4e65c24ebb2b1346d44f0c3baed96ec38f47e6d67f4beb0ebc6b65b3f70a07']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--7946e2f5-727d-4de9-bc04-6751b5cc0d71",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload dionaea",
-      "pattern": "[file:hashes.'SHA-256' = '18d77459976d74230bd5e4336af09ad6a8142f83daa0ed77c5516a08ab198eba']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--efbb1b91-94bb-48eb-9fa1-80844c909639",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '8ba5e5592b49e8b4950b1c8062a57849aeddff746a0ebfeb2df5061ae254ce94']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--423f946d-0020-4331-8d68-148354a9b497",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = 'f779614409376b7ae5a35806214fc5c0f4dc55aa1e2b018e3020a712b11ff700']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--f07d8d1f-3889-4708-bde5-9f9adc76de43",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '95aec9e68f7b95b94e3607f8ac60fa6881fe7345068b1b53a155d1e356b9a81d']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--90188806-7430-401d-9472-514f90c8627b",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = 'a4d8e264c02d0928bd374de4cf1a15035c56cca170195838791e5c35206529d7']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--e184e867-4f4c-4e0f-ae65-8f72766eee72",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = 'e18dbab80b6a24ae0a7c8e354168f60b72c2baad0fdf0b86ebd9e8f568ad5878']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--bb03ed8d-ed4d-4abb-92bf-36bc47fa1648",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload cowrie",
-      "pattern": "[file:hashes.'SHA-256' = '3e6ee924449986d7b882807bd93c865e6b9cfc4eb76816d58ee5ab2c12384c76']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--0dd5caa5-6a2d-4423-b3ad-541d2245ab5d",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--6d030b90-cfc2-4f94-963e-75f94f36ad7e",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload cowrie",
       "pattern": "[file:hashes.'SHA-256' = '7e97264915947becacb15d43c21d90057732f5f594d44e75384ef954c0e59040']",
       "pattern_type": "stix",
@@ -552,10 +90,80 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--240b625d-3f77-4b31-80e5-9f7241737406",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--a9e88ead-b948-4b79-8f17-50fec85624a9",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload cowrie",
+      "pattern": "[file:hashes.'SHA-256' = '3e6ee924449986d7b882807bd93c865e6b9cfc4eb76816d58ee5ab2c12384c76']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f70453d0-f810-435a-b81a-c607e1b58c11",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload cowrie",
+      "pattern": "[file:hashes.'SHA-256' = '95aec9e68f7b95b94e3607f8ac60fa6881fe7345068b1b53a155d1e356b9a81d']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7528edd1-4631-4f6c-af8e-f42ce314f18e",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload cowrie",
+      "pattern": "[file:hashes.'SHA-256' = 'a4d8e264c02d0928bd374de4cf1a15035c56cca170195838791e5c35206529d7']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89336691-24e3-4a5f-a446-1a4610316972",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload cowrie",
+      "pattern": "[file:hashes.'SHA-256' = 'e18dbab80b6a24ae0a7c8e354168f60b72c2baad0fdf0b86ebd9e8f568ad5878']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2447f5dc-3e54-4cd8-b693-95734a8ba503",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload cowrie",
+      "pattern": "[file:hashes.'SHA-256' = 'f779614409376b7ae5a35806214fc5c0f4dc55aa1e2b018e3020a712b11ff700']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96532ab2-e85d-4a45-820b-927bdaafdd0f",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload WannaCry",
       "pattern": "[file:hashes.'SHA-256' = '1dd001ef5ae3fdc07d44feae5246b23f199e01ce4f7e2b7dd5a354f7aea227fa']",
       "pattern_type": "stix",
@@ -566,10 +174,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--9fb995eb-cb77-4de1-8dce-b79af67e05b9",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--3acb4e1c-7414-4bb3-9875-683c42ffce11",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload adbhoney",
       "pattern": "[file:hashes.'SHA-256' = 'a15746bb6afa81e401c0becffe845039f8c21512cfbd8fb9774b710405e0269e']",
       "pattern_type": "stix",
@@ -580,10 +188,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--479b46d6-a291-4a1b-ae60-b57f784cea7c",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--363158b4-8fbf-455d-907b-4fbee0356d86",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload WannaCry",
       "pattern": "[file:hashes.'SHA-256' = 'c0f31771fbc18ba5e68ff7cd29cdf82bc2806a5b6652019ba820ab6146474bee']",
       "pattern_type": "stix",
@@ -594,10 +202,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--aecd5bf7-e650-4488-b243-3058202b8c89",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--3e1664f4-6baa-4b87-8252-e3d05536f10a",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload adbhoney",
       "pattern": "[file:hashes.'SHA-256' = '71b119af4669e8aa86e8b94805829430dfb943e0c2316db9b3cf664e2c355920']",
       "pattern_type": "stix",
@@ -608,10 +216,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--0227b7d9-ff41-434a-a19c-086026f0131b",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--81db1ac5-82d1-4ef7-b323-aedf8595048a",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload WannaCry",
       "pattern": "[file:hashes.'SHA-256' = 'c042ff85ba7a6894f6aed99da09f2d0cb6a1915f1aebd75fd47e14380db151f7']",
       "pattern_type": "stix",
@@ -622,10 +230,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--2ebfec6b-875f-48fd-a931-193b72e92636",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--7108420e-eccf-4c51-b967-56aefb9a414f",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = '0a07365cc01fa9fc82608ba4019af499']",
       "pattern_type": "stix",
@@ -636,10 +244,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--3ab5d7c4-6cce-4255-b948-3ebe381080fe",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--86bd37e7-f660-40a6-89e9-dde4f45c42ea",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = 'f02b0c4629050efa53687c1acd216b58']",
       "pattern_type": "stix",
@@ -650,24 +258,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--4e3e3051-5f71-4cb6-80d8-8e55959cb009",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "SSH client fingerprint",
-      "pattern": "[x-ssh-client-fingerprint:value = '16443846184eafde36765c9bab2f4397']",
-      "pattern_type": "stix",
-      "labels": [
-        "botnet"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--3cb5480e-ac65-4660-b798-9417ff07069b",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--915dfe24-29c8-4c0d-b3e8-8ba296d30230",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = '0425c279610910d2d9aef3b285e59b86']",
       "pattern_type": "stix",
@@ -678,10 +272,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--afd74ca1-c5ac-4e0d-8fae-dbc220170a4c",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--5e830f5f-e79d-4637-aabf-e09aee4ce9af",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = 'fda360b1b4f4d3455cb75c6e7edb1d11']",
       "pattern_type": "stix",
@@ -692,10 +286,24 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--1e507a78-ab02-4833-9f04-144beee13b32",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--f887efa6-cd58-48d1-b5bc-5c0c5999cc2a",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "SSH client fingerprint",
+      "pattern": "[x-ssh-client-fingerprint:value = '16443846184eafde36765c9bab2f4397']",
+      "pattern_type": "stix",
+      "labels": [
+        "botnet"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fdf77aec-5e43-47b2-acc7-4fb72c17028c",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = '2ec37a7cc8daf20b10e1ad6221061ca5']",
       "pattern_type": "stix",
@@ -706,10 +314,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f7c9d644-2d22-4a89-a0f3-4cd6199e7c85",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--dcd21a7c-30fa-4906-be97-f11fa1dbc567",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = 'bf7dbf67fa9b26ee9f9deb99c49320ba']",
       "pattern_type": "stix",
@@ -720,10 +328,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--11495bc1-06a5-4965-9382-cc875bb1c877",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--d96719b4-9e69-4bc4-81fa-ada2b0ed9d8d",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = 'f555226df1963d1d3c09daf865abdc9a']",
       "pattern_type": "stix",
@@ -734,10 +342,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--beff9ecd-7147-48ce-904f-764077706cfa",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--82e13783-6b2b-4a95-88bc-887ce972e7e9",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = '7d01d047ace68f3151ea773e1e0d4838']",
       "pattern_type": "stix",
@@ -748,10 +356,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--eea51b3c-328a-4541-9dd4-9d43b40ccbfb",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--09ab1f54-4109-4a90-accc-9fd1cfc68c7c",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = '3356ae6145fa86124298066e281ea2d9']",
       "pattern_type": "stix",
@@ -762,10 +370,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--6fbad784-3f27-403a-9b6e-f31eea30c031",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--fcea2fc8-b8a0-455d-9bab-d22fccc5aed7",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = '89da11ae925d8e42f773c1908a42c97c']",
       "pattern_type": "stix",
@@ -776,10 +384,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b7e93e82-abcb-428a-8bb5-38d99e694859",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--01952740-551b-47cd-bf69-d70e19558952",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = 'e788c657d1a22971d5026526ffd2e918']",
       "pattern_type": "stix",
@@ -790,10 +398,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c01c77bc-0e85-4f94-9b45-ecbb21832cf4",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--5fd32eda-e4a4-463b-93b5-6e562036a23a",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = '084386fa7ae5039bcf6f07298a05a227']",
       "pattern_type": "stix",
@@ -804,10 +412,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--1445e264-6c96-4b8b-8e7e-a01776041b42",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--bd30a092-1074-4573-9a62-ea82f07f622d",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = 'dd9bcf093c355da7000132131cb36fd0']",
       "pattern_type": "stix",
@@ -818,178 +426,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--5236f781-ef2c-4f52-b151-aac36a4617a6",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "SSH client fingerprint",
-      "pattern": "[x-ssh-client-fingerprint:value = 'f1e5e9d24e5e345e8745613bde22d532']",
-      "pattern_type": "stix",
-      "labels": [
-        "botnet"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--a2297dc2-66b6-4e44-a9b7-b03e0087f3b4",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "SSH client fingerprint",
-      "pattern": "[x-ssh-client-fingerprint:value = '6372ee6957562199b2fb773b0be1bf34']",
-      "pattern_type": "stix",
-      "labels": [
-        "botnet"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--90a859ba-c02b-4e3b-8737-4ae4e7cab02f",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "SSH client fingerprint",
-      "pattern": "[x-ssh-client-fingerprint:value = '98f63c4d9c87edbd97ed4747fa031019']",
-      "pattern_type": "stix",
-      "labels": [
-        "botnet"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--60ed5429-465d-4558-868d-d7da16ab6e50",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "SSH client fingerprint",
-      "pattern": "[x-ssh-client-fingerprint:value = 'ae8bd7dd09970555aa4c6ed22adbbf56']",
-      "pattern_type": "stix",
-      "labels": [
-        "botnet"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--b3b6236b-5e74-47ca-b465-cf8acd27f746",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "SSH client fingerprint",
-      "pattern": "[x-ssh-client-fingerprint:value = 'b21d7cdcc8133dc2b430d1a039fece20']",
-      "pattern_type": "stix",
-      "labels": [
-        "botnet"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--1307e6d1-b6ef-4552-be90-5cc12a082e07",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "SSH client fingerprint",
-      "pattern": "[x-ssh-client-fingerprint:value = 'e54ef3ec27fe1fea7ab64d3fa05359fd']",
-      "pattern_type": "stix",
-      "labels": [
-        "botnet"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--b0c61e06-e353-42b3-8ad2-f59dfcf26527",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "SSH client fingerprint",
-      "pattern": "[x-ssh-client-fingerprint:value = '2aec6b44b06bec95d73f66b5d30cb69a']",
-      "pattern_type": "stix",
-      "labels": [
-        "botnet"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--e92f5b19-c322-43ca-b9c1-6b6f6ee48d5a",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "SSH client fingerprint",
-      "pattern": "[x-ssh-client-fingerprint:value = '39810c8bc443678b01c3b856ad168ba9']",
-      "pattern_type": "stix",
-      "labels": [
-        "botnet"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--caaedd8a-0899-4187-90c3-a8a450c6e699",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "SSH client fingerprint",
-      "pattern": "[x-ssh-client-fingerprint:value = '4c94058d5e9e31659879f79fd5b46084']",
-      "pattern_type": "stix",
-      "labels": [
-        "botnet"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--e8861755-d44b-4b7e-bde1-90acbfbf0ca0",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "SSH client fingerprint",
-      "pattern": "[x-ssh-client-fingerprint:value = '52c99fce46b6758a467102ce5bd1c565']",
-      "pattern_type": "stix",
-      "labels": [
-        "botnet"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--11c72268-e186-4d7a-b8c5-6f05db74d06a",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "SSH client fingerprint",
-      "pattern": "[x-ssh-client-fingerprint:value = '7216c7c473918b4f83d1139b3c70dbf9']",
-      "pattern_type": "stix",
-      "labels": [
-        "botnet"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--f0d606d8-c3c6-425b-a853-3e507b676550",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "SSH client fingerprint",
-      "pattern": "[x-ssh-client-fingerprint:value = '9052c4ab4164c78256e71143dcfc7eac']",
-      "pattern_type": "stix",
-      "labels": [
-        "botnet"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--33525c6a-9863-4795-92af-78daf1857969",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--a6935d5d-5549-4e21-92b7-4679c7c0e1a8",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = '98ddc5604ef6a1006a2b49a58759fbe6']",
       "pattern_type": "stix",
@@ -1000,10 +440,150 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--4b5e4b73-548e-48f4-894a-b8fa7d5b90ce",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--26846cd2-4cba-4c49-a77d-42a5e3bddb47",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "SSH client fingerprint",
+      "pattern": "[x-ssh-client-fingerprint:value = 'ae8bd7dd09970555aa4c6ed22adbbf56']",
+      "pattern_type": "stix",
+      "labels": [
+        "botnet"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e84ea03e-fead-4674-b714-6e630bd1f571",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "SSH client fingerprint",
+      "pattern": "[x-ssh-client-fingerprint:value = 'b21d7cdcc8133dc2b430d1a039fece20']",
+      "pattern_type": "stix",
+      "labels": [
+        "botnet"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d38c687-7b08-47fe-93b2-6d84549813d4",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "SSH client fingerprint",
+      "pattern": "[x-ssh-client-fingerprint:value = 'e54ef3ec27fe1fea7ab64d3fa05359fd']",
+      "pattern_type": "stix",
+      "labels": [
+        "botnet"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16bd53f8-8c4b-4321-ac52-824c2b5e1599",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "SSH client fingerprint",
+      "pattern": "[x-ssh-client-fingerprint:value = 'f1e5e9d24e5e345e8745613bde22d532']",
+      "pattern_type": "stix",
+      "labels": [
+        "botnet"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b2a0a13-de48-4258-adbd-de8778889da2",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "SSH client fingerprint",
+      "pattern": "[x-ssh-client-fingerprint:value = '2aec6b44b06bec95d73f66b5d30cb69a']",
+      "pattern_type": "stix",
+      "labels": [
+        "botnet"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--34c6ee12-404d-41dc-a351-f33abc345eb5",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "SSH client fingerprint",
+      "pattern": "[x-ssh-client-fingerprint:value = '39810c8bc443678b01c3b856ad168ba9']",
+      "pattern_type": "stix",
+      "labels": [
+        "botnet"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--747f3983-f8fe-481e-a60c-70400ff9f834",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "SSH client fingerprint",
+      "pattern": "[x-ssh-client-fingerprint:value = '4c94058d5e9e31659879f79fd5b46084']",
+      "pattern_type": "stix",
+      "labels": [
+        "botnet"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32007f05-e779-4286-a04c-a14b60b3978b",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "SSH client fingerprint",
+      "pattern": "[x-ssh-client-fingerprint:value = '52c99fce46b6758a467102ce5bd1c565']",
+      "pattern_type": "stix",
+      "labels": [
+        "botnet"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ce0949e-e58e-475a-856a-1863a61ce381",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "SSH client fingerprint",
+      "pattern": "[x-ssh-client-fingerprint:value = '7216c7c473918b4f83d1139b3c70dbf9']",
+      "pattern_type": "stix",
+      "labels": [
+        "botnet"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ff552c8-50d7-40e7-b214-f79c12003b74",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "SSH client fingerprint",
+      "pattern": "[x-ssh-client-fingerprint:value = '9052c4ab4164c78256e71143dcfc7eac']",
+      "pattern_type": "stix",
+      "labels": [
+        "botnet"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--83fa3524-9a01-407d-a06a-6ba75d921826",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = 'a20aced7c9824fd804f59e68dd801ad3']",
       "pattern_type": "stix",
@@ -1014,10 +594,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a7f2d754-1702-4e68-86f9-951701ac1ca6",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--7e2101d4-9574-4efc-a3d9-04c2cced855f",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = 'b7ecb387a4d7bed8e546b94f9b40877a']",
       "pattern_type": "stix",
@@ -1028,10 +608,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c1023e72-33f4-46fa-8f27-5cf180c70560",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--47425a67-67c8-4598-b060-cbff1ddbc216",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = 'b8069e0b946242e63cf891f54883713b']",
       "pattern_type": "stix",
@@ -1042,10 +622,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e97403c6-4135-4875-8110-1bcd9ca853c5",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--7c23d4d1-ed75-438a-9b3f-0c4f6118be95",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = 'bc9e7273cde22b1209d6673b5fd10bd5']",
       "pattern_type": "stix",
@@ -1056,24 +636,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--af264c67-22c9-4277-bd38-12d655f2c45e",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "SSH client fingerprint",
-      "pattern": "[x-ssh-client-fingerprint:value = 'e37f354a101aff5871ba233aa82b84ec']",
-      "pattern_type": "stix",
-      "labels": [
-        "botnet"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--eb7295c6-de1a-48a6-8bca-5f27110b8d97",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--5b96b995-0519-45f1-a1bb-aef0b540253d",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "SSH client fingerprint",
       "pattern": "[x-ssh-client-fingerprint:value = 'ec9ea89c70f5fc71cf61061bff5e4740']",
       "pattern_type": "stix",
@@ -1084,10 +650,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--98fd67d0-e6ad-48fa-a861-a345ceb6a67d",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--e7e87c69-845b-4203-b086-d5e10640aa8c",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://77.239.124.167/apk.sh']",
       "pattern_type": "stix",
@@ -1098,10 +664,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--08bfa643-b172-4495-a022-75f96d19e895",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--eca36d38-d92a-4b15-8284-98370b69e19f",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://77.239.124.167/superior.apk']",
       "pattern_type": "stix",
@@ -1112,10 +678,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e1404e37-ef23-400f-be89-b8bc5db17951",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--6e465b27-eb3a-4a22-8e3e-92f6816611e5",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com']",
       "pattern_type": "stix",
@@ -1126,10 +692,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--66009178-5299-4821-b0b6-f8ca95005011",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--131534cd-0913-4f06-82e4-6228e8973cd5",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwff.com']",
       "pattern_type": "stix",
@@ -1140,10 +706,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a0638a52-9ca1-4ca4-9d56-5d57759061b6",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--6500d851-9405-4b78-906f-6608e6f9086d",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://79.124.40.86/w.sh']",
       "pattern_type": "stix",
@@ -1154,10 +720,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--34149bc2-00d2-427d-a4ec-766c092c464c",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--8c82f993-1942-43bf-bca5-aed9b141ee3e",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://176.97.212.100:24381/adb.sh']",
       "pattern_type": "stix",
@@ -1168,10 +734,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--1dd22c18-3e68-4015-a03f-a9c05f882f30",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--05cec6dc-07ee-45cb-94a2-c5fbb97c7f92",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://45.9.2.239:24381/bins/payloads/w.sh']",
       "pattern_type": "stix",
@@ -1182,10 +748,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--fe72da56-4252-460d-a9d7-1f436c21344c",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--127a9a52-7daf-4963-9b9a-62d87661147f",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://45.9.2.239:24381/bins/payloads/c.sh']",
       "pattern_type": "stix",
@@ -1196,24 +762,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--00d9b643-7138-46d4-b898-b67c69644e72",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'https://best-proxies.ru/faq/#from']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--a64c04dc-0726-48e3-a157-cfc805186c9c",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--2fbe5507-ce67-4035-8af6-397c99ba83f9",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://16.216.65.169/qkuys.sh']",
       "pattern_type": "stix",
@@ -1224,10 +776,24 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--bf4d4b5a-37f0-4ae6-9388-0179272e6c7c",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--64dd7b0e-8a6b-43e8-9e80-c665619d9b91",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'https://best-proxies.ru/faq/#from']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--56868e23-4d88-48cd-830a-c77f7beccaa5",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://45.43.154.6:8080/api/ping']",
       "pattern_type": "stix",
@@ -1238,10 +804,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--62a81341-db72-48e8-a05b-dea4a6c00e05",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--1f47abe5-0b3a-4fe1-9228-c8db9c60eb87",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.202.114.76/qkuys.sh']",
       "pattern_type": "stix",
@@ -1252,10 +818,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--168f4734-210c-439e-b01d-e278ea2ff0fd",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--16928567-ac39-4004-9ab0-4336282098d9",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'https://www.nokia.com/genomecrawler']",
       "pattern_type": "stix",
@@ -1266,10 +832,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d9d09ae2-c614-4900-a7b1-efc4e6fe1eb4",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--01c1d70c-6ca0-40ef-b4cc-1c3b3306a120",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://api.ipify.org']",
       "pattern_type": "stix",
@@ -1280,10 +846,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--adbfc4d9-14a7-4d1d-887c-3c635a1e105a",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--b47f553b-a743-4ace-ab44-3b999e8f3e48",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://icanhazip.com']",
       "pattern_type": "stix",
@@ -1294,10 +860,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--1195b4a8-fa28-439b-848e-09bf7b7c0185",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--bbe6ca9b-038a-4703-a1c8-66d1829cf60a",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://ifconfig.me/ip']",
       "pattern_type": "stix",
@@ -1308,10 +874,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--104f70f4-362c-47cf-b589-7a9532cbdfb1",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--bf09cb62-c0b6-4f90-8849-572bc1052bb6",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'https://1.1.1.1/cdn-cgi/trace']",
       "pattern_type": "stix",
@@ -1322,10 +888,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b934535d-1f0e-44f4-aaf9-ca66e2b7bc32",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--e9066838-628b-41df-8a81-b65c51869cab",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'https://curl.se/docs/alt-svc.html']",
       "pattern_type": "stix",
@@ -1336,10 +902,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--46ce45a1-bc68-4e59-8719-c83907a57459",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--78210725-73cc-4814-adda-368441933f51",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'https://curl.se/docs/http-cookies.html']",
       "pattern_type": "stix",
@@ -1350,10 +916,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f1c9d722-a61a-48dc-8810-29d95492d855",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--00f3bbf6-2644-4ef2-8ea4-396f53e240c1",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'https://xmrig.com/wizard']",
       "pattern_type": "stix",
@@ -1364,10 +930,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ea4f3bb7-f50d-4c06-8dc9-c795e3d710d1",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--96709f20-d347-4d32-9211-886d207b67ca",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://upx.sf.net']",
       "pattern_type": "stix",
@@ -1378,360 +944,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f3209fe5-6461-41e6-be91-96c56ae0c289",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.arc']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--ee490b1e-ccf8-480e-9c23-acab8b6870be",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.arm']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--ed2103a2-072f-4c10-ad84-cbeb9f7cfb0d",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.arm5']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--a2f769c1-0566-4786-9bee-f2c79d27fbc1",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.arm6']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--240229ba-018c-4657-b478-8a4a25491009",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.arm7']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--47348c09-e311-4354-9f81-f40a29e9cbca",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.i486']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--1878b262-6393-4ae6-b1de-cf49ca276fce",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.i586']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--62e56261-cff0-43ab-b04d-99cdb9dee695",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.i686']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--25fc2495-3cf6-42c2-92b7-ef5c68598175",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.m68k']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--b0b8e2ec-b7a2-44e5-9151-7eb0217f666c",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.mips']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--cd1b4caa-aa97-4f0b-9cd1-81012a279082",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.mps64']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--ce1cff72-9072-4b63-9cc1-e1e7986ac6cc",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.mpsl']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--44ea15b3-5ad0-41a9-822a-f5245ad0fee7",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.ppc']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--295db7c6-d5d4-45fb-a043-c4bed600ab7a",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.riscv32']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--14127cbf-3b8c-42c5-ab5d-72cdc1796004",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.riscv64']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--3dfd630c-ecd7-4c9a-8fb8-63596bd95347",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.sh4']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--83de7b89-00cc-4176-86f1-02ef238a8176",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.spc']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--5f0cea91-f058-4a9e-86b3-7e2817e7c3ef",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.x64']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--b5c5588a-4f68-4628-94df-8e95d652dce6",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://%s/mips']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--4d7db4d2-2421-4382-a79c-d2aa507b5aca",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://%s/mipsel']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--db087031-c913-4039-83a4-76a1783d9929",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://%s/telnet.sh']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--4fe16e06-ec45-4333-9cc8-b5d3bed59de9",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://181.15.244.186/css/fonts/i.sh']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--e0a5339f-280d-4657-945e-4d27ac983fb1",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://79.124.40.86/p.apk']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--3a1fd4ae-c679-436f-9050-792678836497",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://176.97.212.100/condi.sh']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--07d76683-047e-44fd-8b1d-f67498699489",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
-      "name": "payload delivery URL",
-      "pattern": "[url:value = 'http://217.216.234.216:9999/a.sh']",
-      "pattern_type": "stix",
-      "labels": [
-        "malicious-activity"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--b1a6664c-d6d1-4346-8101-0ce521f2cab8",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--c2bca572-b2d8-4624-aa30-d8a58cbe4b94",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://93.152.221.21/qkuys.sh']",
       "pattern_type": "stix",
@@ -1742,10 +958,360 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--7cd6dac4-64b5-4885-bd5f-bb3df33e75c4",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--d64d65c9-2711-43e8-b21c-8f4e87261293",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.arc']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--043f5876-7f71-48ac-b20a-65a3041b8ffb",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.arm']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b62ccb8-8a5f-492b-b5bb-6634ac47cbe4",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.arm5']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e8195d2-446d-43a4-840e-e255b8b6aab7",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.arm6']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc817615-c63b-42e6-bf33-1eba598fb14c",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.arm7']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c3dbd53-1f21-4c16-a43c-ccac126ae14a",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.i486']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3cec2016-6882-4feb-bd9a-45a8e393935d",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.i586']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c4171612-10e1-451b-b3fd-f449094825de",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.i686']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5412cb40-79e4-48b4-b43b-ec60d58aba93",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.m68k']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21a082e0-2ebc-42c1-9b0e-049cd61f51b5",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.mips']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ecae9d0-90f7-4e1b-a776-f2eddfc50ca8",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.mps64']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ecff328-179a-4acf-933c-5397e226eaab",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.mpsl']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd988c01-6748-42bc-8cf3-4282406ae8c6",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.ppc']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--564d8133-183a-4ea9-bbc4-bcc491d4715b",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.riscv32']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d453020-0881-4376-bac3-92e50b516314",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.riscv64']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4db06396-35cb-46bc-987f-9c129ca22d03",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.sh4']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74580547-df54-47d8-9631-dc76e55dbe76",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.spc']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f9a6da0-de15-4c3d-8e99-3298808f7b82",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.x64']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24bb946c-fc84-49f9-a99c-7aa611381f8c",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://%s/mips']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bb800e6b-97af-4599-9d4f-c51b650d1953",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://%s/mipsel']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54b3f74c-2f2e-4fca-9f96-0f91ccef3f56",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://%s/telnet.sh']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6506d79-ea1e-472a-bd17-2d538e1e9031",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://181.15.244.186/css/fonts/i.sh']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--956035ae-9ed6-4fd9-ada2-7acdb2059c40",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://79.124.40.86/p.apk']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0430ae4-97d8-4f98-bd0e-adf54e9f4273",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://176.97.212.100/condi.sh']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4ae9639-7709-4a37-bd8a-0803e46180d5",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
+      "name": "payload delivery URL",
+      "pattern": "[url:value = 'http://217.216.234.216:9999/a.sh']",
+      "pattern_type": "stix",
+      "labels": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e7f4e06-8967-44a4-a3d3-1b3d8b0bbac8",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://45.9.2.239:24381/bins/adb/akuma.arm64']",
       "pattern_type": "stix",
@@ -1756,10 +1322,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--9d448bd7-dcd0-493f-a411-e62476695799",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--cda33c32-cf8b-49bf-85ef-237bb04b8589",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'https://infrawat.ch/']",
       "pattern_type": "stix",
@@ -1770,10 +1336,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--76548381-1486-473a-bcdb-3f94ae943232",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--6dd51b67-4c4c-4014-8237-9df7827eda04",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://130.12.183.210/bin+-O+/tmp/gaf;sh+/tmp/gaf`&ipv=0']",
       "pattern_type": "stix",
@@ -1784,10 +1350,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a0292478-3dbb-4eb1-b5c0-2bbeb1f92942",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--58daa518-7dad-40c0-9d91-17e7a7953b90",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://bit.ly/14GZzcT']",
       "pattern_type": "stix",
@@ -1798,10 +1364,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--59cd68f8-c031-4a1e-bb56-9859bc647145",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--86295666-50d0-4ae4-a6af-dcdffc43ef54",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://failsafe.fp.yahoo.com/404.html']",
       "pattern_type": "stix",
@@ -1812,10 +1378,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--906056f1-5c71-484f-91e5-50f1d33c12ed",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--dd82d912-d9d3-4aa1-b8a3-16bc03ab43ce",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://nmap.org/svn/docs/nmap.xsl']",
       "pattern_type": "stix",
@@ -1826,10 +1392,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b04f41ab-6abf-4131-919e-e7f2a3d490e0",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--9892b121-760d-47e6-ac28-9ac48a4970a9",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.202.65.231/qkuys_plain.sh']",
       "pattern_type": "stix",
@@ -1840,10 +1406,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--43b093a4-766c-40c7-b48b-72d93f6d46e0",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--02b0b4d8-05bd-4c87-84dc-ac14e89ad4c8",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.202.65.231:443/h/q9adb/adb']",
       "pattern_type": "stix",
@@ -1854,10 +1420,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--4717a802-4ed1-4c36-9729-2736082227bc",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--66b36923-68be-4b23-845c-a23137307b50",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://httpbin.org/get']",
       "pattern_type": "stix",
@@ -1868,10 +1434,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--bda68288-6967-4490-bde7-4a2933eb7491",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--1f55ca1e-f235-4fdd-8255-071e6d0a42f4",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://azenv.net/']",
       "pattern_type": "stix",
@@ -1882,10 +1448,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--930dc27c-8573-4b25-8606-4c820b0faac9",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--ebe8be38-8346-4e27-b67c-f64cde867697",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'https://apcosys.net']",
       "pattern_type": "stix",
@@ -1896,10 +1462,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--6e54b850-6edb-445d-8238-4848a1c66e07",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--6f2a89f1-fd3e-4cb1-95a5-765a72e1dfb5",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://api.ipify.org?Z71720080460Q1']",
       "pattern_type": "stix",
@@ -1910,10 +1476,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--87e2c4ef-6a5c-48fb-a814-e13c30668eba",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--58f456fb-bb42-419e-8864-c618f0e424b3",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://www.avast.com0']",
       "pattern_type": "stix",
@@ -1924,10 +1490,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b33988bb-128c-4380-924b-1844ecc9d8cf",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--045f97ad-acfa-4cd7-979f-65b462c6da80",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://www.avast.com0/']",
       "pattern_type": "stix",
@@ -1938,10 +1504,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--8453ad83-34f8-4922-9072-81a2aa35a3fe",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--a7a560c4-0ad3-4f84-931b-47717f4c06a4",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://www.onvif.org/ver10/media/wsdl']",
       "pattern_type": "stix",
@@ -1952,10 +1518,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--5a17f076-1010-4155-b1d2-70c724316abe",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--b804bb00-dc11-449b-8267-4aad25a5c410",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://api.9hits.com/test']",
       "pattern_type": "stix",
@@ -1966,10 +1532,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--323747f9-dba8-4234-9057-24ce2d357a0b",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--7547cd9d-a47f-4600-88f7-a70fd5368307",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://proxy.flarevpn.digital:8080/judge']",
       "pattern_type": "stix",
@@ -1980,10 +1546,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ca81e9c0-ab63-41c1-b877-8d6665888c27",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--0cd85d19-f0b3-42b4-9552-2ce3cbc327bc",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://clientapi.ipip.net/echo.php?info=20261031190407']",
       "pattern_type": "stix",
@@ -1994,10 +1560,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e0e21e05-cd6d-4c0e-b2a5-62fdbcf9a84a",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--932cfc8b-c958-4e39-b0ec-918faff8e88f",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh.h']",
       "pattern_type": "stix",
@@ -2008,10 +1574,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e86a384e-b883-486a-a99e-c11148733763",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--31177169-b572-4001-ac7c-1b0a6a0b2099",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://v4.ident.me?Z71720080460Q1']",
       "pattern_type": "stix",
@@ -2022,10 +1588,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--6fffb964-7ed3-4f74-a47c-3f0004cf11ae",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--edbefd92-2ca1-48d6-b9c0-8bec2a61d7ca",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://probe.invalid/']",
       "pattern_type": "stix",
@@ -2036,10 +1602,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f6d8eeb8-01e6-4c18-817b-ba1453a29128",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--772e78b9-561d-4045-95e2-1b17395daa17",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://clientapi.ipip.net/echo.php?info=20261102235855']",
       "pattern_type": "stix",
@@ -2050,10 +1616,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--898dada1-7ae4-4ee6-b8c6-07e1c8e9a04e",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--c07985a5-cc5c-4300-8e74-425432da9ab1",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.119.66.206/bins/net.arc']",
       "pattern_type": "stix",
@@ -2064,10 +1630,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--8c1e0f5c-9fcf-4c7b-a0d1-4739bf21b162",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--34dcc40c-496c-4e7e-b41d-2da5fbd9e1e0",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.119.66.206/bins/net.arm']",
       "pattern_type": "stix",
@@ -2078,10 +1644,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--76f6c79c-4307-4a98-b0cc-2b2ee57ac109",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--4095d494-c159-4bff-a345-781a69dabd46",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.119.66.206/bins/net.arm5']",
       "pattern_type": "stix",
@@ -2092,10 +1658,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--753737d5-bf2b-4797-b0fc-224e9fda9f57",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--35a8ee58-772b-4a2e-ac07-f8d9cfcc90ee",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.119.66.206/bins/net.arm6']",
       "pattern_type": "stix",
@@ -2106,10 +1672,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ef3577d5-5db8-49bf-a634-1f899a85ffe8",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--9a939ca7-4068-4285-9eac-f27f60b94e47",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.119.66.206/bins/net.arm7']",
       "pattern_type": "stix",
@@ -2120,10 +1686,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--74bbfc5e-333a-4e58-83ea-ea18ba55397f",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--616361f0-3d9c-4101-b38f-fc6fe4aec282",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.119.66.206/bins/net.i486']",
       "pattern_type": "stix",
@@ -2134,10 +1700,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--9e61a3b8-a774-44bb-9b5f-d8bac7f4f946",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--3b007d18-7ec2-4831-9e72-4d4021332188",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.119.66.206/bins/net.i686']",
       "pattern_type": "stix",
@@ -2148,10 +1714,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--26b3b82d-fe87-4001-824c-130d1ea9726b",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--34e4f547-5fdc-4ffc-8452-f683313e5eeb",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.119.66.206/bins/net.m68k']",
       "pattern_type": "stix",
@@ -2162,10 +1728,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--507e7b73-1dab-4f2f-aeca-f19f6cb171c0",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--b77f6cdb-8eaa-40a4-95a4-66537236d8fc",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.119.66.206/bins/net.mips']",
       "pattern_type": "stix",
@@ -2176,10 +1742,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--40406283-b9cf-442e-93ff-33fdee8c6ccc",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--2472aee9-6d17-4b06-bf14-8f4314cb1b42",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.119.66.206/bins/net.mpsl']",
       "pattern_type": "stix",
@@ -2190,10 +1756,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ee9d98f1-5b49-481a-9291-f84422cb7b05",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--5bcc4372-5f47-496e-b674-c290a6cbdab5",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.119.66.206/bins/net.ppc']",
       "pattern_type": "stix",
@@ -2204,10 +1770,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--332857d1-0d21-4da7-94e6-eb7b100eee0d",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--7597bfd5-bed0-4ba2-bdae-dee03ca18211",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.119.66.206/bins/net.sh4']",
       "pattern_type": "stix",
@@ -2218,10 +1784,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--7fd49d93-eb1d-4592-8d1d-25592bd5c7b9",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--07b92fd1-4475-44c9-9967-0eced670a1c5",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.119.66.206/bins/net.spc']",
       "pattern_type": "stix",
@@ -2232,10 +1798,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--cffd3117-ce3e-4050-9e81-802adfca61c4",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--957965d5-ce3f-4433-b4f6-971e56aaa682",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.119.66.206/bins/net.x86']",
       "pattern_type": "stix",
@@ -2246,10 +1812,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--bb580da1-1be9-4905-81fa-82aa138b7dfc",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--24a1bc89-5016-4345-b70d-14688ddfec7d",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://160.119.66.206/bins/net.x86_64']",
       "pattern_type": "stix",
@@ -2260,10 +1826,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e718a653-989c-47bf-925d-6a8f75369d37",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--29e36547-7515-40d3-be97-2447dabc7fc6",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://www.ayylmaoTJHSSTasdfasdfasdfasdfasdfasdfasdf.com']",
       "pattern_type": "stix",
@@ -2274,10 +1840,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--103281da-3434-4c1d-b61a-a20881c69de4",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--5ee7d8b2-ad24-45d0-ab68-881bac78c0a9",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'https://duckduckgo.com/']",
       "pattern_type": "stix",
@@ -2288,10 +1854,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--6b7ab80e-3d63-4176-877e-0640798fe407",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--706742c3-445a-421f-b113-faade1be9921",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'https://twitter.com/']",
       "pattern_type": "stix",
@@ -2302,10 +1868,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a5e5771f-fdfd-4129-99c6-1cc3f5cc5278",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--47293f3a-1e2d-4105-b64a-88b73d37bf1c",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'https://www.facebook.com/']",
       "pattern_type": "stix",
@@ -2316,10 +1882,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ffab8a0d-1dd2-4e33-b2d4-2c835d4cf62d",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--85300053-42fc-444c-be41-7f8884dcd7e2",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://192.168.1.71:2869/upnphost/udhisapi.dll?content=uuid:6535c9dc-1637-4f76-aec0-6f7ae75cb85b']",
       "pattern_type": "stix",
@@ -2330,10 +1896,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c3f1cc24-525f-468c-9cbd-35e177e19546",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--c11b84e1-3c7f-4cb1-9b4f-17ec18d086ad",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://[fe80::c4e2:cf06:6977:bc01]:2869/upnphost/udhisapi.dll?content=uuid:6535c9dc-1637-4f76-aec0-6f7ae75cb85b']",
       "pattern_type": "stix",
@@ -2344,10 +1910,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--94a1cfd7-7c56-449c-bb5a-eb8d78ecd41a",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--3a373695-c547-4277-a3d9-0ad5f18fa2c5",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://94.26.106.200/d/xd.arm4']",
       "pattern_type": "stix",
@@ -2358,10 +1924,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a1e778b5-56d7-4463-910d-f1707cba3e9d",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--4e73a099-9e83-4cf9-b400-cd2647a2d40d",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://94.26.106.200/d/xd.arm4;cat']",
       "pattern_type": "stix",
@@ -2372,10 +1938,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--4caa0382-47b7-4bab-abbc-8058b3508628",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--ab949ed3-f075-456b-bab6-3d1d73a95b6f",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://94.26.106.200/d/xd.arm5']",
       "pattern_type": "stix",
@@ -2386,10 +1952,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--612e4715-7ddc-48b8-af72-73677b8f9c4e",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--4d15ea3f-7e66-47b2-8787-64f90f2be3d6",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://94.26.106.200/d/xd.arm5;cat']",
       "pattern_type": "stix",
@@ -2400,10 +1966,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--8daf6e42-9312-4c9e-a542-154d640ba072",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--3773ee53-38d8-4690-a30f-d4f30ef09469",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://94.26.106.200/d/xd.arm6']",
       "pattern_type": "stix",
@@ -2414,10 +1980,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--14175b81-c1b3-4de0-b5c9-67a5c4f9b38b",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--4efaa595-8e39-4bca-8d95-bb562c8bfe21",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://94.26.106.200/d/xd.arm6;cat']",
       "pattern_type": "stix",
@@ -2428,10 +1994,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--348edf04-54a3-4c0c-acaf-6cd10fa6c29d",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--a762fdc0-e4ca-4b2b-9b8c-d4980c8a5a6f",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://94.26.106.200/d/xd.arm7']",
       "pattern_type": "stix",
@@ -2442,10 +2008,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--5065b1cd-19b6-4f1a-82c4-5d1542fe270b",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--def0a808-845b-4d14-87ff-febceb20be24",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://94.26.106.200/d/xd.arm7;cat']",
       "pattern_type": "stix",
@@ -2456,10 +2022,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--1f4273d0-c660-4f27-9726-5845b241cd1f",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--e4a88213-5a3c-4091-abe5-30270980c39f",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://94.26.106.200/d/xd.m68k']",
       "pattern_type": "stix",
@@ -2470,10 +2036,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--3afc9e30-40ba-4112-9327-cf15e6fdebe8",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--8987948d-72df-48f0-be76-20ab7b96c128",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload delivery URL",
       "pattern": "[url:value = 'http://94.26.106.200/d/xd.m68k;cat']",
       "pattern_type": "stix",
@@ -2484,10 +2050,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ded8bafc-d28a-4d0a-a088-946a66de985a",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--4f720fb7-8a90-438a-970b-0e304fc1a9fc",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com']",
       "pattern_type": "stix",
@@ -2498,10 +2064,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--dabb226f-6fa0-4e6e-ada5-1a99be472de7",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--62627bb5-3463-4ab7-8487-b3ec39a8d2ec",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwff.com']",
       "pattern_type": "stix",
@@ -2512,10 +2078,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a0cf3d92-07bc-41c0-861d-f2ba310dc031",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--44f27cda-24b8-48c0-b756-739f0b0932d1",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'best-proxies.ru']",
       "pattern_type": "stix",
@@ -2526,10 +2092,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--4daa0c80-fc6f-4b6c-9657-88f7794b14fe",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--92ad0c46-d64f-4a6e-b39d-830bb8cf1a89",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'api.ipify.org']",
       "pattern_type": "stix",
@@ -2540,10 +2106,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--9f770b04-5b9b-47a3-98e2-9ca70f4cfdab",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--c135b35e-cfd9-4ac7-a057-002c9305db60",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'www.nokia.com']",
       "pattern_type": "stix",
@@ -2554,10 +2120,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--8364ece4-def0-4cfc-bba2-14dfc28c4661",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--24c2e31a-7dfa-4308-9ab7-7aad47dbf4f5",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'icanhazip.com']",
       "pattern_type": "stix",
@@ -2568,10 +2134,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a2847203-0f53-41c8-a432-7c41569a330e",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--f9352287-f970-43a6-ac11-29b9d9742451",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'xmrig.com']",
       "pattern_type": "stix",
@@ -2582,10 +2148,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b084aa51-9f1d-4ad4-8a38-8bd29ef30c3d",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--9ced5af3-2c42-4eab-9d28-247133f8fda6",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'upx.sf.net']",
       "pattern_type": "stix",
@@ -2596,10 +2162,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--fb3827cf-678c-4dbc-afde-d2cfffd960b5",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--3dd37342-32c3-46b1-8645-79460dcc7c0e",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'clientapi.ipip.net']",
       "pattern_type": "stix",
@@ -2610,10 +2176,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--6cbb9292-f646-410a-89ae-fecad2fc4721",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--282c5937-6cb3-4030-8e0b-057d4a4c0a8b",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'failsafe.fp.yahoo.com']",
       "pattern_type": "stix",
@@ -2624,10 +2190,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e2437d17-02c5-427b-9c75-bee844a2fb36",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--3bdc5b3e-b4ea-4fdb-a94b-1a9ef7514073",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'nmap.org']",
       "pattern_type": "stix",
@@ -2638,10 +2204,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--5294eba2-4491-4aeb-a0b7-bca56ad76f10",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--c900ae13-8091-420c-b762-624ec1f0a48a",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'httpbin.org']",
       "pattern_type": "stix",
@@ -2652,10 +2218,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d76f9cc6-18d7-4c4c-a3e4-8249187809d7",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--e06fadac-bc33-4c24-95c4-6a16c5ad450c",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'azenv.net']",
       "pattern_type": "stix",
@@ -2666,10 +2232,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e31d303f-5780-429b-81d4-44556f43ff9e",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--eab3596b-0b26-4a27-adc0-495e8974ac78",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'apcosys.net']",
       "pattern_type": "stix",
@@ -2680,10 +2246,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--665770d8-7103-4739-8772-5a2107ec30ed",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--783b3cb3-901f-4d5f-a3fa-e719c6d6b5bd",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'www.onvif.org']",
       "pattern_type": "stix",
@@ -2694,10 +2260,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--03b12d58-1cfd-41c8-9ca9-566f9bb84867",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--60a37fb8-52eb-474e-b32a-2728a9fcd862",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'api.9hits.com']",
       "pattern_type": "stix",
@@ -2708,10 +2274,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--3ad4a6a6-e688-408e-a30c-1bb0e03c72fa",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--cdfcee23-7695-4fef-b951-a8e3490404bf",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'www.ayylmaotjhsstasdfasdfasdfasdfasdfasdfasdf.com']",
       "pattern_type": "stix",
@@ -2722,10 +2288,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--50a570e4-820a-47ef-8f19-3f7dd05761ce",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--18b2a468-0d19-4bb3-8750-c23f4faee83b",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'duckduckgo.com']",
       "pattern_type": "stix",
@@ -2736,10 +2302,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--2d6e0ccb-7d5c-401c-8c16-5472b493a606",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--3b63464f-fcca-4559-9415-fa7ed69a16fd",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'twitter.com']",
       "pattern_type": "stix",
@@ -2750,10 +2316,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--dc26b42e-5c25-404f-8393-984eb5a0d0fe",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--feef4034-ffd8-4cdb-8455-5e1ab6067dee",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'www.facebook.com']",
       "pattern_type": "stix",
@@ -2764,10 +2330,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c4ca1cb5-0ea2-400b-a5b7-970d4b30ef6f",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--dda1c098-b3b1-4d06-99b6-72029fc1251c",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'crl.geotrust.com']",
       "pattern_type": "stix",
@@ -2778,10 +2344,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--21544f0c-fb27-4c93-87a9-d9ce33bc15f5",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--30f2dc3d-8d43-40b2-954a-f15e5d196ddc",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'android.googlesource.com']",
       "pattern_type": "stix",
@@ -2792,10 +2358,10 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--09623adc-ee67-48d3-a8cd-f269928732d3",
-      "created": "2026-12-24T15:10:29+00:00Z",
-      "modified": "2026-12-24T15:10:29+00:00Z",
-      "valid_from": "2026-12-24T15:10:29+00:00Z",
+      "id": "indicator--4f54b7ec-b7b8-4b84-b71e-52a74db2bf9c",
+      "created": "2026-12-24T18:10:31+00:00Z",
+      "modified": "2026-12-24T18:10:31+00:00Z",
+      "valid_from": "2026-12-24T18:10:31+00:00Z",
       "name": "payload-referenced domain",
       "pattern": "[domain-name:value = 'bugs.launchpad.net']",
       "pattern_type": "stix",
