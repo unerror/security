@@ -1,14 +1,11 @@
-3080	root
-215	contec
-209	admin
-41	ubuntu
-21	user
-10	support
+3642	root
+220	contec
+206	admin
+29	ubuntu
+20	user
 10	telecomadmin
 10	test
-9	lghkel	
-9	zalee	
-5	administrator
+9	support
 5	analise
 5	andie
 5	arden
@@ -21,7 +18,6 @@
 5	guest
 5	influxdb
 5	janine
-5	kain
 5	presley
 5	service
 5	stetson
@@ -29,33 +25,26 @@
 5	ubnt
 5	unerr7f3ac91d
 5	yehuda
-4	camryn
+4	Accept-Encoding: gzip
+4	GET / HTTP/1.1
+4	administrator
 4	dolphinscheduler
+4	jennah
 4	star
-4	user2
-3	"??$
 3	1234
-3	Accept-Encoding: gzip
-3	GET / HTTP/1.1
 3	USER test
 3	User-Agent: Mozilla/5.0 (X11; Linux x86_64) modemscan/1.0
 3	admin1
 3	amax
-3	b'\xdf\xda\xd3\xd7\xd0'
-3	data
+3	keona
 3	operator
 3	rapport
 3	super
 3	yhtcAdmin
 2	666666
-2	Accept: application/json
 2	Admin
 2	CMCCAdmin
 2	GET / HTTP/1.0
-2	GET /admin/v2/clusters HTTP/1.1
-2	GET /console/login/LoginForm.jsp HTTP/1.1
-2	HL:19
-2	User-Agent: nerva/1.0
 2	admian
 2	anton
 2	auto
@@ -64,8 +53,8 @@
 2	btf
 2	cf1c22
 2	cht
-2	claude
 2	config
+2	data
 2	ftp
 2	george
 2	git
@@ -92,9 +81,20 @@
 2	sshd
 2	sync
 2	system
-2	t3 12.1.2
 2	thomas
 2	user1
-2	user3
+2	user2
 2	username
 2	www
+2	xbmc
+1	
+1	Connection: TE, close
+1	Connection:Close
+1	GET /HNAP1/ HTTP/1.1
+1	Manager
+1	OPTIONS rtsp://38.49.214.15 RTSP/1.0
+1	Root
+1	User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+1	User-Agent: libwww-perl/6.05
+1	abc
+1	bruh
