@@ -1,75 +1,75 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 118820
+    "events": 108054
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 74302
+    "events": 71616
   },
   {
     "asn_org": "Google LLC",
-    "events": 50031
+    "events": 43956
   },
   {
     "asn_org": "VPS Dedicated LLC",
-    "events": 35921
+    "events": 35879
   },
   {
     "asn_org": "Cloudflare, Inc.",
-    "events": 34402
+    "events": 33927
   },
   {
     "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 29303
+    "events": 29483
   },
   {
     "asn_org": "Hetzner Online GmbH",
-    "events": 28149
-  },
-  {
-    "asn_org": "Bunea TELECOM SRL",
-    "events": 26656
-  },
-  {
-    "asn_org": "AO ALMAZ",
-    "events": 24465
-  },
-  {
-    "asn_org": "Banatsync Srl",
-    "events": 17815
-  },
-  {
-    "asn_org": "OVH SAS",
-    "events": 17243
-  },
-  {
-    "asn_org": "ONYPHE SAS",
-    "events": 15223
-  },
-  {
-    "asn_org": "CNSERVERS LLC",
-    "events": 14130
-  },
-  {
-    "asn_org": "Gigabit Hosting Sdn Bhd",
-    "events": 13800
-  },
-  {
-    "asn_org": "M247 Europe SRL",
-    "events": 13452
-  },
-  {
-    "asn_org": "Microsoft Corporation",
-    "events": 13397
-  },
-  {
-    "asn_org": "Censys, Inc.",
-    "events": 11437
+    "events": 25766
   },
   {
     "asn_org": "Space Web LLC",
-    "events": 10311
+    "events": 25061
+  },
+  {
+    "asn_org": "AO ALMAZ",
+    "events": 24353
+  },
+  {
+    "asn_org": "Data Communication Business Group",
+    "events": 22201
+  },
+  {
+    "asn_org": "Bunea TELECOM SRL",
+    "events": 19706
+  },
+  {
+    "asn_org": "OVH SAS",
+    "events": 16316
+  },
+  {
+    "asn_org": "ONYPHE SAS",
+    "events": 15432
+  },
+  {
+    "asn_org": "CNSERVERS LLC",
+    "events": 14536
+  },
+  {
+    "asn_org": "Gigabit Hosting Sdn Bhd",
+    "events": 13841
+  },
+  {
+    "asn_org": "M247 Europe SRL",
+    "events": 13484
+  },
+  {
+    "asn_org": "Microsoft Corporation",
+    "events": 12881
+  },
+  {
+    "asn_org": "Censys, Inc.",
+    "events": 11346
   },
   {
     "asn_org": "PE Skurykhin Mukola Volodumurovuch",
@@ -77,6 +77,6 @@
   },
   {
     "asn_org": "Virtual Machine Solutions LLC",
-    "events": 9739
+    "events": 9731
   }
 ]
