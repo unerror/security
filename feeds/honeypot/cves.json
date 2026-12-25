@@ -1,7 +1,7 @@
 [
   {
     "cve": "CVE-2021-41773",
-    "probes": 687,
+    "probes": 706,
     "example": "/cgi-bin/.%2e/.%2e/.%2e/etc/passwd"
   },
   {
