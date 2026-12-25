@@ -1,82 +1,82 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 104992
+    "events": 79529
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 71333
+    "events": 65308
   },
   {
     "asn_org": "Google LLC",
-    "events": 42196
+    "events": 42058
   },
   {
     "asn_org": "Cloudflare, Inc.",
-    "events": 36659
+    "events": 35970
   },
   {
     "asn_org": "VPS Dedicated LLC",
-    "events": 34990
+    "events": 34983
   },
   {
     "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 29614
+    "events": 29641
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 24126
-  },
-  {
-    "asn_org": "Space Web LLC",
-    "events": 23203
+    "events": 23643
   },
   {
     "asn_org": "Data Communication Business Group",
-    "events": 22227
+    "events": 22671
+  },
+  {
+    "asn_org": "Space Web LLC",
+    "events": 22110
+  },
+  {
+    "asn_org": "Banatsync Srl",
+    "events": 21474
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 15730
+    "events": 15623
   },
   {
     "asn_org": "CNSERVERS LLC",
-    "events": 15533
+    "events": 15409
   },
   {
     "asn_org": "Gigabit Hosting Sdn Bhd",
-    "events": 14551
+    "events": 14331
   },
   {
     "asn_org": "OVH SAS",
-    "events": 13977
-  },
-  {
-    "asn_org": "Microsoft Corporation",
-    "events": 12375
+    "events": 13928
   },
   {
     "asn_org": "M247 Europe SRL",
-    "events": 12123
+    "events": 12640
+  },
+  {
+    "asn_org": "Microsoft Corporation",
+    "events": 12313
   },
   {
     "asn_org": "Censys, Inc.",
-    "events": 10910
+    "events": 10547
   },
   {
     "asn_org": "Virtual Machine Solutions LLC",
-    "events": 9914
+    "events": 10035
   },
   {
     "asn_org": "PE Skurykhin Mukola Volodumurovuch",
-    "events": 9609
+    "events": 9807
   },
   {
-    "asn_org": "Amazon.com, Inc.",
-    "events": 9109
-  },
-  {
-    "asn_org": "U1 Digital Services Ltd",
-    "events": 8983
+    "asn_org": "4 Vendeta Ltd",
+    "events": 9551
   }
 ]

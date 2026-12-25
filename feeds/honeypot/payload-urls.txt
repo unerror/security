@@ -6,7 +6,7 @@
 23	http://176.97.212.100:24381/adb.sh
 16	http://45.9.2.239:24381/bins/payloads/w.sh
 16	http://45.9.2.239:24381/bins/payloads/c.sh
-15	http://16.216.65.169/qkuys.sh
+16	http://16.216.65.169/qkuys.sh
 12	https://best-proxies.ru/faq/#from
 10	http://45.43.154.6:8080/api/ping
 10	http://160.202.114.76/qkuys.sh
