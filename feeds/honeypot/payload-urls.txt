@@ -53,6 +53,7 @@
 2	http://nmap.org/svn/docs/nmap.xsl
 2	http://160.202.65.231/qkuys_plain.sh
 2	http://160.202.65.231:443/h/q9adb/adb
+2	http://64.89.163.173/qkuys.sh
 1	http://httpbin.org/get
 1	http://azenv.net/
 1	https://apcosys.net
