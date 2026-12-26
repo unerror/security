@@ -1,6 +1,40 @@
 [
   {
     "crawler": "ClaudeBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)",
+    "requests": 19,
+    "read_robots": true,
+    "fetched_disallowed": 1,
+    "fetched_private": 0,
+    "top_paths": [
+      [
+        "/robots.txt",
+        4
+      ],
+      [
+        "/sitemap.xml",
+        4
+      ],
+      [
+        "/",
+        1
+      ],
+      [
+        "/?author=1",
+        1
+      ],
+      [
+        "/?cat=1",
+        1
+      ],
+      [
+        "/?feed=comments-rss2",
+        1
+      ]
+    ]
+  },
+  {
+    "crawler": "ClaudeBot",
     "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ClaudeBot/1.0; +mailto:support@anthropic.com",
     "requests": 14,
     "read_robots": false,
@@ -29,40 +63,6 @@
       ],
       [
         "/api/health",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "ClaudeBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)",
-    "requests": 14,
-    "read_robots": true,
-    "fetched_disallowed": 1,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/robots.txt",
-        2
-      ],
-      [
-        "/",
-        1
-      ],
-      [
-        "/?author=1",
-        1
-      ],
-      [
-        "/?cat=1",
-        1
-      ],
-      [
-        "/?feed=comments-rss2",
-        1
-      ],
-      [
-        "/?feed=rss2",
         1
       ]
     ]
