@@ -20,6 +20,7 @@
 7	https://curl.se/docs/http-cookies.html
 7	https://xmrig.com/wizard
 7	http://upx.sf.net
+5	http://64.89.163.173/qkuys.sh
 4	http://45.9.2.239:24381/bins/adb/akuma.arc
 4	http://45.9.2.239:24381/bins/adb/akuma.arm
 4	http://45.9.2.239:24381/bins/adb/akuma.arm5
@@ -45,7 +46,6 @@
 4	http://79.124.40.86/p.apk
 4	http://176.97.212.100/condi.sh
 4	http://217.216.234.216:9999/a.sh
-4	http://64.89.163.173/qkuys.sh
 2	http://45.9.2.239:24381/bins/adb/akuma.arm64
 2	https://infrawat.ch/
 2	http://www.ayylmaoTJHSSTasdfasdfasdfasdfasdfasdfasdf.com
