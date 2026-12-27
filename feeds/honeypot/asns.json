@@ -5,78 +5,78 @@
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 124912
-  },
-  {
-    "asn_org": "DigitalOcean, LLC",
-    "events": 90205
-  },
-  {
-    "asn_org": "Google LLC",
-    "events": 70027
+    "events": 106351
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 56722
+    "events": 97533
   },
   {
-    "asn_org": "uPress Inc",
-    "events": 28159
+    "asn_org": "DigitalOcean, LLC",
+    "events": 90452
+  },
+  {
+    "asn_org": "Google LLC",
+    "events": 72459
   },
   {
     "asn_org": "Internet Solutions & Innovations LTD.",
-    "events": 26922
+    "events": 33521
   },
   {
-    "asn_org": "Akamai Connected Cloud",
-    "events": 26264
+    "asn_org": "uPress Inc",
+    "events": 24340
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 23380
+    "events": 23604
+  },
+  {
+    "asn_org": "Akamai Connected Cloud",
+    "events": 21495
   },
   {
     "asn_org": "HostPapa",
-    "events": 19390
+    "events": 20459
   },
   {
     "asn_org": "PE Skurykhin Mukola Volodumurovuch",
-    "events": 18370
+    "events": 18978
   },
   {
     "asn_org": "Gigabit Hosting Sdn Bhd",
-    "events": 17677
-  },
-  {
-    "asn_org": "PebbleHost Ltd",
-    "events": 17674
-  },
-  {
-    "asn_org": "Space Web LLC",
-    "events": 16159
+    "events": 17096
   },
   {
     "asn_org": "NetCrafters OU",
-    "events": 15791
+    "events": 15941
   },
   {
-    "asn_org": "CNSERVERS LLC",
-    "events": 15209
-  },
-  {
-    "asn_org": "M247 Europe SRL",
-    "events": 15157
+    "asn_org": "Space Web LLC",
+    "events": 15652
   },
   {
     "asn_org": "OVH SAS",
-    "events": 15082
+    "events": 15027
+  },
+  {
+    "asn_org": "CNSERVERS LLC",
+    "events": 14745
+  },
+  {
+    "asn_org": "M247 Europe SRL",
+    "events": 14455
   },
   {
     "asn_org": "ONYPHE SAS",
-    "events": 13908
+    "events": 13723
   },
   {
     "asn_org": "Shock Hosting LLC",
-    "events": 11882
+    "events": 12641
+  },
+  {
+    "asn_org": "PebbleHost Ltd",
+    "events": 12253
   }
 ]
