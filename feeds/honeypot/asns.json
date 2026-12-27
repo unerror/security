@@ -1,82 +1,82 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 83142
-  },
-  {
-    "asn_org": "Alibaba (US) Technology Co., Ltd.",
-    "events": 48125
+    "events": 87361
   },
   {
     "asn_org": "Google LLC",
-    "events": 45536
-  },
-  {
-    "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 41884
-  },
-  {
-    "asn_org": "uPress Inc",
-    "events": 40498
-  },
-  {
-    "asn_org": "Cloudflare, Inc.",
-    "events": 34939
-  },
-  {
-    "asn_org": "AO ALMAZ",
-    "events": 25550
-  },
-  {
-    "asn_org": "Internet Solutions & Innovations LTD.",
-    "events": 23380
-  },
-  {
-    "asn_org": "VPS Dedicated LLC",
-    "events": 21158
+    "events": 46468
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 18746
+    "events": 43868
   },
   {
-    "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 17696
+    "asn_org": "uPress Inc",
+    "events": 41256
+  },
+  {
+    "asn_org": "MEVSPACE sp. z o.o.",
+    "events": 39353
+  },
+  {
+    "asn_org": "Cloudflare, Inc.",
+    "events": 35089
+  },
+  {
+    "asn_org": "AO ALMAZ",
+    "events": 25055
+  },
+  {
+    "asn_org": "Internet Solutions & Innovations LTD.",
+    "events": 22035
+  },
+  {
+    "asn_org": "VPS Dedicated LLC",
+    "events": 21273
+  },
+  {
+    "asn_org": "Akamai Connected Cloud",
+    "events": 17426
   },
   {
     "asn_org": "M247 Europe SRL",
-    "events": 17689
+    "events": 17354
   },
   {
     "asn_org": "CNSERVERS LLC",
-    "events": 15817
+    "events": 15767
   },
   {
     "asn_org": "Gigabit Hosting Sdn Bhd",
-    "events": 14993
-  },
-  {
-    "asn_org": "Space Web LLC",
-    "events": 14933
-  },
-  {
-    "asn_org": "ONYPHE SAS",
-    "events": 14563
+    "events": 15412
   },
   {
     "asn_org": "Data Communication Business Group",
-    "events": 14138
+    "events": 15237
+  },
+  {
+    "asn_org": "Space Web LLC",
+    "events": 14945
+  },
+  {
+    "asn_org": "Pfcloud UG (haftungsbeschrankt)",
+    "events": 14771
+  },
+  {
+    "asn_org": "PebbleHost Ltd",
+    "events": 14676
   },
   {
     "asn_org": "PE Skurykhin Mukola Volodumurovuch",
-    "events": 13976
+    "events": 14355
+  },
+  {
+    "asn_org": "ONYPHE SAS",
+    "events": 14209
   },
   {
     "asn_org": "OVH SAS",
-    "events": 13118
-  },
-  {
-    "asn_org": "HostPapa",
-    "events": 11624
+    "events": 13876
   }
 ]
