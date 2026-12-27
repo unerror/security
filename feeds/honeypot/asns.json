@@ -1,82 +1,82 @@
 [
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 87361
-  },
-  {
-    "asn_org": "Google LLC",
-    "events": 46468
+    "events": 88641
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 43868
+    "events": 68068
+  },
+  {
+    "asn_org": "Google LLC",
+    "events": 47531
   },
   {
     "asn_org": "uPress Inc",
-    "events": 41256
+    "events": 40303
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 39353
+    "events": 37671
   },
   {
     "asn_org": "Cloudflare, Inc.",
-    "events": 35089
+    "events": 35222
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 25055
-  },
-  {
-    "asn_org": "Internet Solutions & Innovations LTD.",
-    "events": 22035
+    "events": 24741
   },
   {
     "asn_org": "VPS Dedicated LLC",
-    "events": 21273
+    "events": 20741
   },
   {
     "asn_org": "Akamai Connected Cloud",
-    "events": 17426
+    "events": 20594
   },
   {
-    "asn_org": "M247 Europe SRL",
-    "events": 17354
-  },
-  {
-    "asn_org": "CNSERVERS LLC",
-    "events": 15767
-  },
-  {
-    "asn_org": "Gigabit Hosting Sdn Bhd",
-    "events": 15412
-  },
-  {
-    "asn_org": "Data Communication Business Group",
-    "events": 15237
-  },
-  {
-    "asn_org": "Space Web LLC",
-    "events": 14945
-  },
-  {
-    "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 14771
+    "asn_org": "Internet Solutions & Innovations LTD.",
+    "events": 18154
   },
   {
     "asn_org": "PebbleHost Ltd",
-    "events": 14676
+    "events": 17422
+  },
+  {
+    "asn_org": "M247 Europe SRL",
+    "events": 17062
+  },
+  {
+    "asn_org": "Data Communication Business Group",
+    "events": 16079
+  },
+  {
+    "asn_org": "Gigabit Hosting Sdn Bhd",
+    "events": 15666
   },
   {
     "asn_org": "PE Skurykhin Mukola Volodumurovuch",
-    "events": 14355
+    "events": 15511
   },
   {
-    "asn_org": "ONYPHE SAS",
-    "events": 14209
+    "asn_org": "CNSERVERS LLC",
+    "events": 15093
   },
   {
     "asn_org": "OVH SAS",
-    "events": 13876
+    "events": 14088
+  },
+  {
+    "asn_org": "ONYPHE SAS",
+    "events": 13934
+  },
+  {
+    "asn_org": "Space Web LLC",
+    "events": 13687
+  },
+  {
+    "asn_org": "HostPapa",
+    "events": 13450
   }
 ]
