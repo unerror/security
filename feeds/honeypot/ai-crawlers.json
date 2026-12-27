@@ -1,181 +1,49 @@
 [
   {
-    "crawler": "Google-Extended",
-    "user_agent": "Mozilla/5.0 (compatible; Google-Extended/1.0; +http://www.google.com/bot.html)",
-    "requests": 5,
+    "crawler": "GPTBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.4; +https://openai.com/gptbot)",
+    "requests": 13,
     "read_robots": false,
-    "fetched_disallowed": 2,
+    "fetched_disallowed": 0,
     "fetched_private": 0,
     "top_paths": [
       [
-        "/.env",
-        2
-      ],
-      [
-        "/firebase-config.json",
+        "/",
         1
       ],
       [
-        "/health",
+        "/?author=1",
         1
       ],
       [
-        "/secrets.json",
+        "/?cat=1",
+        1
+      ],
+      [
+        "/?feed=comments-rss2",
+        1
+      ],
+      [
+        "/?feed=rss2",
+        1
+      ],
+      [
+        "/?m=201206",
         1
       ]
     ]
   },
   {
     "crawler": "OAI-SearchBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot",
-    "requests": 4,
-    "read_robots": false,
-    "fetched_disallowed": 0,
-    "fetched_private": 1,
-    "top_paths": [
-      [
-        "/api/v1/settings",
-        1
-      ],
-      [
-        "/config/secrets.yml",
-        1
-      ],
-      [
-        "/private/",
-        1
-      ],
-      [
-        "/swagger.json",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "anthropic-ai",
-    "user_agent": "anthropic-ai",
-    "requests": 4,
-    "read_robots": false,
-    "fetched_disallowed": 0,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/application.yml",
-        1
-      ],
-      [
-        "/manifest.webmanifest",
-        1
-      ],
-      [
-        "/openapi.json",
-        1
-      ],
-      [
-        "/storage/logs/laravel.log",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "CCBot",
-    "user_agent": "CCBot/2.0 (https://commoncrawl.org/faq/)",
-    "requests": 3,
-    "read_robots": false,
-    "fetched_disallowed": 2,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/.env.example",
-        1
-      ],
-      [
-        "/.env.local",
-        1
-      ],
-      [
-        "/api/account",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "Bytespider",
-    "user_agent": "Mozilla/5.0 (compatible; Bytespider; spider-feedback@bytedance.com)",
-    "requests": 3,
-    "read_robots": false,
-    "fetched_disallowed": 0,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/api/health",
-        1
-      ],
-      [
-        "/config/application.properties",
-        1
-      ],
-      [
-        "/settings.json",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "ClaudeBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ClaudeBot/1.0; +mailto:support@anthropic.com",
-    "requests": 3,
-    "read_robots": false,
-    "fetched_disallowed": 1,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/__env.js",
-        1
-      ],
-      [
-        "/backup/",
-        1
-      ],
-      [
-        "/env.json",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "GPTBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot",
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compatible; OAI-SearchBot/1.4; robots.txt",
     "requests": 2,
-    "read_robots": false,
-    "fetched_disallowed": 1,
-    "fetched_private": 0,
-    "top_paths": [
-      [
-        "/.env.production",
-        1
-      ],
-      [
-        "/api/env",
-        1
-      ]
-    ]
-  },
-  {
-    "crawler": "PerplexityBot",
-    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot",
-    "requests": 2,
-    "read_robots": false,
+    "read_robots": true,
     "fetched_disallowed": 0,
     "fetched_private": 0,
     "top_paths": [
       [
-        "/app-config.json",
-        1
-      ],
-      [
-        "/runtime-config.js",
-        1
+        "/robots.txt",
+        2
       ]
     ]
   }

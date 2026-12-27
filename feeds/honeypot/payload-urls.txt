@@ -20,7 +20,7 @@
 7	https://curl.se/docs/http-cookies.html
 7	https://xmrig.com/wizard
 7	http://upx.sf.net
-5	http://64.89.163.173/qkuys.sh
+6	http://64.89.163.173/qkuys.sh
 4	http://45.9.2.239:24381/bins/adb/akuma.arc
 4	http://45.9.2.239:24381/bins/adb/akuma.arm
 4	http://45.9.2.239:24381/bins/adb/akuma.arm5
