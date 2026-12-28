@@ -1,23 +1,23 @@
 [
   {
     "asn_org": "Tc Datacenter Limited",
-    "events": 474867
+    "events": 474812
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 145526
+    "events": 193504
   },
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 85320
-  },
-  {
-    "asn_org": "SolidCore Hosting LTD",
-    "events": 81251
+    "events": 84611
   },
   {
     "asn_org": "Google LLC",
-    "events": 71470
+    "events": 70822
+  },
+  {
+    "asn_org": "SolidCore Hosting LTD",
+    "events": 56998
   },
   {
     "asn_org": "Internet Solutions & Innovations LTD.",
@@ -25,58 +25,58 @@
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 23751
+    "events": 24077
   },
   {
     "asn_org": "HostPapa",
-    "events": 21684
-  },
-  {
-    "asn_org": "uPress Inc",
-    "events": 19381
-  },
-  {
-    "asn_org": "PE Skurykhin Mukola Volodumurovuch",
-    "events": 18937
-  },
-  {
-    "asn_org": "Space Web LLC",
-    "events": 18626
-  },
-  {
-    "asn_org": "Gigabit Hosting Sdn Bhd",
-    "events": 17002
+    "events": 23125
   },
   {
     "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 16455
+    "events": 20577
   },
   {
-    "asn_org": "Akamai Connected Cloud",
-    "events": 16189
+    "asn_org": "PE Skurykhin Mukola Volodumurovuch",
+    "events": 19022
+  },
+  {
+    "asn_org": "Space Web LLC",
+    "events": 18613
+  },
+  {
+    "asn_org": "Gigabit Hosting Sdn Bhd",
+    "events": 17423
   },
   {
     "asn_org": "OVH SAS",
-    "events": 15764
+    "events": 15943
   },
   {
     "asn_org": "CNSERVERS LLC",
-    "events": 15117
+    "events": 15581
   },
   {
     "asn_org": "NetCrafters OU",
-    "events": 14935
+    "events": 14821
   },
   {
-    "asn_org": "M247 Europe SRL",
-    "events": 14724
-  },
-  {
-    "asn_org": "ONYPHE SAS",
-    "events": 13490
+    "asn_org": "Akamai Connected Cloud",
+    "events": 14501
   },
   {
     "asn_org": "Shock Hosting LLC",
-    "events": 13483
+    "events": 14446
+  },
+  {
+    "asn_org": "uPress Inc",
+    "events": 14195
+  },
+  {
+    "asn_org": "M247 Europe SRL",
+    "events": 13502
+  },
+  {
+    "asn_org": "Microsoft Corporation",
+    "events": 12769
   }
 ]
