@@ -1,23 +1,23 @@
 [
   {
     "asn_org": "Alsycon B.V.",
-    "events": 146076
+    "events": 189101
   },
   {
     "asn_org": "MEVSPACE sp. z o.o.",
-    "events": 96766
+    "events": 105511
   },
   {
     "asn_org": "SolidCore Hosting LTD",
-    "events": 81355
-  },
-  {
-    "asn_org": "VH Global Limited",
-    "events": 68040
+    "events": 92683
   },
   {
     "asn_org": "Pfcloud UG (haftungsbeschrankt)",
-    "events": 60072
+    "events": 71412
+  },
+  {
+    "asn_org": "VH Global Limited",
+    "events": 68017
   },
   {
     "asn_org": "F.n.s. Holdings Limited",
@@ -25,39 +25,39 @@
   },
   {
     "asn_org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "events": 52154
+    "events": 52576
   },
   {
     "asn_org": "Google LLC",
-    "events": 49523
+    "events": 52422
   },
   {
     "asn_org": "DigitalOcean, LLC",
-    "events": 45825
+    "events": 43542
   },
   {
     "asn_org": "Banatsync Srl",
-    "events": 35365
-  },
-  {
-    "asn_org": "Space Web LLC",
-    "events": 31229
+    "events": 35286
   },
   {
     "asn_org": "AO ALMAZ",
-    "events": 25175
+    "events": 25334
+  },
+  {
+    "asn_org": "Space Web LLC",
+    "events": 23564
   },
   {
     "asn_org": "HostPapa",
-    "events": 24373
+    "events": 23067
+  },
+  {
+    "asn_org": "Amazon.com, Inc.",
+    "events": 22298
   },
   {
     "asn_org": "M247 Europe SRL",
-    "events": 21960
-  },
-  {
-    "asn_org": "VPS Dedicated LLC",
-    "events": 20657
+    "events": 21697
   },
   {
     "asn_org": "Internet Solutions & Innovations LTD.",
@@ -65,18 +65,18 @@
   },
   {
     "asn_org": "Gigabit Hosting Sdn Bhd",
-    "events": 19837
+    "events": 20014
   },
   {
     "asn_org": "PE Skurykhin Mukola Volodumurovuch",
-    "events": 18818
+    "events": 19191
   },
   {
     "asn_org": "OVH SAS",
-    "events": 18267
+    "events": 17633
   },
   {
-    "asn_org": "Amazon.com, Inc.",
-    "events": 16808
+    "asn_org": "Shock Hosting LLC",
+    "events": 16187
   }
 ]
