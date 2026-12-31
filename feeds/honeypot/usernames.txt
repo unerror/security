@@ -1,99 +1,99 @@
-998	root
-210	admin
-31	user
-28	ubuntu
-19	test
-18	ftpuser
-17	guest
+919	root
+200	admin
+30	ubuntu
+28	user
 17	telecomadmin
-12	default
-12	support
+16	ftpuser
+15	guest
+15	test
+13	support
 10	lghkel	
 10	postgres
+9	default
 8	administrator
 8	caelan
-8	dev
+7	User-Agent: python-requests/2.27.1
 7	deploy
-7	oracle
+7	dev
 7	tai
 7	vital
-6	CMCCAdmin
-6	ali
-6	ftp
-6	isaac
+6	Accept: */*
+6	git
+6	kafka
 6	netscreen
+6	oracle
 6	sysadmin
-6	tanner
 6	yesica
+5	CMCCAdmin
+5	ali
 5	anastacia
 5	briar
 5	devlin
-5	devops
-5	git
 5	ira
+5	jacinda
 5	jadyn
 5	long
 5	mikael
 5	monitor
-5	saira
-5	super
-5	telnetadmin
 5	theo
-5	user1
 5	usuario1
 5	vision
 4	666666
 4	User-Agent: nerva/1.0
-4	User-Agent: python-requests/2.27.1
+4	abdollahi
 4	admin1
+4	briza
+4	devops
+4	drp
 4	edu
 4	guest1
 4	home
 4	james
-4	jenkins
 4	newftpuser
 4	play
 4	pujie
+4	ruijie
 4	runner
-4	sftpuser
+4	super
 4	technik
-4	tomcat
 4	toor
 4	ubnt
 4	webinar
-4	wpuser
 4	yhtcAdmin
-3	888888
 3	Accept: application/json
-3	Administrator
+3	GET / HTTP/1.1
 3	GET /admin/v2/clusters HTTP/1.1
 3	GET /console/login/LoginForm.jsp HTTP/1.1
 3	ansible
-3	automation
-3	briza
-3	debian
-3	devuser
-3	e8ehome
 3	es
-3	gdcuadmin
+3	ftp
 3	goga
 3	helena
-3	hikvision
 3	john
 3	max
 3	minecraft
 3	nexus
-3	ruijie
-3	sammy
+3	nmgcuadmin
 3	sshuser
 3	t3 12.1.2
-3	user02
+3	telnetadmin
 3	website
 2	"??$
-2	8ehomeasb
+2	888888
 2	Accept-Encoding: gzip
-2	Accept: */*
 2	Admin
-2	GET / HTTP/1.1
+2	Administrator
 2	GET /_asterisk/graph.php HTTP/1.1
 2	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36
+2	abhishek
+2	ajay
+2	ark
+2	arkserver
+2	automation
+2	azureuser
+2	b'\xdf\xda\xd3\xd7\xd0'
+2	bot
+2	builder
+2	coffee
+2	deployer
+2	develop
