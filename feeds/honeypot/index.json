@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-31T21:10:18+00:00",
+  "generated": "2027-01-01T00:10:18+00:00",
   "window_hours": 24,
   "schema": 1,
   "counts": {
-    "hashes": 37,
+    "hashes": 50,
     "wallets": 0,
-    "hassh": 29,
+    "hassh": 32,
     "ssh_public_keys": 2,
-    "cves": 1,
+    "cves": 2,
     "asns": 20,
     "paths": 398,
     "ja3": 100,
-    "ja4": 86,
+    "ja4": 81,
     "usernames": 99,
     "wallet_sweeps": 0,
-    "novel_hashes": 27,
+    "novel_hashes": 39,
     "ai_crawlers": 8,
-    "useragents": 146
+    "useragents": 152
   },
   "files": [
     "iocs.csv",
