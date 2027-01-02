@@ -74,6 +74,18 @@
 2	http://104.233.0.10:24381/bins/akuma.sh4
 2	http://104.233.0.10:24381/bins/akuma.spc
 2	http://104.233.0.10:24381/bins/akuma.x64
+2	http://104.233.0.23/bins/parm
+2	http://104.233.0.23/bins/parm5
+2	http://104.233.0.23/bins/parm6
+2	http://104.233.0.23/bins/parm7
+2	http://104.233.0.23/bins/pm68k
+2	http://104.233.0.23/bins/pmips
+2	http://104.233.0.23/bins/pmpsl
+2	http://104.233.0.23/bins/pppc
+2	http://104.233.0.23/bins/psh4
+2	http://104.233.0.23/bins/pspc
+2	http://104.233.0.23/bins/px86
+2	http://104.233.0.23/bins/x86_64
 2	http://160.202.65.231/qkuys_plain.sh
 2	http://160.202.65.231:443/h/q9adb/adb
 1	http://httpbin.org/get
@@ -229,3 +241,5 @@
 1	http://62.105.220.51/adbpersist.arm7
 1	http://104.233.0.10:24381/w.sh
 1	http://104.233.0.10:24381/c.sh
+1	http://104.233.0.23/w.sh
+1	http://104.233.0.23/c.sh
